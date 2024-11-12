@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2f5cf8c57f5f42e9af2be7932848cd69/artifacts
+end_time: 1731413854324
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 2f5cf8c57f5f42e9af2be7932848cd69
+run_name: powerful-ram-352
+run_uuid: 2f5cf8c57f5f42e9af2be7932848cd69
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731413850553
+status: 3
+tags: []
+user_id: marialaustsen

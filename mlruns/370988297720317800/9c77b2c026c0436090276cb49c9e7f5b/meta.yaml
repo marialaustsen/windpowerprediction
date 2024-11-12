@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/9c77b2c026c0436090276cb49c9e7f5b/artifacts
+end_time: 1731414223957
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 9c77b2c026c0436090276cb49c9e7f5b
+run_name: big-squirrel-752
+run_uuid: 9c77b2c026c0436090276cb49c9e7f5b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731414222931
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d74c596bff914ef689f3e31bdbe30169/artifacts
+end_time: 1731414225060
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: d74c596bff914ef689f3e31bdbe30169
+run_name: peaceful-horse-701
+run_uuid: d74c596bff914ef689f3e31bdbe30169
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731414224044
+status: 3
+tags: []
+user_id: marialaustsen

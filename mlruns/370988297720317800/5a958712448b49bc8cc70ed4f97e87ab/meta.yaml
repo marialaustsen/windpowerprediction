@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5a958712448b49bc8cc70ed4f97e87ab/artifacts
+end_time: 1731523381658
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 5a958712448b49bc8cc70ed4f97e87ab
+run_name: treasured-goat-644
+run_uuid: 5a958712448b49bc8cc70ed4f97e87ab
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731523380451
+status: 3
+tags: []
+user_id: marialaustsen

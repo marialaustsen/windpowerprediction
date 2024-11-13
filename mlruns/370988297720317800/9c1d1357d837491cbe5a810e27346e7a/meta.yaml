@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/9c1d1357d837491cbe5a810e27346e7a/artifacts
+end_time: 1731522243767
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 9c1d1357d837491cbe5a810e27346e7a
+run_name: adventurous-hog-419
+run_uuid: 9c1d1357d837491cbe5a810e27346e7a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522239254
+status: 3
+tags: []
+user_id: marialaustsen

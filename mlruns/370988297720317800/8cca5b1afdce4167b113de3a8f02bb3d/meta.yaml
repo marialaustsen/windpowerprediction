@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/8cca5b1afdce4167b113de3a8f02bb3d/artifacts
+end_time: 1731533690270
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 8cca5b1afdce4167b113de3a8f02bb3d
+run_name: bright-boar-990
+run_uuid: 8cca5b1afdce4167b113de3a8f02bb3d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533685817
+status: 3
+tags: []
+user_id: marialaustsen

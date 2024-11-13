@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/928f515d5fa7469ea4e38bd50d68d0c2/artifacts
+end_time: 1731525971112
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 928f515d5fa7469ea4e38bd50d68d0c2
+run_name: debonair-loon-422
+run_uuid: 928f515d5fa7469ea4e38bd50d68d0c2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731525966718
+status: 3
+tags: []
+user_id: marialaustsen

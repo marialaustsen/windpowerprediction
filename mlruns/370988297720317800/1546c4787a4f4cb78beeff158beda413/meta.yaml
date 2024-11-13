@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/1546c4787a4f4cb78beeff158beda413/artifacts
+end_time: 1731527021579
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 1546c4787a4f4cb78beeff158beda413
+run_name: flawless-dog-299
+run_uuid: 1546c4787a4f4cb78beeff158beda413
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731527020490
+status: 3
+tags: []
+user_id: marialaustsen

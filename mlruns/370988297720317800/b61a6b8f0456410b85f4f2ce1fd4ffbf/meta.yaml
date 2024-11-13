@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/b61a6b8f0456410b85f4f2ce1fd4ffbf/artifacts
+end_time: 1731536069544
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: b61a6b8f0456410b85f4f2ce1fd4ffbf
+run_name: capricious-asp-866
+run_uuid: b61a6b8f0456410b85f4f2ce1fd4ffbf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731536068360
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d40061b1305644b6a75b46b3b8a31584/artifacts
+end_time: 1731506711455
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: d40061b1305644b6a75b46b3b8a31584
+run_name: zealous-doe-525
+run_uuid: d40061b1305644b6a75b46b3b8a31584
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506706932
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/bc8635bef81f4f3da6f448f0d238309f/artifacts
+end_time: 1731523376529
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: bc8635bef81f4f3da6f448f0d238309f
+run_name: treasured-moose-312
+run_uuid: bc8635bef81f4f3da6f448f0d238309f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731523375443
+status: 3
+tags: []
+user_id: marialaustsen

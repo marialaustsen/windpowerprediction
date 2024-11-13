@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/858ceccfe66545baba353f76c5ab8fb4/artifacts
+end_time: 1731522234253
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 858ceccfe66545baba353f76c5ab8fb4
+run_name: zealous-kite-493
+run_uuid: 858ceccfe66545baba353f76c5ab8fb4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522232987
+status: 3
+tags: []
+user_id: marialaustsen

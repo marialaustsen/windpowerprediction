@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/083e54cb9e434ba7b6de5f016c1848c2/artifacts
+end_time: 1731506730590
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 083e54cb9e434ba7b6de5f016c1848c2
+run_name: beautiful-squid-407
+run_uuid: 083e54cb9e434ba7b6de5f016c1848c2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506729410
+status: 3
+tags: []
+user_id: marialaustsen

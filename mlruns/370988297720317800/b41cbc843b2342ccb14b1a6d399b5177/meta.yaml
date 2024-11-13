@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/b41cbc843b2342ccb14b1a6d399b5177/artifacts
+end_time: 1731529828315
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: b41cbc843b2342ccb14b1a6d399b5177
+run_name: bustling-turtle-298
+run_uuid: b41cbc843b2342ccb14b1a6d399b5177
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731529823793
+status: 3
+tags: []
+user_id: marialaustsen

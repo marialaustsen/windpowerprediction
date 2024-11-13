@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ee2b5482783a4a4487bf580802c89dff/artifacts
+end_time: 1731522087051
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: ee2b5482783a4a4487bf580802c89dff
+run_name: bouncy-foal-73
+run_uuid: ee2b5482783a4a4487bf580802c89dff
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522082660
+status: 3
+tags: []
+user_id: marialaustsen

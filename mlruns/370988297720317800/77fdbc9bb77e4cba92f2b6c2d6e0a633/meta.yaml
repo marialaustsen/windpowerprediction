@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/77fdbc9bb77e4cba92f2b6c2d6e0a633/artifacts
+end_time: 1731533198474
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 77fdbc9bb77e4cba92f2b6c2d6e0a633
+run_name: suave-conch-921
+run_uuid: 77fdbc9bb77e4cba92f2b6c2d6e0a633
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533193920
+status: 3
+tags: []
+user_id: marialaustsen

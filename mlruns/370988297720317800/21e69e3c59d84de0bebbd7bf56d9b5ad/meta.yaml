@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/21e69e3c59d84de0bebbd7bf56d9b5ad/artifacts
+end_time: 1731533387971
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 21e69e3c59d84de0bebbd7bf56d9b5ad
+run_name: smiling-cub-269
+run_uuid: 21e69e3c59d84de0bebbd7bf56d9b5ad
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533383500
+status: 3
+tags: []
+user_id: marialaustsen

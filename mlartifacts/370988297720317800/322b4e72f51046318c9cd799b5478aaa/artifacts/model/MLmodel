@@ -1,0 +1,26 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.17.1
+model_size_bytes: 2690287
+model_uuid: c356f8d093c54f4c9fd8b5eb00a9b00b
+run_id: 322b4e72f51046318c9cd799b5478aaa
+signature:
+  inputs: '[{"type": "double", "name": "Speed", "required": true}, {"type": "double",
+    "name": "Direction_sin", "required": true}, {"type": "double", "name": "Direction_cos",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2024-11-13 22:13:29.544127'

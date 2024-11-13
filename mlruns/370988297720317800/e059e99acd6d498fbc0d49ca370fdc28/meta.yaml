@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/e059e99acd6d498fbc0d49ca370fdc28/artifacts
+end_time: 1731507079833
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: e059e99acd6d498fbc0d49ca370fdc28
+run_name: powerful-colt-252
+run_uuid: e059e99acd6d498fbc0d49ca370fdc28
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507075172
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/f7dbb67ec22d470aa152979400420395/artifacts
+end_time: 1731522232863
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: f7dbb67ec22d470aa152979400420395
+run_name: dazzling-sponge-51
+run_uuid: f7dbb67ec22d470aa152979400420395
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522231710
+status: 3
+tags: []
+user_id: marialaustsen

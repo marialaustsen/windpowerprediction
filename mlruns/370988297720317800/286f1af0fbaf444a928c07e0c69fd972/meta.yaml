@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/286f1af0fbaf444a928c07e0c69fd972/artifacts
+end_time: 1731511146271
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 286f1af0fbaf444a928c07e0c69fd972
+run_name: bedecked-ant-977
+run_uuid: 286f1af0fbaf444a928c07e0c69fd972
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731511146241
+status: 4
+tags: []
+user_id: marialaustsen

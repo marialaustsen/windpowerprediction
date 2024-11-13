@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/eff1db5c6e7b4582956697ced70160e0/artifacts
+end_time: 1731522602157
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: eff1db5c6e7b4582956697ced70160e0
+run_name: learned-skink-907
+run_uuid: eff1db5c6e7b4582956697ced70160e0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522597735
+status: 3
+tags: []
+user_id: marialaustsen

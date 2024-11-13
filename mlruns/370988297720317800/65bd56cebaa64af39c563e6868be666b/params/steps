@@ -1,0 +1,1 @@
+[('data_processed', CombinedDataPreprocessor()), ('scaler', StandardScaler()), ('regressor', LinearRegression())]

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/02a4756e2ceb4faeae7267dc21a39604/artifacts
+end_time: 1731533478666
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 02a4756e2ceb4faeae7267dc21a39604
+run_name: incongruous-vole-736
+run_uuid: 02a4756e2ceb4faeae7267dc21a39604
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533477567
+status: 3
+tags: []
+user_id: marialaustsen

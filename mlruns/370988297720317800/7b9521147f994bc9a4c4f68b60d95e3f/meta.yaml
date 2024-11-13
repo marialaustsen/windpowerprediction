@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/7b9521147f994bc9a4c4f68b60d95e3f/artifacts
+end_time: 1731506982163
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 7b9521147f994bc9a4c4f68b60d95e3f
+run_name: youthful-auk-217
+run_uuid: 7b9521147f994bc9a4c4f68b60d95e3f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506977642
+status: 3
+tags: []
+user_id: marialaustsen

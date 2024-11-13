@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/c180e9a522b9441596e9fcbaaffb8ee8/artifacts
+end_time: 1731526967916
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: c180e9a522b9441596e9fcbaaffb8ee8
+run_name: wise-finch-384
+run_uuid: c180e9a522b9441596e9fcbaaffb8ee8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526966737
+status: 3
+tags: []
+user_id: marialaustsen

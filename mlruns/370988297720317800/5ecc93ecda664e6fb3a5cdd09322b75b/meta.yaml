@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5ecc93ecda664e6fb3a5cdd09322b75b/artifacts
+end_time: 1731511646903
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 5ecc93ecda664e6fb3a5cdd09322b75b
+run_name: placid-kite-34
+run_uuid: 5ecc93ecda664e6fb3a5cdd09322b75b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731511646873
+status: 4
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/276b41369d124708832cf7389be5eb51/artifacts
+end_time: 1731526049889
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 276b41369d124708832cf7389be5eb51
+run_name: victorious-carp-515
+run_uuid: 276b41369d124708832cf7389be5eb51
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526045473
+status: 3
+tags: []
+user_id: marialaustsen

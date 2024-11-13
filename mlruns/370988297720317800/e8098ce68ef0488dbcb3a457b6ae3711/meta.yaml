@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/e8098ce68ef0488dbcb3a457b6ae3711/artifacts
+end_time: 1731507093945
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: e8098ce68ef0488dbcb3a457b6ae3711
+run_name: calm-elk-889
+run_uuid: e8098ce68ef0488dbcb3a457b6ae3711
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507092783
+status: 3
+tags: []
+user_id: marialaustsen

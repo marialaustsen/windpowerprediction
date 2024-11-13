@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a170cf4f9db14486a382d685a2c6531d/artifacts
+end_time: 1731533198399
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: a170cf4f9db14486a382d685a2c6531d
+run_name: stately-rat-637
+run_uuid: a170cf4f9db14486a382d685a2c6531d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533193920
+status: 3
+tags: []
+user_id: marialaustsen

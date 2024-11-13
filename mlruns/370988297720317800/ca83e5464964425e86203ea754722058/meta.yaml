@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ca83e5464964425e86203ea754722058/artifacts
+end_time: 1731533341758
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: ca83e5464964425e86203ea754722058
+run_name: sassy-ram-281
+run_uuid: ca83e5464964425e86203ea754722058
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533337251
+status: 3
+tags: []
+user_id: marialaustsen

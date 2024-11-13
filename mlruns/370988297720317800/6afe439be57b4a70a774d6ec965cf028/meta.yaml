@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/6afe439be57b4a70a774d6ec965cf028/artifacts
+end_time: 1731505692857
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 6afe439be57b4a70a774d6ec965cf028
+run_name: debonair-mare-728
+run_uuid: 6afe439be57b4a70a774d6ec965cf028
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731505688348
+status: 3
+tags: []
+user_id: marialaustsen

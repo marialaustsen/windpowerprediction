@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2757b8518069435aa491862bf4d53382/artifacts
+end_time: 1731506675695
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 2757b8518069435aa491862bf4d53382
+run_name: wistful-steed-829
+run_uuid: 2757b8518069435aa491862bf4d53382
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506671174
+status: 3
+tags: []
+user_id: marialaustsen

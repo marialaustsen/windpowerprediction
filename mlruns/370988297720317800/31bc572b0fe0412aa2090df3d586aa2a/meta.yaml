@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/31bc572b0fe0412aa2090df3d586aa2a/artifacts
+end_time: 1731505627142
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 31bc572b0fe0412aa2090df3d586aa2a
+run_name: polite-yak-59
+run_uuid: 31bc572b0fe0412aa2090df3d586aa2a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731505626106
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/db313616952e404b9ea44fa016442173/artifacts
+end_time: 1731506699534
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: db313616952e404b9ea44fa016442173
+run_name: inquisitive-shad-418
+run_uuid: db313616952e404b9ea44fa016442173
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506698408
+status: 3
+tags: []
+user_id: marialaustsen

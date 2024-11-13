@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/3d5f127d46894aab8578458de874b8cf/artifacts
+end_time: 1731506711387
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 3d5f127d46894aab8578458de874b8cf
+run_name: polite-bat-7
+run_uuid: 3d5f127d46894aab8578458de874b8cf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506706932
+status: 3
+tags: []
+user_id: marialaustsen

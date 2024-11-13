@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d402aca33e644df3a46006fd557b9627/artifacts
+end_time: 1731507125848
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: d402aca33e644df3a46006fd557b9627
+run_name: redolent-bat-232
+run_uuid: d402aca33e644df3a46006fd557b9627
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507121308
+status: 3
+tags: []
+user_id: marialaustsen

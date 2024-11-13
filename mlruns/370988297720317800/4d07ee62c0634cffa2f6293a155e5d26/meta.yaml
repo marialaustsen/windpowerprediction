@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4d07ee62c0634cffa2f6293a155e5d26/artifacts
+end_time: 1731521245874
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 4d07ee62c0634cffa2f6293a155e5d26
+run_name: upbeat-skink-822
+run_uuid: 4d07ee62c0634cffa2f6293a155e5d26
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731521244545
+status: 3
+tags: []
+user_id: marialaustsen

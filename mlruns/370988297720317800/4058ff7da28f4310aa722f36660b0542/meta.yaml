@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4058ff7da28f4310aa722f36660b0542/artifacts
+end_time: 1731526049965
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 4058ff7da28f4310aa722f36660b0542
+run_name: crawling-steed-675
+run_uuid: 4058ff7da28f4310aa722f36660b0542
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526045473
+status: 3
+tags: []
+user_id: marialaustsen

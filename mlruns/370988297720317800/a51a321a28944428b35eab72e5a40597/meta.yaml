@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a51a321a28944428b35eab72e5a40597/artifacts
+end_time: 1731514951440
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: a51a321a28944428b35eab72e5a40597
+run_name: intrigued-hen-177
+run_uuid: a51a321a28944428b35eab72e5a40597
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731514951399
+status: 4
+tags: []
+user_id: marialaustsen

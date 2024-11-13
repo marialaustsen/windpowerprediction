@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2053272b5b6d4c0e9ae1e14b567d62dd/artifacts
+end_time: 1731533626730
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 2053272b5b6d4c0e9ae1e14b567d62dd
+run_name: upbeat-squid-799
+run_uuid: 2053272b5b6d4c0e9ae1e14b567d62dd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533625572
+status: 3
+tags: []
+user_id: marialaustsen

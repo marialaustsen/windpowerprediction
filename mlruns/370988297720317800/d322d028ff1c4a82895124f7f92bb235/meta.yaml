@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d322d028ff1c4a82895124f7f92bb235/artifacts
+end_time: 1731535719047
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: d322d028ff1c4a82895124f7f92bb235
+run_name: abrasive-koi-229
+run_uuid: d322d028ff1c4a82895124f7f92bb235
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731535714499
+status: 3
+tags: []
+user_id: marialaustsen

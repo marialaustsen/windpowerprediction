@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d77d5a91f1ef42e6b04c284e5a5c9d5b/artifacts
+end_time: 1731527097025
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: d77d5a91f1ef42e6b04c284e5a5c9d5b
+run_name: whimsical-zebra-468
+run_uuid: d77d5a91f1ef42e6b04c284e5a5c9d5b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731527092418
+status: 3
+tags: []
+user_id: marialaustsen

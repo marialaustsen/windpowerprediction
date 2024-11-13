@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/859c4e26c7724e20af08381b65363877/artifacts
+end_time: 1731533387971
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 859c4e26c7724e20af08381b65363877
+run_name: rogue-stag-751
+run_uuid: 859c4e26c7724e20af08381b65363877
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533383500
+status: 3
+tags: []
+user_id: marialaustsen

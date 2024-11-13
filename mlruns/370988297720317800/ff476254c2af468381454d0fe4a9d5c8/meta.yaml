@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ff476254c2af468381454d0fe4a9d5c8/artifacts
+end_time: 1731522377586
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: ff476254c2af468381454d0fe4a9d5c8
+run_name: awesome-smelt-198
+run_uuid: ff476254c2af468381454d0fe4a9d5c8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522376431
+status: 3
+tags: []
+user_id: marialaustsen

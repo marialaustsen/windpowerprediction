@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/df0a5dfd4e284a6b96767c0cc4c9c081/artifacts
+end_time: 1731523480269
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: df0a5dfd4e284a6b96767c0cc4c9c081
+run_name: youthful-gull-319
+run_uuid: df0a5dfd4e284a6b96767c0cc4c9c081
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731523475816
+status: 3
+tags: []
+user_id: marialaustsen

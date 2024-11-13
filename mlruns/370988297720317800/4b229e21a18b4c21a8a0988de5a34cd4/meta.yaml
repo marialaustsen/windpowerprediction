@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4b229e21a18b4c21a8a0988de5a34cd4/artifacts
+end_time: 1731529828235
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 4b229e21a18b4c21a8a0988de5a34cd4
+run_name: abrasive-squid-936
+run_uuid: 4b229e21a18b4c21a8a0988de5a34cd4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731529823793
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5982a5f1bad045e294a817df2132d7d5/artifacts
+end_time: 1731505692792
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 5982a5f1bad045e294a817df2132d7d5
+run_name: sassy-grouse-231
+run_uuid: 5982a5f1bad045e294a817df2132d7d5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731505688348
+status: 3
+tags: []
+user_id: marialaustsen

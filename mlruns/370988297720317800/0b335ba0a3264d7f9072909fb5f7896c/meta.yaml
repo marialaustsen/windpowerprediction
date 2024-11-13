@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/0b335ba0a3264d7f9072909fb5f7896c/artifacts
+end_time: 1731533914319
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 0b335ba0a3264d7f9072909fb5f7896c
+run_name: shivering-toad-569
+run_uuid: 0b335ba0a3264d7f9072909fb5f7896c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533909896
+status: 3
+tags: []
+user_id: marialaustsen

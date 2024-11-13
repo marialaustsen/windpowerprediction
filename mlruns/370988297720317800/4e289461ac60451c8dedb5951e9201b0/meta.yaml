@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4e289461ac60451c8dedb5951e9201b0/artifacts
+end_time: 1731506610868
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 4e289461ac60451c8dedb5951e9201b0
+run_name: kindly-koi-401
+run_uuid: 4e289461ac60451c8dedb5951e9201b0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506609760
+status: 3
+tags: []
+user_id: marialaustsen

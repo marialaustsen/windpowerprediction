@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/65bd56cebaa64af39c563e6868be666b/artifacts
+end_time: 1731512057898
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 65bd56cebaa64af39c563e6868be666b
+run_name: ambitious-fowl-571
+run_uuid: 65bd56cebaa64af39c563e6868be666b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731512057866
+status: 4
+tags: []
+user_id: marialaustsen

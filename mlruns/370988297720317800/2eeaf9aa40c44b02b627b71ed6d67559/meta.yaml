@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2eeaf9aa40c44b02b627b71ed6d67559/artifacts
+end_time: 1731526890043
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 2eeaf9aa40c44b02b627b71ed6d67559
+run_name: abrasive-shark-200
+run_uuid: 2eeaf9aa40c44b02b627b71ed6d67559
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526888867
+status: 3
+tags: []
+user_id: marialaustsen

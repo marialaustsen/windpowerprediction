@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/575d3174e4e74cf6910d755c94879702/artifacts
+end_time: 1731522545908
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 575d3174e4e74cf6910d755c94879702
+run_name: enchanting-perch-692
+run_uuid: 575d3174e4e74cf6910d755c94879702
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522541488
+status: 3
+tags: []
+user_id: marialaustsen

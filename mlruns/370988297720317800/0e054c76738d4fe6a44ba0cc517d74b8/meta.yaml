@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/0e054c76738d4fe6a44ba0cc517d74b8/artifacts
+end_time: 1731503792264
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 0e054c76738d4fe6a44ba0cc517d74b8
+run_name: chill-tern-821
+run_uuid: 0e054c76738d4fe6a44ba0cc517d74b8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731503791024
+status: 3
+tags: []
+user_id: marialaustsen

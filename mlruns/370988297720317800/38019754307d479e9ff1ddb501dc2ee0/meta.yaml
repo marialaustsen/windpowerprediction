@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/38019754307d479e9ff1ddb501dc2ee0/artifacts
+end_time: 1731533490500
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 38019754307d479e9ff1ddb501dc2ee0
+run_name: secretive-shrew-879
+run_uuid: 38019754307d479e9ff1ddb501dc2ee0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533486042
+status: 3
+tags: []
+user_id: marialaustsen

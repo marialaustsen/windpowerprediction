@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/fc927970e47e43508fdc42f4ffce606a/artifacts
+end_time: 1731506731912
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: fc927970e47e43508fdc42f4ffce606a
+run_name: fearless-calf-676
+run_uuid: fc927970e47e43508fdc42f4ffce606a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506730711
+status: 3
+tags: []
+user_id: marialaustsen

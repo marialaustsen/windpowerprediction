@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/c8e7260a904c4148881a25c190c0ebf1/artifacts
+end_time: 1731506703354
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: c8e7260a904c4148881a25c190c0ebf1
+run_name: zealous-owl-912
+run_uuid: c8e7260a904c4148881a25c190c0ebf1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506702201
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/56430508c2184af2afccb4831fd71d31/artifacts
+end_time: 1731527084760
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 56430508c2184af2afccb4831fd71d31
+run_name: popular-newt-273
+run_uuid: 56430508c2184af2afccb4831fd71d31
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731527083626
+status: 3
+tags: []
+user_id: marialaustsen

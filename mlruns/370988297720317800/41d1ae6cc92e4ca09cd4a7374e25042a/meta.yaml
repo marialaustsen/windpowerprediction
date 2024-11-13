@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/41d1ae6cc92e4ca09cd4a7374e25042a/artifacts
+end_time: 1731521284054
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 41d1ae6cc92e4ca09cd4a7374e25042a
+run_name: powerful-carp-747
+run_uuid: 41d1ae6cc92e4ca09cd4a7374e25042a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731521282834
+status: 3
+tags: []
+user_id: marialaustsen

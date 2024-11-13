@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/228664022d5d4cdab45e17e4784f2f73/artifacts
+end_time: 1731523388459
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 228664022d5d4cdab45e17e4784f2f73
+run_name: thoughtful-hen-352
+run_uuid: 228664022d5d4cdab45e17e4784f2f73
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731523384023
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/17cdd848203f4193a183af4be9eda660/artifacts
+end_time: 1731526361648
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 17cdd848203f4193a183af4be9eda660
+run_name: rambunctious-jay-654
+run_uuid: 17cdd848203f4193a183af4be9eda660
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526361611
+status: 4
+tags: []
+user_id: marialaustsen

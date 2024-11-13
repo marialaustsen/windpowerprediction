@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/cdd073659d91492a8e3712a46944782d/artifacts
+end_time: 1731541364667
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: cdd073659d91492a8e3712a46944782d
+run_name: overjoyed-hound-219
+run_uuid: cdd073659d91492a8e3712a46944782d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731541360143
+status: 3
+tags: []
+user_id: marialaustsen

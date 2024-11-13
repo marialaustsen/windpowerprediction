@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/107ffedc859147619ef2b1945dd9cc1e/artifacts
+end_time: 1731538687072
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 107ffedc859147619ef2b1945dd9cc1e
+run_name: dapper-moth-753
+run_uuid: 107ffedc859147619ef2b1945dd9cc1e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538685931
+status: 3
+tags: []
+user_id: marialaustsen

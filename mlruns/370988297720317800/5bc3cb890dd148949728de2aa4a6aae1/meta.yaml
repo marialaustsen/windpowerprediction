@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5bc3cb890dd148949728de2aa4a6aae1/artifacts
+end_time: 1731538852962
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 5bc3cb890dd148949728de2aa4a6aae1
+run_name: legendary-yak-592
+run_uuid: 5bc3cb890dd148949728de2aa4a6aae1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538851863
+status: 3
+tags: []
+user_id: marialaustsen

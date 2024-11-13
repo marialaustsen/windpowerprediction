@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/65ff302908884d7db25f827ef7b567aa/artifacts
+end_time: 1731538940056
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 65ff302908884d7db25f827ef7b567aa
+run_name: angry-goat-589
+run_uuid: 65ff302908884d7db25f827ef7b567aa
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538938861
+status: 3
+tags: []
+user_id: marialaustsen

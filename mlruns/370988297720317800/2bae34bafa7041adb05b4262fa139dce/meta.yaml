@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2bae34bafa7041adb05b4262fa139dce/artifacts
+end_time: 1731538582224
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 2bae34bafa7041adb05b4262fa139dce
+run_name: legendary-carp-127
+run_uuid: 2bae34bafa7041adb05b4262fa139dce
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538577613
+status: 3
+tags: []
+user_id: marialaustsen

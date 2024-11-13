@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4528a9aa87c74cfab0398fdbee31c77f/artifacts
+end_time: 1731538862235
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 4528a9aa87c74cfab0398fdbee31c77f
+run_name: adorable-dove-283
+run_uuid: 4528a9aa87c74cfab0398fdbee31c77f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538857687
+status: 3
+tags: []
+user_id: marialaustsen

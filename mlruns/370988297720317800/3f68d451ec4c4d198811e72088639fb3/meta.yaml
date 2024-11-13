@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/3f68d451ec4c4d198811e72088639fb3/artifacts
+end_time: 1731538571226
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 3f68d451ec4c4d198811e72088639fb3
+run_name: suave-squid-68
+run_uuid: 3f68d451ec4c4d198811e72088639fb3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538570065
+status: 3
+tags: []
+user_id: marialaustsen

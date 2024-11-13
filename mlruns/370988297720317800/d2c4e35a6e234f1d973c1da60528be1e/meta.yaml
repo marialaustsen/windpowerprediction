@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d2c4e35a6e234f1d973c1da60528be1e/artifacts
+end_time: 1731538582224
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: d2c4e35a6e234f1d973c1da60528be1e
+run_name: upset-boar-230
+run_uuid: d2c4e35a6e234f1d973c1da60528be1e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538577613
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/726232c3f03640ef96d5e6edc36b0076/artifacts
+end_time: 1731544724697
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 726232c3f03640ef96d5e6edc36b0076
+run_name: silent-newt-602
+run_uuid: 726232c3f03640ef96d5e6edc36b0076
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731544720186
+status: 3
+tags: []
+user_id: marialaustsen

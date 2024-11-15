@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2dd3df731e99469a95ffeb71c9e39841/artifacts
+end_time: 1731544715228
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: active
+run_id: 2dd3df731e99469a95ffeb71c9e39841
+run_name: invincible-doe-954
+run_uuid: 2dd3df731e99469a95ffeb71c9e39841
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731544714104
+status: 3
+tags: []
+user_id: marialaustsen

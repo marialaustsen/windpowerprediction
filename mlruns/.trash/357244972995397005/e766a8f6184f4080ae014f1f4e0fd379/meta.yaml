@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/357244972995397005/e766a8f6184f4080ae014f1f4e0fd379/artifacts
+deleted_time: 1731779661612
+end_time: 1731779331101
+entry_point_name: ''
+experiment_id: '357244972995397005'
+lifecycle_stage: deleted
+run_id: e766a8f6184f4080ae014f1f4e0fd379
+run_name: placid-yak-413
+run_uuid: e766a8f6184f4080ae014f1f4e0fd379
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731779330037
+status: 3
+tags: []
+user_id: marialaustsen

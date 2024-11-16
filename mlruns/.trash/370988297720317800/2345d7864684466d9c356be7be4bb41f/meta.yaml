@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2345d7864684466d9c356be7be4bb41f/artifacts
+deleted_time: 1731775157237
+end_time: 1731528136136
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 2345d7864684466d9c356be7be4bb41f
+run_name: capricious-ant-124
+run_uuid: 2345d7864684466d9c356be7be4bb41f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731528131125
+status: 3
+tags: []
+user_id: marialaustsen

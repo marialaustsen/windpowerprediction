@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/357244972995397005/4dfb726ead934be0a534e5215362c255/artifacts
+deleted_time: 1731779661612
+end_time: 1731779329939
+entry_point_name: ''
+experiment_id: '357244972995397005'
+lifecycle_stage: deleted
+run_id: 4dfb726ead934be0a534e5215362c255
+run_name: whimsical-crane-247
+run_uuid: 4dfb726ead934be0a534e5215362c255
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731779328902
+status: 3
+tags: []
+user_id: marialaustsen

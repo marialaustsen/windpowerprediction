@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2d593238dfd54eca9b6df4b80cbf80c7/artifacts
+deleted_time: 1731775157237
+end_time: 1731751517463
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 2d593238dfd54eca9b6df4b80cbf80c7
+run_name: bittersweet-flea-250
+run_uuid: 2d593238dfd54eca9b6df4b80cbf80c7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751516398
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/3cf75da1ce404f92a4f7c1df493fc65c/artifacts
+deleted_time: 1731775157237
+end_time: 1731751695550
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 3cf75da1ce404f92a4f7c1df493fc65c
+run_name: gaudy-snake-199
+run_uuid: 3cf75da1ce404f92a4f7c1df493fc65c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751691019
+status: 3
+tags: []
+user_id: marialaustsen

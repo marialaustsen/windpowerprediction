@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/df909f3685364b8ead7772441e3273ad/artifacts
+deleted_time: 1731775157237
+end_time: 1731691388172
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: df909f3685364b8ead7772441e3273ad
+run_name: unleashed-hare-233
+run_uuid: df909f3685364b8ead7772441e3273ad
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691383806
+status: 3
+tags: []
+user_id: marialaustsen

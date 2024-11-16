@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/e669d9d582dc4dfa9422cd71619479df/artifacts
+deleted_time: 1731775157237
+end_time: 1731505681906
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: e669d9d582dc4dfa9422cd71619479df
+run_name: shivering-vole-168
+run_uuid: e669d9d582dc4dfa9422cd71619479df
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731505680794
+status: 3
+tags: []
+user_id: marialaustsen

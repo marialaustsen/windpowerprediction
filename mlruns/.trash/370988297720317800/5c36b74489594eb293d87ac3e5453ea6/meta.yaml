@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5c36b74489594eb293d87ac3e5453ea6/artifacts
+deleted_time: 1731775157237
+end_time: 1731506799029
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 5c36b74489594eb293d87ac3e5453ea6
+run_name: respected-horse-148
+run_uuid: 5c36b74489594eb293d87ac3e5453ea6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506794493
+status: 3
+tags: []
+user_id: marialaustsen

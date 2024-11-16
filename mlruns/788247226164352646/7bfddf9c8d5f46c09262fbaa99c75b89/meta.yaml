@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/7bfddf9c8d5f46c09262fbaa99c75b89/artifacts
+end_time: 1731786859253
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: 7bfddf9c8d5f46c09262fbaa99c75b89
+run_name: flawless-dolphin-574
+run_uuid: 7bfddf9c8d5f46c09262fbaa99c75b89
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731786858046
+status: 3
+tags: []
+user_id: marialaustsen

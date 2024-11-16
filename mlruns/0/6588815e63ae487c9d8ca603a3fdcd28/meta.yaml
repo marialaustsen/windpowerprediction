@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/6588815e63ae487c9d8ca603a3fdcd28/artifacts
+end_time: 1731776237049
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6588815e63ae487c9d8ca603a3fdcd28
+run_name: debonair-gnu-36
+run_uuid: 6588815e63ae487c9d8ca603a3fdcd28
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776235950
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/15831e2e9cb544b485e3624ca73c4614/artifacts
+deleted_time: 1731775157237
+end_time: 1731414621770
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 15831e2e9cb544b485e3624ca73c4614
+run_name: luxuriant-snail-684
+run_uuid: 15831e2e9cb544b485e3624ca73c4614
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731414617954
+status: 3
+tags: []
+user_id: marialaustsen

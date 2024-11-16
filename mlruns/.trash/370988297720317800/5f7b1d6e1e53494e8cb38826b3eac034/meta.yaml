@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5f7b1d6e1e53494e8cb38826b3eac034/artifacts
+deleted_time: 1731775157237
+end_time: 1731751487698
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 5f7b1d6e1e53494e8cb38826b3eac034
+run_name: merciful-mole-513
+run_uuid: 5f7b1d6e1e53494e8cb38826b3eac034
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751486620
+status: 3
+tags: []
+user_id: marialaustsen

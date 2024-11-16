@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/3202a72fd780445d834d638e1cf7bc27/artifacts
+deleted_time: 1731775157237
+end_time: 1731691224460
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 3202a72fd780445d834d638e1cf7bc27
+run_name: fearless-stag-855
+run_uuid: 3202a72fd780445d834d638e1cf7bc27
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691220094
+status: 3
+tags: []
+user_id: marialaustsen

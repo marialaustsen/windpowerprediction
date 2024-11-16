@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/87faf99fc6e5469690677be536c71eee/artifacts
+deleted_time: 1731775157237
+end_time: 1731510855341
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 87faf99fc6e5469690677be536c71eee
+run_name: crawling-bee-538
+run_uuid: 87faf99fc6e5469690677be536c71eee
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731510855315
+status: 4
+tags: []
+user_id: marialaustsen

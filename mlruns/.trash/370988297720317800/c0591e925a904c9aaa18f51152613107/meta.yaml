@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/c0591e925a904c9aaa18f51152613107/artifacts
+deleted_time: 1731775157237
+end_time: 1731685703857
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: c0591e925a904c9aaa18f51152613107
+run_name: victorious-stag-87
+run_uuid: c0591e925a904c9aaa18f51152613107
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731685699504
+status: 3
+tags: []
+user_id: marialaustsen

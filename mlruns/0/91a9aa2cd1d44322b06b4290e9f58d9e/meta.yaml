@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/91a9aa2cd1d44322b06b4290e9f58d9e/artifacts
+end_time: 1731776109339
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 91a9aa2cd1d44322b06b4290e9f58d9e
+run_name: adorable-seal-599
+run_uuid: 91a9aa2cd1d44322b06b4290e9f58d9e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776108196
+status: 3
+tags: []
+user_id: marialaustsen

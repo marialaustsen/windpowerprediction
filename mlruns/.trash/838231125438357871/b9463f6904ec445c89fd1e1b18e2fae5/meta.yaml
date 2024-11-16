@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/838231125438357871/b9463f6904ec445c89fd1e1b18e2fae5/artifacts
+deleted_time: 1731780911060
+end_time: 1731780763109
+entry_point_name: ''
+experiment_id: '838231125438357871'
+lifecycle_stage: deleted
+run_id: b9463f6904ec445c89fd1e1b18e2fae5
+run_name: resilient-sloth-821
+run_uuid: b9463f6904ec445c89fd1e1b18e2fae5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731780761964
+status: 3
+tags: []
+user_id: marialaustsen

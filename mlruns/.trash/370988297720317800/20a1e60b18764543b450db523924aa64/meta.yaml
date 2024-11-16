@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/20a1e60b18764543b450db523924aa64/artifacts
+deleted_time: 1731775157237
+end_time: 1731764851932
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 20a1e60b18764543b450db523924aa64
+run_name: kindly-whale-145
+run_uuid: 20a1e60b18764543b450db523924aa64
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731764850838
+status: 3
+tags: []
+user_id: marialaustsen

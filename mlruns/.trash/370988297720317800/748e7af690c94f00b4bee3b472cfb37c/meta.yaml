@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/748e7af690c94f00b4bee3b472cfb37c/artifacts
+deleted_time: 1731775157237
+end_time: 1731505439561
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 748e7af690c94f00b4bee3b472cfb37c
+run_name: useful-whale-410
+run_uuid: 748e7af690c94f00b4bee3b472cfb37c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731505435153
+status: 3
+tags: []
+user_id: marialaustsen

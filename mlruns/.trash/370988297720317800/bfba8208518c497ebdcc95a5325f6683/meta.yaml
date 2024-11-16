@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/bfba8208518c497ebdcc95a5325f6683/artifacts
+deleted_time: 1731775157237
+end_time: 1731772296100
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: bfba8208518c497ebdcc95a5325f6683
+run_name: defiant-mule-2
+run_uuid: bfba8208518c497ebdcc95a5325f6683
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731772243003
+status: 3
+tags: []
+user_id: marialaustsen

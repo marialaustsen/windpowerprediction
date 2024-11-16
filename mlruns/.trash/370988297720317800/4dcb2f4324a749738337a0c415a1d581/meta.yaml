@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4dcb2f4324a749738337a0c415a1d581/artifacts
+deleted_time: 1731775157237
+end_time: 1731544724697
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 4dcb2f4324a749738337a0c415a1d581
+run_name: abrasive-bear-832
+run_uuid: 4dcb2f4324a749738337a0c415a1d581
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731544720186
+status: 3
+tags: []
+user_id: marialaustsen

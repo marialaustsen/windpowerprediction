@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/131c08b0d810467aa9a6d2d167fe5ac3/artifacts
+deleted_time: 1731775157237
+end_time: 1731507079833
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 131c08b0d810467aa9a6d2d167fe5ac3
+run_name: abrasive-cow-309
+run_uuid: 131c08b0d810467aa9a6d2d167fe5ac3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507075172
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/156ebf7efb1940f085a5ea18eac61d9e/artifacts
+deleted_time: 1731775157237
+end_time: 1731773526307
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 156ebf7efb1940f085a5ea18eac61d9e
+run_name: learned-penguin-884
+run_uuid: 156ebf7efb1940f085a5ea18eac61d9e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731773474283
+status: 3
+tags: []
+user_id: marialaustsen

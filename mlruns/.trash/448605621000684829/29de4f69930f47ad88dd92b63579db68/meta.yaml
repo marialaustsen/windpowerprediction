@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/448605621000684829/29de4f69930f47ad88dd92b63579db68/artifacts
+deleted_time: 1731778481712
+end_time: 1731778310655
+entry_point_name: ''
+experiment_id: '448605621000684829'
+lifecycle_stage: deleted
+run_id: 29de4f69930f47ad88dd92b63579db68
+run_name: traveling-koi-832
+run_uuid: 29de4f69930f47ad88dd92b63579db68
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731778309438
+status: 3
+tags: []
+user_id: marialaustsen

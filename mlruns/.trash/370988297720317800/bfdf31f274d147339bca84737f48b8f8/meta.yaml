@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/bfdf31f274d147339bca84737f48b8f8/artifacts
+deleted_time: 1731775157237
+end_time: 1731764850756
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: bfdf31f274d147339bca84737f48b8f8
+run_name: victorious-horse-864
+run_uuid: bfdf31f274d147339bca84737f48b8f8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731764849716
+status: 3
+tags: []
+user_id: marialaustsen

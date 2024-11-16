@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/c9c20ce7ab91484cb539161f0d1e9e06/artifacts
+end_time: 1731779868772
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c9c20ce7ab91484cb539161f0d1e9e06
+run_name: resilient-zebra-759
+run_uuid: c9c20ce7ab91484cb539161f0d1e9e06
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731779867609
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/27248f7c3ed045d48460064120c56896/artifacts
+end_time: 1731787493113
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: active
+run_id: 27248f7c3ed045d48460064120c56896
+run_name: upbeat-kite-410
+run_uuid: 27248f7c3ed045d48460064120c56896
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731787490778
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/bf20172c64d74a42ab2eb20f36d347a7/artifacts
+deleted_time: 1731775157237
+end_time: 1731538750081
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: bf20172c64d74a42ab2eb20f36d347a7
+run_name: salty-chimp-621
+run_uuid: bf20172c64d74a42ab2eb20f36d347a7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538745659
+status: 3
+tags: []
+user_id: marialaustsen

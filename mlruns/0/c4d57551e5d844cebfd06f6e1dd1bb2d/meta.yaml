@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/c4d57551e5d844cebfd06f6e1dd1bb2d/artifacts
+end_time: 1731776112075
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c4d57551e5d844cebfd06f6e1dd1bb2d
+run_name: upset-shrew-718
+run_uuid: c4d57551e5d844cebfd06f6e1dd1bb2d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776110756
+status: 3
+tags: []
+user_id: marialaustsen

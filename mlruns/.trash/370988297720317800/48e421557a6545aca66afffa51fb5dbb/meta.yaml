@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/48e421557a6545aca66afffa51fb5dbb/artifacts
+deleted_time: 1731775157237
+end_time: 1731750574410
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 48e421557a6545aca66afffa51fb5dbb
+run_name: dashing-grouse-388
+run_uuid: 48e421557a6545aca66afffa51fb5dbb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731750569997
+status: 3
+tags: []
+user_id: marialaustsen

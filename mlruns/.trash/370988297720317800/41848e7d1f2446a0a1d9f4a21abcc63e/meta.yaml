@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/41848e7d1f2446a0a1d9f4a21abcc63e/artifacts
+deleted_time: 1731775157237
+end_time: 1731507125848
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 41848e7d1f2446a0a1d9f4a21abcc63e
+run_name: rogue-mink-162
+run_uuid: 41848e7d1f2446a0a1d9f4a21abcc63e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507121308
+status: 3
+tags: []
+user_id: marialaustsen

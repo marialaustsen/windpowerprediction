@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/8e4b20012a4540ce8fa887584ff786bc/artifacts
+deleted_time: 1731775157237
+end_time: 1731691217926
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 8e4b20012a4540ce8fa887584ff786bc
+run_name: merciful-ape-344
+run_uuid: 8e4b20012a4540ce8fa887584ff786bc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691216789
+status: 3
+tags: []
+user_id: marialaustsen

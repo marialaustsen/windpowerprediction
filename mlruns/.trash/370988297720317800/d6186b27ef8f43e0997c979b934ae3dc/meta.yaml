@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d6186b27ef8f43e0997c979b934ae3dc/artifacts
+deleted_time: 1731775157237
+end_time: 1731520492828
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: d6186b27ef8f43e0997c979b934ae3dc
+run_name: enchanting-foal-324
+run_uuid: d6186b27ef8f43e0997c979b934ae3dc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731520491532
+status: 3
+tags: []
+user_id: marialaustsen

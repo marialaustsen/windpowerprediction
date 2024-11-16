@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/eb0eeb7bbce0479cbdd34010ad2c2b09/artifacts
+deleted_time: 1731775157237
+end_time: 1731538784954
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: eb0eeb7bbce0479cbdd34010ad2c2b09
+run_name: sincere-auk-368
+run_uuid: eb0eeb7bbce0479cbdd34010ad2c2b09
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538783809
+status: 3
+tags: []
+user_id: marialaustsen

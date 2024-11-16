@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/414958548922396705/27a93635447445fc82982e8de6849645/artifacts
+deleted_time: 1731779659576
+end_time: 1731778539930
+entry_point_name: ''
+experiment_id: '414958548922396705'
+lifecycle_stage: deleted
+run_id: 27a93635447445fc82982e8de6849645
+run_name: smiling-doe-598
+run_uuid: 27a93635447445fc82982e8de6849645
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731778538814
+status: 3
+tags: []
+user_id: marialaustsen

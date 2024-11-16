@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ecbaa9add7d147f187a9fc262cf8d88f/artifacts
+deleted_time: 1731775157237
+end_time: 1731691853432
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: ecbaa9add7d147f187a9fc262cf8d88f
+run_name: clumsy-shad-609
+run_uuid: ecbaa9add7d147f187a9fc262cf8d88f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691849001
+status: 3
+tags: []
+user_id: marialaustsen

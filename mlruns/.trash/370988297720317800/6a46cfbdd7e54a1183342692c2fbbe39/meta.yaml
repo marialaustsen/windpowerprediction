@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/6a46cfbdd7e54a1183342692c2fbbe39/artifacts
+deleted_time: 1731775157237
+end_time: 1731751565311
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 6a46cfbdd7e54a1183342692c2fbbe39
+run_name: monumental-lynx-98
+run_uuid: 6a46cfbdd7e54a1183342692c2fbbe39
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751564198
+status: 3
+tags: []
+user_id: marialaustsen

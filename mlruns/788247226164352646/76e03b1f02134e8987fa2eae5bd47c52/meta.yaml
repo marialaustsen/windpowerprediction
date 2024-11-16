@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/76e03b1f02134e8987fa2eae5bd47c52/artifacts
+end_time: 1731787449262
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: 76e03b1f02134e8987fa2eae5bd47c52
+run_name: delightful-snake-472
+run_uuid: 76e03b1f02134e8987fa2eae5bd47c52
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731787448174
+status: 3
+tags: []
+user_id: marialaustsen

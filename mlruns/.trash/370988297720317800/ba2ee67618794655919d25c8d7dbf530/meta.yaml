@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ba2ee67618794655919d25c8d7dbf530/artifacts
+deleted_time: 1731775157237
+end_time: 1731511121744
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: ba2ee67618794655919d25c8d7dbf530
+run_name: loud-worm-500
+run_uuid: ba2ee67618794655919d25c8d7dbf530
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731511121712
+status: 4
+tags: []
+user_id: marialaustsen

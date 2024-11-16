@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a486818ecdda4ee5b7b10c3aa8affff8/artifacts
+deleted_time: 1731775157237
+end_time: 1731538987553
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a486818ecdda4ee5b7b10c3aa8affff8
+run_name: orderly-goat-128
+run_uuid: a486818ecdda4ee5b7b10c3aa8affff8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538982944
+status: 3
+tags: []
+user_id: marialaustsen

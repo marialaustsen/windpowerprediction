@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/91d27c47b5e84f80b72d40edec846fef/artifacts
+deleted_time: 1731775157237
+end_time: 1731507079833
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 91d27c47b5e84f80b72d40edec846fef
+run_name: rambunctious-rook-22
+run_uuid: 91d27c47b5e84f80b72d40edec846fef
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507075172
+status: 3
+tags: []
+user_id: marialaustsen

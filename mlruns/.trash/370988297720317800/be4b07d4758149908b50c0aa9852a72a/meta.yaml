@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/be4b07d4758149908b50c0aa9852a72a/artifacts
+deleted_time: 1731775157237
+end_time: 1731538796922
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: be4b07d4758149908b50c0aa9852a72a
+run_name: bald-wasp-378
+run_uuid: be4b07d4758149908b50c0aa9852a72a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538792463
+status: 3
+tags: []
+user_id: marialaustsen

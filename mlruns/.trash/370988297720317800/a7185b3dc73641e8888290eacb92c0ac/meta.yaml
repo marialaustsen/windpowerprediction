@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a7185b3dc73641e8888290eacb92c0ac/artifacts
+deleted_time: 1731775157237
+end_time: 1731533190231
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a7185b3dc73641e8888290eacb92c0ac
+run_name: respected-fish-570
+run_uuid: a7185b3dc73641e8888290eacb92c0ac
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533189064
+status: 3
+tags: []
+user_id: marialaustsen

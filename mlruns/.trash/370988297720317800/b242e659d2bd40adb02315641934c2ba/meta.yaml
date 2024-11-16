@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/b242e659d2bd40adb02315641934c2ba/artifacts
+deleted_time: 1731775157237
+end_time: 1731770497686
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: b242e659d2bd40adb02315641934c2ba
+run_name: abrasive-shrew-392
+run_uuid: b242e659d2bd40adb02315641934c2ba
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731770478613
+status: 3
+tags: []
+user_id: marialaustsen

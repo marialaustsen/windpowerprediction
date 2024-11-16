@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/414958548922396705/5d6aeee5bd684f90bc85a554af1647a7/artifacts
+deleted_time: 1731779659576
+end_time: 1731779025887
+entry_point_name: ''
+experiment_id: '414958548922396705'
+lifecycle_stage: deleted
+run_id: 5d6aeee5bd684f90bc85a554af1647a7
+run_name: bald-sloth-234
+run_uuid: 5d6aeee5bd684f90bc85a554af1647a7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731779024765
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/25f4e0bed74540ff82b2b8a520a46317/artifacts
+deleted_time: 1731775157237
+end_time: 1731771037053
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 25f4e0bed74540ff82b2b8a520a46317
+run_name: adorable-finch-816
+run_uuid: 25f4e0bed74540ff82b2b8a520a46317
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731771035894
+status: 3
+tags: []
+user_id: marialaustsen

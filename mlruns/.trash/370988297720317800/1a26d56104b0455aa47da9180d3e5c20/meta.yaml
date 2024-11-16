@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/1a26d56104b0455aa47da9180d3e5c20/artifacts
+deleted_time: 1731775157237
+end_time: 1731525971193
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 1a26d56104b0455aa47da9180d3e5c20
+run_name: skillful-wren-90
+run_uuid: 1a26d56104b0455aa47da9180d3e5c20
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731525966718
+status: 3
+tags: []
+user_id: marialaustsen

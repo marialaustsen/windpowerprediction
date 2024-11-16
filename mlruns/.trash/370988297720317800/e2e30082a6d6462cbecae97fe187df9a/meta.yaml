@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/e2e30082a6d6462cbecae97fe187df9a/artifacts
+deleted_time: 1731775157237
+end_time: 1731507042328
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: e2e30082a6d6462cbecae97fe187df9a
+run_name: upbeat-trout-573
+run_uuid: e2e30082a6d6462cbecae97fe187df9a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507041156
+status: 3
+tags: []
+user_id: marialaustsen

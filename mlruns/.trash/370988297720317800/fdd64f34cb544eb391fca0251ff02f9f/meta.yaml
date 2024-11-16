@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/fdd64f34cb544eb391fca0251ff02f9f/artifacts
+deleted_time: 1731775157237
+end_time: 1731691213243
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: fdd64f34cb544eb391fca0251ff02f9f
+run_name: abrasive-stoat-550
+run_uuid: fdd64f34cb544eb391fca0251ff02f9f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691212212
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/12864ba670074fc3a1cafaf29e18de9c/artifacts
+deleted_time: 1731775157237
+end_time: 1731538750081
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 12864ba670074fc3a1cafaf29e18de9c
+run_name: treasured-carp-852
+run_uuid: 12864ba670074fc3a1cafaf29e18de9c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538745659
+status: 3
+tags: []
+user_id: marialaustsen

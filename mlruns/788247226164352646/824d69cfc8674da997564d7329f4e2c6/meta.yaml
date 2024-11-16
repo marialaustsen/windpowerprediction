@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/824d69cfc8674da997564d7329f4e2c6/artifacts
+end_time: 1731788945549
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: 824d69cfc8674da997564d7329f4e2c6
+run_name: wistful-sponge-71
+run_uuid: 824d69cfc8674da997564d7329f4e2c6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788890840
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d478c93278bb4d9f8d7e785186fdfce7/artifacts
+deleted_time: 1731775157237
+end_time: 1731751454774
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: d478c93278bb4d9f8d7e785186fdfce7
+run_name: rogue-gull-911
+run_uuid: d478c93278bb4d9f8d7e785186fdfce7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751453684
+status: 3
+tags: []
+user_id: marialaustsen

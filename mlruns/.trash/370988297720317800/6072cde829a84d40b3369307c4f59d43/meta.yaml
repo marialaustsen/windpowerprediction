@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/6072cde829a84d40b3369307c4f59d43/artifacts
+deleted_time: 1731775157237
+end_time: 1731691922235
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 6072cde829a84d40b3369307c4f59d43
+run_name: dashing-snipe-580
+run_uuid: 6072cde829a84d40b3369307c4f59d43
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691917789
+status: 3
+tags: []
+user_id: marialaustsen

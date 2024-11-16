@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2abd5f21e9104ba3b4f0cbb72b594144/artifacts
+deleted_time: 1731775157237
+end_time: 1731526043197
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 2abd5f21e9104ba3b4f0cbb72b594144
+run_name: valuable-grouse-927
+run_uuid: 2abd5f21e9104ba3b4f0cbb72b594144
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526042023
+status: 3
+tags: []
+user_id: marialaustsen

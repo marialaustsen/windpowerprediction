@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a80bb13517174755a189fa8d621862e4/artifacts
+deleted_time: 1731775157237
+end_time: 1731751516303
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a80bb13517174755a189fa8d621862e4
+run_name: popular-sloth-300
+run_uuid: a80bb13517174755a189fa8d621862e4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751515269
+status: 3
+tags: []
+user_id: marialaustsen

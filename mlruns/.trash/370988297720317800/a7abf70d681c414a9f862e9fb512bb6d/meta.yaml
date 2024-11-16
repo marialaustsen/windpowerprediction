@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a7abf70d681c414a9f862e9fb512bb6d/artifacts
+deleted_time: 1731775157237
+end_time: 1731413845021
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a7abf70d681c414a9f862e9fb512bb6d
+run_name: hilarious-bass-415
+run_uuid: a7abf70d681c414a9f862e9fb512bb6d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731413843969
+status: 3
+tags: []
+user_id: marialaustsen

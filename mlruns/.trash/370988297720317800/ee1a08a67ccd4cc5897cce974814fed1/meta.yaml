@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ee1a08a67ccd4cc5897cce974814fed1/artifacts
+deleted_time: 1731775157237
+end_time: 1731526979872
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: ee1a08a67ccd4cc5897cce974814fed1
+run_name: shivering-hare-553
+run_uuid: ee1a08a67ccd4cc5897cce974814fed1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526975484
+status: 3
+tags: []
+user_id: marialaustsen

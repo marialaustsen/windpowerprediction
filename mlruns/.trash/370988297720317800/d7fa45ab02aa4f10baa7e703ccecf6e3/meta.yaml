@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d7fa45ab02aa4f10baa7e703ccecf6e3/artifacts
+deleted_time: 1731775157237
+end_time: 1731691911041
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: d7fa45ab02aa4f10baa7e703ccecf6e3
+run_name: abundant-lynx-678
+run_uuid: d7fa45ab02aa4f10baa7e703ccecf6e3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691909993
+status: 3
+tags: []
+user_id: marialaustsen

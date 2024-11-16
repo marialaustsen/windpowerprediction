@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/414958548922396705/09d9219540bd463393f042d00be3eec4/artifacts
+deleted_time: 1731779659576
+end_time: 1731778597228
+entry_point_name: ''
+experiment_id: '414958548922396705'
+lifecycle_stage: deleted
+run_id: 09d9219540bd463393f042d00be3eec4
+run_name: omniscient-zebra-441
+run_uuid: 09d9219540bd463393f042d00be3eec4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731778544708
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4d157f9e4c8a4bfaac314690b0f5fbc7/artifacts
+deleted_time: 1731775157237
+end_time: 1731764259862
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 4d157f9e4c8a4bfaac314690b0f5fbc7
+run_name: smiling-sloth-437
+run_uuid: 4d157f9e4c8a4bfaac314690b0f5fbc7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731764259838
+status: 4
+tags: []
+user_id: marialaustsen

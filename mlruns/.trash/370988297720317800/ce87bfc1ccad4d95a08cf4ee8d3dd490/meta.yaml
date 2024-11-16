@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ce87bfc1ccad4d95a08cf4ee8d3dd490/artifacts
+deleted_time: 1731775157237
+end_time: 1731751695550
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: ce87bfc1ccad4d95a08cf4ee8d3dd490
+run_name: judicious-pig-163
+run_uuid: ce87bfc1ccad4d95a08cf4ee8d3dd490
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751691019
+status: 3
+tags: []
+user_id: marialaustsen

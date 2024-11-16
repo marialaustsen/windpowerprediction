@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/414958548922396705/7eb25cf6b2604393ba92d4a986025ab4/artifacts
+deleted_time: 1731779659576
+end_time: 1731778597228
+entry_point_name: ''
+experiment_id: '414958548922396705'
+lifecycle_stage: deleted
+run_id: 7eb25cf6b2604393ba92d4a986025ab4
+run_name: spiffy-kite-390
+run_uuid: 7eb25cf6b2604393ba92d4a986025ab4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731778544708
+status: 3
+tags: []
+user_id: marialaustsen

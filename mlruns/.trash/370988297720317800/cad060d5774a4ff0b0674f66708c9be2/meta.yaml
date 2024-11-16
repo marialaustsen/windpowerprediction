@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/cad060d5774a4ff0b0674f66708c9be2/artifacts
+deleted_time: 1731775157237
+end_time: 1731691893961
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: cad060d5774a4ff0b0674f66708c9be2
+run_name: defiant-bat-94
+run_uuid: cad060d5774a4ff0b0674f66708c9be2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691892868
+status: 3
+tags: []
+user_id: marialaustsen

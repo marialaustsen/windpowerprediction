@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4889bc02f42e41c49b0a03ad1c188fef/artifacts
+deleted_time: 1731775157237
+end_time: 1731534003604
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 4889bc02f42e41c49b0a03ad1c188fef
+run_name: gifted-finch-854
+run_uuid: 4889bc02f42e41c49b0a03ad1c188fef
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533999107
+status: 3
+tags: []
+user_id: marialaustsen

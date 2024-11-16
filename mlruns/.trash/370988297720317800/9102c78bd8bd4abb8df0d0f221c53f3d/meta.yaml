@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/9102c78bd8bd4abb8df0d0f221c53f3d/artifacts
+deleted_time: 1731775157237
+end_time: 1731538910851
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 9102c78bd8bd4abb8df0d0f221c53f3d
+run_name: popular-ram-732
+run_uuid: 9102c78bd8bd4abb8df0d0f221c53f3d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538906368
+status: 3
+tags: []
+user_id: marialaustsen

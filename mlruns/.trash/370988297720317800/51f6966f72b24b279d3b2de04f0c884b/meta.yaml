@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/51f6966f72b24b279d3b2de04f0c884b/artifacts
+deleted_time: 1731775157237
+end_time: 1731764836213
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 51f6966f72b24b279d3b2de04f0c884b
+run_name: youthful-shrew-309
+run_uuid: 51f6966f72b24b279d3b2de04f0c884b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731764835026
+status: 3
+tags: []
+user_id: marialaustsen

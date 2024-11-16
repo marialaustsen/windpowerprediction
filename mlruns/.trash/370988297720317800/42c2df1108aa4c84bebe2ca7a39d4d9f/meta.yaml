@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/42c2df1108aa4c84bebe2ca7a39d4d9f/artifacts
+deleted_time: 1731775157237
+end_time: 1731533629277
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 42c2df1108aa4c84bebe2ca7a39d4d9f
+run_name: legendary-toad-210
+run_uuid: 42c2df1108aa4c84bebe2ca7a39d4d9f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533628110
+status: 3
+tags: []
+user_id: marialaustsen

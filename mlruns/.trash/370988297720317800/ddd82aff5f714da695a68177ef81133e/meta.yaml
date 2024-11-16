@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ddd82aff5f714da695a68177ef81133e/artifacts
+deleted_time: 1731775157237
+end_time: 1731751695628
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: ddd82aff5f714da695a68177ef81133e
+run_name: secretive-worm-458
+run_uuid: ddd82aff5f714da695a68177ef81133e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751691019
+status: 3
+tags: []
+user_id: marialaustsen

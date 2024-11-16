@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2f4b9342c9b24f8c87d572782f4b30e1/artifacts
+deleted_time: 1731775157237
+end_time: 1731507071553
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 2f4b9342c9b24f8c87d572782f4b30e1
+run_name: skillful-bass-313
+run_uuid: 2f4b9342c9b24f8c87d572782f4b30e1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507070378
+status: 3
+tags: []
+user_id: marialaustsen

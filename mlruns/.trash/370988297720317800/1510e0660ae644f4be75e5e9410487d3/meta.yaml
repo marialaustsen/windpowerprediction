@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/1510e0660ae644f4be75e5e9410487d3/artifacts
+deleted_time: 1731775157237
+end_time: 1731503752600
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 1510e0660ae644f4be75e5e9410487d3
+run_name: luxuriant-cow-242
+run_uuid: 1510e0660ae644f4be75e5e9410487d3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731503748105
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/3cdf6d1c4f9149dab80a121b1f267c0b/artifacts
+deleted_time: 1731775157237
+end_time: 1731522298496
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 3cdf6d1c4f9149dab80a121b1f267c0b
+run_name: legendary-trout-852
+run_uuid: 3cdf6d1c4f9149dab80a121b1f267c0b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522297295
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a4893762389844a5926e362c0a33c3a3/artifacts
+deleted_time: 1731775157237
+end_time: 1731691774011
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a4893762389844a5926e362c0a33c3a3
+run_name: clean-seal-401
+run_uuid: a4893762389844a5926e362c0a33c3a3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691772975
+status: 3
+tags: []
+user_id: marialaustsen

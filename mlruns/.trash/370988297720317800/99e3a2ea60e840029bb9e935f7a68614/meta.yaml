@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/99e3a2ea60e840029bb9e935f7a68614/artifacts
+deleted_time: 1731775157237
+end_time: 1731750565648
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 99e3a2ea60e840029bb9e935f7a68614
+run_name: spiffy-dog-686
+run_uuid: 99e3a2ea60e840029bb9e935f7a68614
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731750564640
+status: 3
+tags: []
+user_id: marialaustsen

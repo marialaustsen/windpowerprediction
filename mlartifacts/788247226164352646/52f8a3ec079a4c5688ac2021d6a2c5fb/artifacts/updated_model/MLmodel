@@ -1,0 +1,20 @@
+artifact_path: updated_model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.17.1
+model_size_bytes: 199854
+model_uuid: 19b1b0b1dc05463398bfc39804c648aa
+run_id: 52f8a3ec079a4c5688ac2021d6a2c5fb
+utc_time_created: '2024-11-16 20:24:15.687198'

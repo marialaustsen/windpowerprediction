@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/448605621000684829/c8748c7f720e47ff987494b9df6dfd83/artifacts
+deleted_time: 1731778481712
+end_time: 1731778305742
+entry_point_name: ''
+experiment_id: '448605621000684829'
+lifecycle_stage: deleted
+run_id: c8748c7f720e47ff987494b9df6dfd83
+run_name: overjoyed-kite-693
+run_uuid: c8748c7f720e47ff987494b9df6dfd83
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731778304716
+status: 3
+tags: []
+user_id: marialaustsen

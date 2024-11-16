@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/28bb426c72cb46c29add22377885fc3d/artifacts
+deleted_time: 1731775157237
+end_time: 1731770849251
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 28bb426c72cb46c29add22377885fc3d
+run_name: judicious-seal-391
+run_uuid: 28bb426c72cb46c29add22377885fc3d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731770797780
+status: 3
+tags: []
+user_id: marialaustsen

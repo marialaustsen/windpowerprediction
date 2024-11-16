@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/1e88e88edb5f4fdfa9abad5a9a6df1fe/artifacts
+deleted_time: 1731775157237
+end_time: 1731771094694
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 1e88e88edb5f4fdfa9abad5a9a6df1fe
+run_name: luminous-fly-916
+run_uuid: 1e88e88edb5f4fdfa9abad5a9a6df1fe
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731771041945
+status: 3
+tags: []
+user_id: marialaustsen

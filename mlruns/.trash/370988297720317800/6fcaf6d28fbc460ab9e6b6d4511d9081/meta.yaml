@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/6fcaf6d28fbc460ab9e6b6d4511d9081/artifacts
+deleted_time: 1731775157237
+end_time: 1731527033778
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 6fcaf6d28fbc460ab9e6b6d4511d9081
+run_name: auspicious-hen-694
+run_uuid: 6fcaf6d28fbc460ab9e6b6d4511d9081
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731527029288
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a195fd1f5968449b8112c459ab937e3c/artifacts
+deleted_time: 1731775157237
+end_time: 1731771094694
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a195fd1f5968449b8112c459ab937e3c
+run_name: stately-hen-486
+run_uuid: a195fd1f5968449b8112c459ab937e3c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731771041945
+status: 3
+tags: []
+user_id: marialaustsen

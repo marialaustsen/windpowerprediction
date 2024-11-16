@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a6af885adb9b43dbb26e89f588836cab/artifacts
+deleted_time: 1731775157237
+end_time: 1731691922235
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a6af885adb9b43dbb26e89f588836cab
+run_name: suave-shad-484
+run_uuid: a6af885adb9b43dbb26e89f588836cab
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691917789
+status: 3
+tags: []
+user_id: marialaustsen

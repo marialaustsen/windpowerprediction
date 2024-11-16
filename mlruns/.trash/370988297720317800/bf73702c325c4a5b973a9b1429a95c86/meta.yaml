@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/bf73702c325c4a5b973a9b1429a95c86/artifacts
+deleted_time: 1731775157237
+end_time: 1731691922312
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: bf73702c325c4a5b973a9b1429a95c86
+run_name: upbeat-gull-420
+run_uuid: bf73702c325c4a5b973a9b1429a95c86
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691917789
+status: 3
+tags: []
+user_id: marialaustsen

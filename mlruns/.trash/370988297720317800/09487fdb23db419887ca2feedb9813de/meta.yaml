@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/09487fdb23db419887ca2feedb9813de/artifacts
+deleted_time: 1731775157237
+end_time: 1731771094694
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 09487fdb23db419887ca2feedb9813de
+run_name: traveling-flea-133
+run_uuid: 09487fdb23db419887ca2feedb9813de
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731771041945
+status: 3
+tags: []
+user_id: marialaustsen

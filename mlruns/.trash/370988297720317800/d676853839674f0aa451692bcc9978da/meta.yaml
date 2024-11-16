@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d676853839674f0aa451692bcc9978da/artifacts
+deleted_time: 1731775157237
+end_time: 1731503752600
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: d676853839674f0aa451692bcc9978da
+run_name: gregarious-fly-84
+run_uuid: d676853839674f0aa451692bcc9978da
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731503748105
+status: 3
+tags: []
+user_id: marialaustsen

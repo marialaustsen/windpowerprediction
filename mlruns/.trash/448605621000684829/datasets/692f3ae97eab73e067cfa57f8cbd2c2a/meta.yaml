@@ -1,0 +1,9 @@
+digest: 3a37c661
+name: dataset
+profile: '{"num_rows": 677, "num_elements": 2031}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "Speed", "required": true},
+  {"type": "double", "name": "Direction_sin", "required": true}, {"type": "double",
+  "name": "Direction_cos", "required": true}]}'
+source: '{"tags": {"mlflow.user": "marialaustsen", "mlflow.source.name": "/Users/marialaustsen/assignment2/.venv/lib/python3.12/site-packages/ipykernel_launcher.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "ecd3fb005de118118adb651b8321be2684cdf862"}}'
+source_type: code

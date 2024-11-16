@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/815109147111423069/419fdf09147945ddafc28ccfbc033f6d/artifacts
+deleted_time: 1731778484095
+end_time: 1731776838756
+entry_point_name: ''
+experiment_id: '815109147111423069'
+lifecycle_stage: deleted
+run_id: 419fdf09147945ddafc28ccfbc033f6d
+run_name: gentle-wolf-263
+run_uuid: 419fdf09147945ddafc28ccfbc033f6d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776811465
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/420c646ae67942fe90349758aaf23797/artifacts
+deleted_time: 1731775157237
+end_time: 1731526039343
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 420c646ae67942fe90349758aaf23797
+run_name: tasteful-snail-476
+run_uuid: 420c646ae67942fe90349758aaf23797
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526038204
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/6a3ca6c7db954b9bbc3ad69faec0a3b3/artifacts
+deleted_time: 1731775157237
+end_time: 1731525905737
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 6a3ca6c7db954b9bbc3ad69faec0a3b3
+run_name: caring-gnat-72
+run_uuid: 6a3ca6c7db954b9bbc3ad69faec0a3b3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731525904365
+status: 3
+tags: []
+user_id: marialaustsen

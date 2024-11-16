@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/838231125438357871/865877a040e8404e87da20ebf08c527e/artifacts
+deleted_time: 1731780911060
+end_time: 1731780764373
+entry_point_name: ''
+experiment_id: '838231125438357871'
+lifecycle_stage: deleted
+run_id: 865877a040e8404e87da20ebf08c527e
+run_name: treasured-steed-968
+run_uuid: 865877a040e8404e87da20ebf08c527e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731780763195
+status: 3
+tags: []
+user_id: marialaustsen

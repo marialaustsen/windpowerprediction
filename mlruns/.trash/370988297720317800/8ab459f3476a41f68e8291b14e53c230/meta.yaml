@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/8ab459f3476a41f68e8291b14e53c230/artifacts
+deleted_time: 1731775157237
+end_time: 1731522873825
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 8ab459f3476a41f68e8291b14e53c230
+run_name: entertaining-ant-845
+run_uuid: 8ab459f3476a41f68e8291b14e53c230
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522872490
+status: 3
+tags: []
+user_id: marialaustsen

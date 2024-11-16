@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/27b7178a231b41da87af4afa1018f329/artifacts
+deleted_time: 1731775157237
+end_time: 1731691842286
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 27b7178a231b41da87af4afa1018f329
+run_name: efficient-rat-263
+run_uuid: 27b7178a231b41da87af4afa1018f329
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691841262
+status: 3
+tags: []
+user_id: marialaustsen

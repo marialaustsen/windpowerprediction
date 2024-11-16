@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/de04390681ab44b2801ca051b12afbdc/artifacts
+deleted_time: 1731775157237
+end_time: 1731691823867
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: de04390681ab44b2801ca051b12afbdc
+run_name: tasteful-cow-139
+run_uuid: de04390681ab44b2801ca051b12afbdc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691819218
+status: 3
+tags: []
+user_id: marialaustsen

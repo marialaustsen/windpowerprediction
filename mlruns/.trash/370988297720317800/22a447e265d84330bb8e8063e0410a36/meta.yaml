@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/22a447e265d84330bb8e8063e0410a36/artifacts
+deleted_time: 1731775157237
+end_time: 1731522870796
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 22a447e265d84330bb8e8063e0410a36
+run_name: bald-vole-858
+run_uuid: 22a447e265d84330bb8e8063e0410a36
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522869507
+status: 3
+tags: []
+user_id: marialaustsen

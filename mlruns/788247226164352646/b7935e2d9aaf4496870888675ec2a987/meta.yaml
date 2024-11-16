@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/b7935e2d9aaf4496870888675ec2a987/artifacts
+end_time: 1731788654489
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: b7935e2d9aaf4496870888675ec2a987
+run_name: puzzled-hare-943
+run_uuid: b7935e2d9aaf4496870888675ec2a987
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788601995
+status: 3
+tags: []
+user_id: marialaustsen

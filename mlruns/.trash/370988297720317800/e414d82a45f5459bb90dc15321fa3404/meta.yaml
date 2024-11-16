@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/e414d82a45f5459bb90dc15321fa3404/artifacts
+deleted_time: 1731775157237
+end_time: 1731406668602
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: e414d82a45f5459bb90dc15321fa3404
+run_name: victorious-carp-618
+run_uuid: e414d82a45f5459bb90dc15321fa3404
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731406664851
+status: 3
+tags: []
+user_id: marialaustsen

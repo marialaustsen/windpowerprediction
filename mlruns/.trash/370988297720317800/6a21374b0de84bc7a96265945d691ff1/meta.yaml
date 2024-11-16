@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/6a21374b0de84bc7a96265945d691ff1/artifacts
+deleted_time: 1731775157237
+end_time: 1731533513027
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 6a21374b0de84bc7a96265945d691ff1
+run_name: fortunate-grouse-597
+run_uuid: 6a21374b0de84bc7a96265945d691ff1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533511849
+status: 3
+tags: []
+user_id: marialaustsen

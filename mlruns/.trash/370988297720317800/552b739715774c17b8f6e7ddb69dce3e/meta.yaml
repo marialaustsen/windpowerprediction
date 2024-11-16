@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/552b739715774c17b8f6e7ddb69dce3e/artifacts
+deleted_time: 1731775157237
+end_time: 1731750563482
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 552b739715774c17b8f6e7ddb69dce3e
+run_name: silent-bass-120
+run_uuid: 552b739715774c17b8f6e7ddb69dce3e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731750562474
+status: 3
+tags: []
+user_id: marialaustsen

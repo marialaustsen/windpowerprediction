@@ -1,0 +1,7 @@
+artifact_location: mlflow-artifacts:/448605621000684829
+creation_time: 1731777974424
+experiment_id: '448605621000684829'
+last_update_time: 1731778481712
+lifecycle_stage: deleted
+name: regressor_experiment
+tags: {}

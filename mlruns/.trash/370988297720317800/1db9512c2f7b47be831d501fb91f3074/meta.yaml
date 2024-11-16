@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/1db9512c2f7b47be831d501fb91f3074/artifacts
+deleted_time: 1731775157237
+end_time: 1731764834946
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 1db9512c2f7b47be831d501fb91f3074
+run_name: salty-stork-650
+run_uuid: 1db9512c2f7b47be831d501fb91f3074
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731764833886
+status: 3
+tags: []
+user_id: marialaustsen

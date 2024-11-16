@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/aeb61cdb988842f6a2bdd0d09a100b90/artifacts
+deleted_time: 1731775157237
+end_time: 1731764411064
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: aeb61cdb988842f6a2bdd0d09a100b90
+run_name: valuable-frog-239
+run_uuid: aeb61cdb988842f6a2bdd0d09a100b90
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731764411040
+status: 4
+tags: []
+user_id: marialaustsen

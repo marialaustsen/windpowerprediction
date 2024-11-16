@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/9067c494fe124d7d9870ccbd1b73d37b/artifacts
+deleted_time: 1731775157237
+end_time: 1731691784161
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 9067c494fe124d7d9870ccbd1b73d37b
+run_name: burly-gnu-436
+run_uuid: 9067c494fe124d7d9870ccbd1b73d37b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691779598
+status: 3
+tags: []
+user_id: marialaustsen

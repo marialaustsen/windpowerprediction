@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/201af89ba097471fbb2cddb07f243340/artifacts
+deleted_time: 1731775157237
+end_time: 1731526838123
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 201af89ba097471fbb2cddb07f243340
+run_name: unruly-midge-607
+run_uuid: 201af89ba097471fbb2cddb07f243340
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526836941
+status: 3
+tags: []
+user_id: marialaustsen

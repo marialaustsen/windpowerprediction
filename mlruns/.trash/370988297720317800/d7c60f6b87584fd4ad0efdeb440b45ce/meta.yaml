@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d7c60f6b87584fd4ad0efdeb440b45ce/artifacts
+deleted_time: 1731775157237
+end_time: 1731507103591
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: d7c60f6b87584fd4ad0efdeb440b45ce
+run_name: delicate-conch-983
+run_uuid: d7c60f6b87584fd4ad0efdeb440b45ce
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507098977
+status: 3
+tags: []
+user_id: marialaustsen

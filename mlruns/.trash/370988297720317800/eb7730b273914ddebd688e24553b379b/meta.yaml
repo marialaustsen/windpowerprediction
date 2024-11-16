@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/eb7730b273914ddebd688e24553b379b/artifacts
+deleted_time: 1731775157237
+end_time: 1731536074742
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: eb7730b273914ddebd688e24553b379b
+run_name: adorable-midge-461
+run_uuid: eb7730b273914ddebd688e24553b379b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731536073544
+status: 3
+tags: []
+user_id: marialaustsen

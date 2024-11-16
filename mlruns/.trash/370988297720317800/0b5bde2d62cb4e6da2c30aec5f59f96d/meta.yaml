@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/0b5bde2d62cb4e6da2c30aec5f59f96d/artifacts
+deleted_time: 1731775157237
+end_time: 1731773526390
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 0b5bde2d62cb4e6da2c30aec5f59f96d
+run_name: chill-mole-208
+run_uuid: 0b5bde2d62cb4e6da2c30aec5f59f96d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731773474283
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/81bf16020d21487487ea16cc6f9c8cfc/artifacts
+deleted_time: 1731775157237
+end_time: 1731517797024
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 81bf16020d21487487ea16cc6f9c8cfc
+run_name: delightful-duck-171
+run_uuid: 81bf16020d21487487ea16cc6f9c8cfc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731517796873
+status: 4
+tags: []
+user_id: marialaustsen

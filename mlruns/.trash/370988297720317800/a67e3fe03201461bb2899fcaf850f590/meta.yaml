@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a67e3fe03201461bb2899fcaf850f590/artifacts
+deleted_time: 1731775157237
+end_time: 1731685703934
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a67e3fe03201461bb2899fcaf850f590
+run_name: carefree-sow-197
+run_uuid: a67e3fe03201461bb2899fcaf850f590
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731685699504
+status: 3
+tags: []
+user_id: marialaustsen

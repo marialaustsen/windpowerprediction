@@ -1,0 +1,1 @@
+{'randomforrest__max_depth': [3, 5, 7, 9], 'randomforrest__n_estimators': [50, 100, 150], 'randomforrest__min_samples_split': [2, 5, 10]}

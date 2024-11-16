@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/290b58de099c42f7993b7be06b66b0cc/artifacts
+deleted_time: 1731775157237
+end_time: 1731506734631
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 290b58de099c42f7993b7be06b66b0cc
+run_name: placid-toad-931
+run_uuid: 290b58de099c42f7993b7be06b66b0cc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731506733398
+status: 3
+tags: []
+user_id: marialaustsen

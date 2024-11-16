@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/f6c3255e91524397918a0f1773c5f065/artifacts
+deleted_time: 1731775157237
+end_time: 1731510177263
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: f6c3255e91524397918a0f1773c5f065
+run_name: wistful-mule-6
+run_uuid: f6c3255e91524397918a0f1773c5f065
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731510177234
+status: 4
+tags: []
+user_id: marialaustsen

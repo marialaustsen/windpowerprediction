@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/65fb49f5311b44f38bcdaf324b0d8271/artifacts
+deleted_time: 1731775157237
+end_time: 1731691379433
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 65fb49f5311b44f38bcdaf324b0d8271
+run_name: youthful-goat-813
+run_uuid: 65fb49f5311b44f38bcdaf324b0d8271
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691378425
+status: 3
+tags: []
+user_id: marialaustsen

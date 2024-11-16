@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/78c12f6e9d694deea3b3c01e9f07917e/artifacts
+deleted_time: 1731775157237
+end_time: 1731533791083
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 78c12f6e9d694deea3b3c01e9f07917e
+run_name: debonair-pig-6
+run_uuid: 78c12f6e9d694deea3b3c01e9f07917e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533786554
+status: 3
+tags: []
+user_id: marialaustsen

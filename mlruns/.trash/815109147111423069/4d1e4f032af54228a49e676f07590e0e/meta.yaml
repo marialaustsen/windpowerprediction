@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/815109147111423069/4d1e4f032af54228a49e676f07590e0e/artifacts
+deleted_time: 1731778484095
+end_time: 1731776754118
+entry_point_name: ''
+experiment_id: '815109147111423069'
+lifecycle_stage: deleted
+run_id: 4d1e4f032af54228a49e676f07590e0e
+run_name: wistful-shrimp-540
+run_uuid: 4d1e4f032af54228a49e676f07590e0e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776752972
+status: 3
+tags: []
+user_id: marialaustsen

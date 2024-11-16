@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/e7f9cc09a22746dd9bc7641e5f3badbb/artifacts
+end_time: 1731785276259
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: e7f9cc09a22746dd9bc7641e5f3badbb
+run_name: nebulous-sheep-989
+run_uuid: e7f9cc09a22746dd9bc7641e5f3badbb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731785275063
+status: 3
+tags: []
+user_id: marialaustsen

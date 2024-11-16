@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/c2dcea9c94f5480c8cb2f079ccbfcfde/artifacts
+deleted_time: 1731775157237
+end_time: 1731691714575
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: c2dcea9c94f5480c8cb2f079ccbfcfde
+run_name: gentle-trout-627
+run_uuid: c2dcea9c94f5480c8cb2f079ccbfcfde
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691713424
+status: 3
+tags: []
+user_id: marialaustsen

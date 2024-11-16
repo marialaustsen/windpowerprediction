@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/bfef77cdf301482996739324880d9c2b/artifacts
+deleted_time: 1731775157237
+end_time: 1731541364667
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: bfef77cdf301482996739324880d9c2b
+run_name: learned-finch-855
+run_uuid: bfef77cdf301482996739324880d9c2b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731541360143
+status: 3
+tags: []
+user_id: marialaustsen

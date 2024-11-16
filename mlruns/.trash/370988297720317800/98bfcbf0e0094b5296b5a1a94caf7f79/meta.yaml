@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/98bfcbf0e0094b5296b5a1a94caf7f79/artifacts
+deleted_time: 1731775157237
+end_time: 1731533483739
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 98bfcbf0e0094b5296b5a1a94caf7f79
+run_name: nosy-hawk-341
+run_uuid: 98bfcbf0e0094b5296b5a1a94caf7f79
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533482548
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/16cc9055111c4fcf9588c6807d505e1a/artifacts
+deleted_time: 1731775157237
+end_time: 1731521285373
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 16cc9055111c4fcf9588c6807d505e1a
+run_name: serious-lark-515
+run_uuid: 16cc9055111c4fcf9588c6807d505e1a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731521284172
+status: 3
+tags: []
+user_id: marialaustsen

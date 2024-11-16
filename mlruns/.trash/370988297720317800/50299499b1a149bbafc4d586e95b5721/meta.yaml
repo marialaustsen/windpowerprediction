@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/50299499b1a149bbafc4d586e95b5721/artifacts
+deleted_time: 1731775157237
+end_time: 1731691922235
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 50299499b1a149bbafc4d586e95b5721
+run_name: bittersweet-eel-886
+run_uuid: 50299499b1a149bbafc4d586e95b5721
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691917789
+status: 3
+tags: []
+user_id: marialaustsen

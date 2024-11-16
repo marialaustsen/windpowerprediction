@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/12da381c27a048199bfbf442d6bfd96f/artifacts
+deleted_time: 1731775157237
+end_time: 1731414611429
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 12da381c27a048199bfbf442d6bfd96f
+run_name: traveling-ox-870
+run_uuid: 12da381c27a048199bfbf442d6bfd96f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731414610438
+status: 3
+tags: []
+user_id: marialaustsen

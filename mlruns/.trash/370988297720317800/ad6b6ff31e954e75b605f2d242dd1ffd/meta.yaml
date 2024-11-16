@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ad6b6ff31e954e75b605f2d242dd1ffd/artifacts
+deleted_time: 1731775157237
+end_time: 1731763853263
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: ad6b6ff31e954e75b605f2d242dd1ffd
+run_name: stately-kite-996
+run_uuid: ad6b6ff31e954e75b605f2d242dd1ffd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731763853240
+status: 4
+tags: []
+user_id: marialaustsen

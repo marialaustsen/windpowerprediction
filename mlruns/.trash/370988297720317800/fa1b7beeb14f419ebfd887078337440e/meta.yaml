@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/fa1b7beeb14f419ebfd887078337440e/artifacts
+deleted_time: 1731775157237
+end_time: 1731527033778
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: fa1b7beeb14f419ebfd887078337440e
+run_name: puzzled-goose-889
+run_uuid: fa1b7beeb14f419ebfd887078337440e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731527029288
+status: 3
+tags: []
+user_id: marialaustsen

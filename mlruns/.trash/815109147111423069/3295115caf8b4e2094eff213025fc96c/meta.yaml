@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/815109147111423069/3295115caf8b4e2094eff213025fc96c/artifacts
+deleted_time: 1731778484095
+end_time: 1731776324492
+entry_point_name: ''
+experiment_id: '815109147111423069'
+lifecycle_stage: deleted
+run_id: 3295115caf8b4e2094eff213025fc96c
+run_name: stately-shrike-497
+run_uuid: 3295115caf8b4e2094eff213025fc96c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776297090
+status: 3
+tags: []
+user_id: marialaustsen

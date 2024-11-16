@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/40c7d6d5700a4b2bbad747aa8bb4491c/artifacts
+deleted_time: 1731775157237
+end_time: 1731505439561
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 40c7d6d5700a4b2bbad747aa8bb4491c
+run_name: entertaining-gnat-32
+run_uuid: 40c7d6d5700a4b2bbad747aa8bb4491c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731505435153
+status: 3
+tags: []
+user_id: marialaustsen

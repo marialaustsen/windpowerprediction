@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/815109147111423069/8a1b14bb90c84716a0574e1071ce37c4/artifacts
+deleted_time: 1731778484095
+end_time: 1731776324492
+entry_point_name: ''
+experiment_id: '815109147111423069'
+lifecycle_stage: deleted
+run_id: 8a1b14bb90c84716a0574e1071ce37c4
+run_name: suave-horse-940
+run_uuid: 8a1b14bb90c84716a0574e1071ce37c4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776297090
+status: 3
+tags: []
+user_id: marialaustsen

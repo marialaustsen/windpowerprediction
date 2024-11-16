@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/687a7190e3114f8599f8d86342b8f814/artifacts
+deleted_time: 1731775157237
+end_time: 1731691922235
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 687a7190e3114f8599f8d86342b8f814
+run_name: resilient-gnat-184
+run_uuid: 687a7190e3114f8599f8d86342b8f814
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691917789
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/ac9bbc2bef6242ba995754a9b1fcab9f/artifacts
+end_time: 1731788601041
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: active
+run_id: ac9bbc2bef6242ba995754a9b1fcab9f
+run_name: rebellious-goose-772
+run_uuid: ac9bbc2bef6242ba995754a9b1fcab9f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788598743
+status: 3
+tags: []
+user_id: marialaustsen

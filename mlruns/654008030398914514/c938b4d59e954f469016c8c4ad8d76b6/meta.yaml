@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/c938b4d59e954f469016c8c4ad8d76b6/artifacts
+end_time: 1731788066309
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: active
+run_id: c938b4d59e954f469016c8c4ad8d76b6
+run_name: skittish-snail-525
+run_uuid: c938b4d59e954f469016c8c4ad8d76b6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788063983
+status: 3
+tags: []
+user_id: marialaustsen

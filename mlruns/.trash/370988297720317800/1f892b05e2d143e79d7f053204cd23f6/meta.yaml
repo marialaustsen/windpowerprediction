@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/1f892b05e2d143e79d7f053204cd23f6/artifacts
+deleted_time: 1731775157237
+end_time: 1731770849251
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 1f892b05e2d143e79d7f053204cd23f6
+run_name: dazzling-owl-376
+run_uuid: 1f892b05e2d143e79d7f053204cd23f6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731770797780
+status: 3
+tags: []
+user_id: marialaustsen

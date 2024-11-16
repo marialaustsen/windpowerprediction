@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/357244972995397005/34771c8b6a1e4d2b80c0a8e96ad1249f/artifacts
+deleted_time: 1731779661612
+end_time: 1731779632143
+entry_point_name: ''
+experiment_id: '357244972995397005'
+lifecycle_stage: deleted
+run_id: 34771c8b6a1e4d2b80c0a8e96ad1249f
+run_name: youthful-mole-20
+run_uuid: 34771c8b6a1e4d2b80c0a8e96ad1249f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731779630961
+status: 3
+tags: []
+user_id: marialaustsen

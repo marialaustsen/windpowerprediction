@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5d54755c33884f85907e9fab51213029/artifacts
+deleted_time: 1731775157237
+end_time: 1731750574410
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 5d54755c33884f85907e9fab51213029
+run_name: invincible-shad-782
+run_uuid: 5d54755c33884f85907e9fab51213029
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731750569997
+status: 3
+tags: []
+user_id: marialaustsen

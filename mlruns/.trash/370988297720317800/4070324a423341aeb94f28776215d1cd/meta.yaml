@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4070324a423341aeb94f28776215d1cd/artifacts
+deleted_time: 1731775157237
+end_time: 1731691901768
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 4070324a423341aeb94f28776215d1cd
+run_name: bemused-turtle-910
+run_uuid: 4070324a423341aeb94f28776215d1cd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691897182
+status: 3
+tags: []
+user_id: marialaustsen

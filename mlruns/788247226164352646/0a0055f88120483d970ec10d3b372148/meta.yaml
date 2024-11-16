@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/0a0055f88120483d970ec10d3b372148/artifacts
+end_time: 1731788299812
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: 0a0055f88120483d970ec10d3b372148
+run_name: defiant-koi-69
+run_uuid: 0a0055f88120483d970ec10d3b372148
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788298663
+status: 3
+tags: []
+user_id: marialaustsen

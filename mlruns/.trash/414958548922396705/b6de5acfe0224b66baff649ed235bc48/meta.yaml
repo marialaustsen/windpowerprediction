@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/414958548922396705/b6de5acfe0224b66baff649ed235bc48/artifacts
+deleted_time: 1731779659576
+end_time: 1731779030940
+entry_point_name: ''
+experiment_id: '414958548922396705'
+lifecycle_stage: deleted
+run_id: b6de5acfe0224b66baff649ed235bc48
+run_name: defiant-wolf-535
+run_uuid: b6de5acfe0224b66baff649ed235bc48
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731779029688
+status: 3
+tags: []
+user_id: marialaustsen

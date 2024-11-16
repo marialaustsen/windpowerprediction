@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/5cd5f59cf7bf4019a52ef29ebe2e89f7/artifacts
+end_time: 1731776239515
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5cd5f59cf7bf4019a52ef29ebe2e89f7
+run_name: colorful-penguin-251
+run_uuid: 5cd5f59cf7bf4019a52ef29ebe2e89f7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776238364
+status: 3
+tags: []
+user_id: marialaustsen

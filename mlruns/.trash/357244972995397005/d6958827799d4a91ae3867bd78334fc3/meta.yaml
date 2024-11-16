@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/357244972995397005/d6958827799d4a91ae3867bd78334fc3/artifacts
+deleted_time: 1731779661612
+end_time: 1731779628467
+entry_point_name: ''
+experiment_id: '357244972995397005'
+lifecycle_stage: deleted
+run_id: d6958827799d4a91ae3867bd78334fc3
+run_name: loud-pig-275
+run_uuid: d6958827799d4a91ae3867bd78334fc3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731779627396
+status: 3
+tags: []
+user_id: marialaustsen

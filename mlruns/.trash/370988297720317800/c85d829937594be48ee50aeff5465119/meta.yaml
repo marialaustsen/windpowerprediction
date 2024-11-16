@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/c85d829937594be48ee50aeff5465119/artifacts
+deleted_time: 1731775157237
+end_time: 1731526689533
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: c85d829937594be48ee50aeff5465119
+run_name: marvelous-goose-747
+run_uuid: c85d829937594be48ee50aeff5465119
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526684687
+status: 3
+tags: []
+user_id: marialaustsen

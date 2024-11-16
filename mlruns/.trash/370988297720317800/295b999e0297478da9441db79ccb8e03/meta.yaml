@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/295b999e0297478da9441db79ccb8e03/artifacts
+deleted_time: 1731775157237
+end_time: 1731505638663
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 295b999e0297478da9441db79ccb8e03
+run_name: handsome-steed-75
+run_uuid: 295b999e0297478da9441db79ccb8e03
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731505634180
+status: 3
+tags: []
+user_id: marialaustsen

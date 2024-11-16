@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/2e2607057d364e208dd993ce61e1bb65/artifacts
+end_time: 1731776238283
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2e2607057d364e208dd993ce61e1bb65
+run_name: melodic-mouse-708
+run_uuid: 2e2607057d364e208dd993ce61e1bb65
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776237123
+status: 3
+tags: []
+user_id: marialaustsen

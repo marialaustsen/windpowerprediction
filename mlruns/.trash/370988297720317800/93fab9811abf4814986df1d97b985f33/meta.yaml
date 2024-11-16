@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/93fab9811abf4814986df1d97b985f33/artifacts
+deleted_time: 1731775157237
+end_time: 1731762803334
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 93fab9811abf4814986df1d97b985f33
+run_name: capable-shark-424
+run_uuid: 93fab9811abf4814986df1d97b985f33
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731762803314
+status: 4
+tags: []
+user_id: marialaustsen

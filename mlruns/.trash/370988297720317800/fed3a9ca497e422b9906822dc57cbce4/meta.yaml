@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/fed3a9ca497e422b9906822dc57cbce4/artifacts
+deleted_time: 1731775157237
+end_time: 1731691723658
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: fed3a9ca497e422b9906822dc57cbce4
+run_name: fortunate-asp-926
+run_uuid: fed3a9ca497e422b9906822dc57cbce4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691719202
+status: 3
+tags: []
+user_id: marialaustsen

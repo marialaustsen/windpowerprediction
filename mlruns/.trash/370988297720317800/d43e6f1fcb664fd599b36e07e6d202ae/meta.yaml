@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d43e6f1fcb664fd599b36e07e6d202ae/artifacts
+deleted_time: 1731775157237
+end_time: 1731751431446
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: d43e6f1fcb664fd599b36e07e6d202ae
+run_name: worried-calf-994
+run_uuid: d43e6f1fcb664fd599b36e07e6d202ae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751427601
+status: 3
+tags: []
+user_id: marialaustsen

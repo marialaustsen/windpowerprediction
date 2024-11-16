@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/c699bbddb443495f8d3789e8b364d074/artifacts
+end_time: 1731776108121
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c699bbddb443495f8d3789e8b364d074
+run_name: unleashed-mule-452
+run_uuid: c699bbddb443495f8d3789e8b364d074
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776107009
+status: 3
+tags: []
+user_id: marialaustsen

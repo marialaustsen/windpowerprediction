@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/c974c4ab20304551befa7a5a948ee948/artifacts
+deleted_time: 1731775157237
+end_time: 1731751425625
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: c974c4ab20304551befa7a5a948ee948
+run_name: clean-swan-707
+run_uuid: c974c4ab20304551befa7a5a948ee948
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751424573
+status: 3
+tags: []
+user_id: marialaustsen

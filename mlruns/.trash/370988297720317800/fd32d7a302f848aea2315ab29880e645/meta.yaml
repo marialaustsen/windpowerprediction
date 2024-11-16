@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/fd32d7a302f848aea2315ab29880e645/artifacts
+deleted_time: 1731775157237
+end_time: 1731763459985
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: fd32d7a302f848aea2315ab29880e645
+run_name: monumental-smelt-504
+run_uuid: fd32d7a302f848aea2315ab29880e645
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731763459960
+status: 4
+tags: []
+user_id: marialaustsen

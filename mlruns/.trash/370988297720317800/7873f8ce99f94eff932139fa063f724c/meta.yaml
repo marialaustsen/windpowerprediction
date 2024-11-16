@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/7873f8ce99f94eff932139fa063f724c/artifacts
+deleted_time: 1731775157237
+end_time: 1731751695550
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 7873f8ce99f94eff932139fa063f724c
+run_name: fortunate-goat-122
+run_uuid: 7873f8ce99f94eff932139fa063f724c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751691019
+status: 3
+tags: []
+user_id: marialaustsen

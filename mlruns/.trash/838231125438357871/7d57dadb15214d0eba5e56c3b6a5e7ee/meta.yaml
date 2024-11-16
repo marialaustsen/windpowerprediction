@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/838231125438357871/7d57dadb15214d0eba5e56c3b6a5e7ee/artifacts
+deleted_time: 1731780911060
+end_time: 1731780760670
+entry_point_name: ''
+experiment_id: '838231125438357871'
+lifecycle_stage: deleted
+run_id: 7d57dadb15214d0eba5e56c3b6a5e7ee
+run_name: lyrical-rat-809
+run_uuid: 7d57dadb15214d0eba5e56c3b6a5e7ee
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731780759582
+status: 3
+tags: []
+user_id: marialaustsen

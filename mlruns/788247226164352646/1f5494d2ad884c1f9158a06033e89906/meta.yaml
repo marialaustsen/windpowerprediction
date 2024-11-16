@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/1f5494d2ad884c1f9158a06033e89906/artifacts
+end_time: 1731788945549
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: 1f5494d2ad884c1f9158a06033e89906
+run_name: agreeable-horse-201
+run_uuid: 1f5494d2ad884c1f9158a06033e89906
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788890840
+status: 3
+tags: []
+user_id: marialaustsen

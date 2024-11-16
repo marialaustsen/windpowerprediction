@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/29bdeffe00eb4cce87cc602300cc1077/artifacts
+deleted_time: 1731775157237
+end_time: 1731520489993
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 29bdeffe00eb4cce87cc602300cc1077
+run_name: honorable-steed-303
+run_uuid: 29bdeffe00eb4cce87cc602300cc1077
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731520488729
+status: 3
+tags: []
+user_id: marialaustsen

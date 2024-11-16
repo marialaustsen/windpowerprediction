@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5068d6ec496f42d4aa2b05f242f6ae00/artifacts
+deleted_time: 1731775157237
+end_time: 1731773472053
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 5068d6ec496f42d4aa2b05f242f6ae00
+run_name: crawling-yak-444
+run_uuid: 5068d6ec496f42d4aa2b05f242f6ae00
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731773470840
+status: 3
+tags: []
+user_id: marialaustsen

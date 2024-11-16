@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2a3f363a1c264c7f8476b37c7ec78513/artifacts
+deleted_time: 1731775157237
+end_time: 1731522545908
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 2a3f363a1c264c7f8476b37c7ec78513
+run_name: worried-wren-89
+run_uuid: 2a3f363a1c264c7f8476b37c7ec78513
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522541488
+status: 3
+tags: []
+user_id: marialaustsen

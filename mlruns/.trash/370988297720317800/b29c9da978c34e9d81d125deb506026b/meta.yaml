@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/b29c9da978c34e9d81d125deb506026b/artifacts
+deleted_time: 1731775157237
+end_time: 1731773210521
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: b29c9da978c34e9d81d125deb506026b
+run_name: melodic-worm-96
+run_uuid: b29c9da978c34e9d81d125deb506026b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731773182718
+status: 3
+tags: []
+user_id: marialaustsen

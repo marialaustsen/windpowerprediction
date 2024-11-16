@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/b6475cc657124197bd89f83e36ad0780/artifacts
+deleted_time: 1731775157237
+end_time: 1731533387971
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: b6475cc657124197bd89f83e36ad0780
+run_name: charming-chimp-68
+run_uuid: b6475cc657124197bd89f83e36ad0780
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533383500
+status: 3
+tags: []
+user_id: marialaustsen

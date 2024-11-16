@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/815109147111423069/4e109ec107544dc7965402641d5fa277/artifacts
+deleted_time: 1731778484095
+end_time: 1731776755449
+entry_point_name: ''
+experiment_id: '815109147111423069'
+lifecycle_stage: deleted
+run_id: 4e109ec107544dc7965402641d5fa277
+run_name: bustling-auk-841
+run_uuid: 4e109ec107544dc7965402641d5fa277
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776754207
+status: 3
+tags: []
+user_id: marialaustsen

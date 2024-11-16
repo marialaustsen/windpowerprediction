@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/518b933195614fbd88afc9b1904dcd35/artifacts
+deleted_time: 1731775157237
+end_time: 1731507103591
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 518b933195614fbd88afc9b1904dcd35
+run_name: charming-rat-357
+run_uuid: 518b933195614fbd88afc9b1904dcd35
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507098977
+status: 3
+tags: []
+user_id: marialaustsen

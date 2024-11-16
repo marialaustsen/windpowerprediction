@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ed49d54bfd354497831649547530f23c/artifacts
+deleted_time: 1731775157237
+end_time: 1731750566805
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: ed49d54bfd354497831649547530f23c
+run_name: delightful-asp-263
+run_uuid: ed49d54bfd354497831649547530f23c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731750565744
+status: 3
+tags: []
+user_id: marialaustsen

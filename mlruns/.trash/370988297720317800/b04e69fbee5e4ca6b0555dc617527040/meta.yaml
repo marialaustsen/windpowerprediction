@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/b04e69fbee5e4ca6b0555dc617527040/artifacts
+deleted_time: 1731775157237
+end_time: 1731750574489
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: b04e69fbee5e4ca6b0555dc617527040
+run_name: auspicious-pig-272
+run_uuid: b04e69fbee5e4ca6b0555dc617527040
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731750569997
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/c15d431bfca8453b8098d7e002a4de13/artifacts
+deleted_time: 1731775157237
+end_time: 1731533191602
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: c15d431bfca8453b8098d7e002a4de13
+run_name: colorful-foal-162
+run_uuid: c15d431bfca8453b8098d7e002a4de13
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533190362
+status: 3
+tags: []
+user_id: marialaustsen

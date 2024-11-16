@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d24e089736274a9f86caaaf4a18e81f8/artifacts
+deleted_time: 1731775157237
+end_time: 1731526899460
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: d24e089736274a9f86caaaf4a18e81f8
+run_name: charming-bat-530
+run_uuid: d24e089736274a9f86caaaf4a18e81f8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526894978
+status: 3
+tags: []
+user_id: marialaustsen

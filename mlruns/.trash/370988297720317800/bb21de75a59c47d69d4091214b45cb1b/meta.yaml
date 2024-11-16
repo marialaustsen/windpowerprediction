@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/bb21de75a59c47d69d4091214b45cb1b/artifacts
+deleted_time: 1731775157237
+end_time: 1731529789959
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: bb21de75a59c47d69d4091214b45cb1b
+run_name: painted-yak-870
+run_uuid: bb21de75a59c47d69d4091214b45cb1b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731529788811
+status: 3
+tags: []
+user_id: marialaustsen

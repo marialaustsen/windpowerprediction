@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/dd0e183ce7d3440d9a57677a93e408fb/artifacts
+end_time: 1731779867525
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: dd0e183ce7d3440d9a57677a93e408fb
+run_name: wise-moth-608
+run_uuid: dd0e183ce7d3440d9a57677a93e408fb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731779866382
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/9d6a23bca542457fbe8670c04c320e75/artifacts
+deleted_time: 1731775157237
+end_time: 1731533334963
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 9d6a23bca542457fbe8670c04c320e75
+run_name: big-newt-844
+run_uuid: 9d6a23bca542457fbe8670c04c320e75
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533333729
+status: 3
+tags: []
+user_id: marialaustsen

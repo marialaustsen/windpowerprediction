@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5a51708108c242468b4b1bfd35bfc3b3/artifacts
+deleted_time: 1731775157237
+end_time: 1731773554274
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 5a51708108c242468b4b1bfd35bfc3b3
+run_name: adventurous-fly-374
+run_uuid: 5a51708108c242468b4b1bfd35bfc3b3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731773526400
+status: 3
+tags: []
+user_id: marialaustsen

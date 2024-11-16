@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/cc58fb3fbceb44cc8aa7c742450d2db0/artifacts
+deleted_time: 1731775157237
+end_time: 1731526689447
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: cc58fb3fbceb44cc8aa7c742450d2db0
+run_name: salty-snail-356
+run_uuid: cc58fb3fbceb44cc8aa7c742450d2db0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526684687
+status: 3
+tags: []
+user_id: marialaustsen

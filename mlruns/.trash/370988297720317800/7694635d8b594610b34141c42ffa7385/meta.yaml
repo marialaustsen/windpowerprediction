@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/7694635d8b594610b34141c42ffa7385/artifacts
+deleted_time: 1731775157237
+end_time: 1731691823791
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 7694635d8b594610b34141c42ffa7385
+run_name: enthused-crow-55
+run_uuid: 7694635d8b594610b34141c42ffa7385
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691819218
+status: 3
+tags: []
+user_id: marialaustsen

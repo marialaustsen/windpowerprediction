@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5916078dc79c492b9400739544bc6dab/artifacts
+deleted_time: 1731775157237
+end_time: 1731533914319
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 5916078dc79c492b9400739544bc6dab
+run_name: clean-ram-97
+run_uuid: 5916078dc79c492b9400739544bc6dab
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533909896
+status: 3
+tags: []
+user_id: marialaustsen

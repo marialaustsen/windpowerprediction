@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/7bf77143ea3144e3b0f6e9d4e6336339/artifacts
+end_time: 1731787308928
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: active
+run_id: 7bf77143ea3144e3b0f6e9d4e6336339
+run_name: skittish-bee-15
+run_uuid: 7bf77143ea3144e3b0f6e9d4e6336339
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731787306654
+status: 3
+tags: []
+user_id: marialaustsen

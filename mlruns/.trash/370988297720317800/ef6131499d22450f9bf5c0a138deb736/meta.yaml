@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/ef6131499d22450f9bf5c0a138deb736/artifacts
+deleted_time: 1731775157237
+end_time: 1731538977964
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: ef6131499d22450f9bf5c0a138deb736
+run_name: gaudy-sponge-636
+run_uuid: ef6131499d22450f9bf5c0a138deb736
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538976821
+status: 3
+tags: []
+user_id: marialaustsen

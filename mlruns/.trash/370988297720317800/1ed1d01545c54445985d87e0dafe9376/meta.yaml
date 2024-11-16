@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/1ed1d01545c54445985d87e0dafe9376/artifacts
+deleted_time: 1731775157237
+end_time: 1731522881314
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 1ed1d01545c54445985d87e0dafe9376
+run_name: auspicious-koi-922
+run_uuid: 1ed1d01545c54445985d87e0dafe9376
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731522876270
+status: 3
+tags: []
+user_id: marialaustsen

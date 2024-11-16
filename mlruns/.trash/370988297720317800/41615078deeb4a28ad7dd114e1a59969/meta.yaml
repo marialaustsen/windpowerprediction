@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/41615078deeb4a28ad7dd114e1a59969/artifacts
+deleted_time: 1731775157237
+end_time: 1731691723658
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 41615078deeb4a28ad7dd114e1a59969
+run_name: valuable-squid-153
+run_uuid: 41615078deeb4a28ad7dd114e1a59969
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691719202
+status: 3
+tags: []
+user_id: marialaustsen

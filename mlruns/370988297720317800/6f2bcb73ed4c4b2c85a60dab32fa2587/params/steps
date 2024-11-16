@@ -1,1 +1,0 @@
-[('preprocessor', CombinedDataPreprocessor()), ('randomforest', RandomForestRegressor(max_depth=7))]

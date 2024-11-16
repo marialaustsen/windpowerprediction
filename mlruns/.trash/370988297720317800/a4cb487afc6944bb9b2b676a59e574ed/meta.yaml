@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a4cb487afc6944bb9b2b676a59e574ed/artifacts
+deleted_time: 1731775157237
+end_time: 1731751486546
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a4cb487afc6944bb9b2b676a59e574ed
+run_name: calm-calf-890
+run_uuid: a4cb487afc6944bb9b2b676a59e574ed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751485480
+status: 3
+tags: []
+user_id: marialaustsen

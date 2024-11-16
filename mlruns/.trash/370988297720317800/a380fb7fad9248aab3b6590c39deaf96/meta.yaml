@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/a380fb7fad9248aab3b6590c39deaf96/artifacts
+deleted_time: 1731775157237
+end_time: 1731772131795
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: a380fb7fad9248aab3b6590c39deaf96
+run_name: kindly-dove-827
+run_uuid: a380fb7fad9248aab3b6590c39deaf96
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731772079762
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/2a612ab0fff34b20ad6f473272a32a6c/artifacts
+deleted_time: 1731775157237
+end_time: 1731751496897
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 2a612ab0fff34b20ad6f473272a32a6c
+run_name: dapper-midge-208
+run_uuid: 2a612ab0fff34b20ad6f473272a32a6c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751493124
+status: 3
+tags: []
+user_id: marialaustsen

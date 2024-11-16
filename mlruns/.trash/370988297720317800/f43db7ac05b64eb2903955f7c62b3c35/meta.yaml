@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/f43db7ac05b64eb2903955f7c62b3c35/artifacts
+deleted_time: 1731775157237
+end_time: 1731691912179
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: f43db7ac05b64eb2903955f7c62b3c35
+run_name: awesome-bass-385
+run_uuid: f43db7ac05b64eb2903955f7c62b3c35
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691911137
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/4a5adc9480ad4dd58fa52c341a0792c4/artifacts
+deleted_time: 1731775157237
+end_time: 1731751496974
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 4a5adc9480ad4dd58fa52c341a0792c4
+run_name: burly-moth-240
+run_uuid: 4a5adc9480ad4dd58fa52c341a0792c4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751493124
+status: 3
+tags: []
+user_id: marialaustsen

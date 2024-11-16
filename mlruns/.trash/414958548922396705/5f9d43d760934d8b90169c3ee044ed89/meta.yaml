@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/414958548922396705/5f9d43d760934d8b90169c3ee044ed89/artifacts
+deleted_time: 1731779659576
+end_time: 1731778542485
+entry_point_name: ''
+experiment_id: '414958548922396705'
+lifecycle_stage: deleted
+run_id: 5f9d43d760934d8b90169c3ee044ed89
+run_name: intelligent-vole-421
+run_uuid: 5f9d43d760934d8b90169c3ee044ed89
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731778541299
+status: 3
+tags: []
+user_id: marialaustsen

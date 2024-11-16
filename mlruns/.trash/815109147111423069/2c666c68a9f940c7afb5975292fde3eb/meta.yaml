@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/815109147111423069/2c666c68a9f940c7afb5975292fde3eb/artifacts
+deleted_time: 1731778484095
+end_time: 1731776297028
+entry_point_name: ''
+experiment_id: '815109147111423069'
+lifecycle_stage: deleted
+run_id: 2c666c68a9f940c7afb5975292fde3eb
+run_name: adorable-boar-738
+run_uuid: 2c666c68a9f940c7afb5975292fde3eb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776245582
+status: 3
+tags: []
+user_id: marialaustsen

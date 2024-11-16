@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/02a113451b4447f8804a16cadc6398d6/artifacts
+deleted_time: 1731775157237
+end_time: 1731691388244
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 02a113451b4447f8804a16cadc6398d6
+run_name: learned-hound-504
+run_uuid: 02a113451b4447f8804a16cadc6398d6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691383806
+status: 3
+tags: []
+user_id: marialaustsen

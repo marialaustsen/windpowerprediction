@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/0c4325646dd64424843cd527b2174e4c/artifacts
+deleted_time: 1731775157237
+end_time: 1731525918198
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 0c4325646dd64424843cd527b2174e4c
+run_name: whimsical-sheep-640
+run_uuid: 0c4325646dd64424843cd527b2174e4c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731525913429
+status: 3
+tags: []
+user_id: marialaustsen

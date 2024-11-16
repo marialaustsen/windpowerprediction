@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d9fa1876ebfe40d9bd32f41745c1a0ee/artifacts
+end_time: 1731786187985
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: d9fa1876ebfe40d9bd32f41745c1a0ee
+run_name: funny-kit-73
+run_uuid: d9fa1876ebfe40d9bd32f41745c1a0ee
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731786186822
+status: 3
+tags: []
+user_id: marialaustsen

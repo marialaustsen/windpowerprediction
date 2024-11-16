@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/182e01093b934513ab6b4f963b036484/artifacts
+deleted_time: 1731775157237
+end_time: 1731691715793
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 182e01093b934513ab6b4f963b036484
+run_name: valuable-seal-292
+run_uuid: 182e01093b934513ab6b4f963b036484
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691714658
+status: 3
+tags: []
+user_id: marialaustsen

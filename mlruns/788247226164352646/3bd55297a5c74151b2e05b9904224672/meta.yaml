@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/3bd55297a5c74151b2e05b9904224672/artifacts
+end_time: 1731786190595
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: 3bd55297a5c74151b2e05b9904224672
+run_name: upset-crow-636
+run_uuid: 3bd55297a5c74151b2e05b9904224672
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731786189339
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/cb58b6ce5bf24230b869a78fbd50ec85/artifacts
+deleted_time: 1731775157237
+end_time: 1731691723658
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: cb58b6ce5bf24230b869a78fbd50ec85
+run_name: gaudy-shrew-738
+run_uuid: cb58b6ce5bf24230b869a78fbd50ec85
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731691719202
+status: 3
+tags: []
+user_id: marialaustsen

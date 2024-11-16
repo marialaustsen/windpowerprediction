@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/c496b0c9d9bf491cb486a4560f92b744/artifacts
+deleted_time: 1731775157237
+end_time: 1731533782762
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: c496b0c9d9bf491cb486a4560f92b744
+run_name: monumental-gnu-676
+run_uuid: c496b0c9d9bf491cb486a4560f92b744
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731533781607
+status: 3
+tags: []
+user_id: marialaustsen

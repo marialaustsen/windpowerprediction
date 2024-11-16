@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/c517ae31860c488498aad7097a92e28a/artifacts
+deleted_time: 1731775157237
+end_time: 1731507079833
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: c517ae31860c488498aad7097a92e28a
+run_name: luminous-trout-790
+run_uuid: c517ae31860c488498aad7097a92e28a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507075172
+status: 3
+tags: []
+user_id: marialaustsen

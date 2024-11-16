@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/d1b5d04fc0ea4447a5df4f969e7a9e03/artifacts
+deleted_time: 1731775157237
+end_time: 1731751560439
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: d1b5d04fc0ea4447a5df4f969e7a9e03
+run_name: nosy-steed-141
+run_uuid: d1b5d04fc0ea4447a5df4f969e7a9e03
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751559269
+status: 3
+tags: []
+user_id: marialaustsen

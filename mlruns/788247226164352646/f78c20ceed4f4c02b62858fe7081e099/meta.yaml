@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/f78c20ceed4f4c02b62858fe7081e099/artifacts
+end_time: 1731788654489
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: f78c20ceed4f4c02b62858fe7081e099
+run_name: bouncy-dove-528
+run_uuid: f78c20ceed4f4c02b62858fe7081e099
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788601995
+status: 3
+tags: []
+user_id: marialaustsen

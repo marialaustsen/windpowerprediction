@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/6aa6f05ee54a4c90a26bcc58823a8860/artifacts
+deleted_time: 1731775157237
+end_time: 1731751421136
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 6aa6f05ee54a4c90a26bcc58823a8860
+run_name: inquisitive-frog-724
+run_uuid: 6aa6f05ee54a4c90a26bcc58823a8860
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751420108
+status: 3
+tags: []
+user_id: marialaustsen

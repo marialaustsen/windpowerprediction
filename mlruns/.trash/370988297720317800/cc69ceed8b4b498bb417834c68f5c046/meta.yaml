@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/cc69ceed8b4b498bb417834c68f5c046/artifacts
+deleted_time: 1731775157237
+end_time: 1731507068933
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: cc69ceed8b4b498bb417834c68f5c046
+run_name: brawny-flea-744
+run_uuid: cc69ceed8b4b498bb417834c68f5c046
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731507067736
+status: 3
+tags: []
+user_id: marialaustsen

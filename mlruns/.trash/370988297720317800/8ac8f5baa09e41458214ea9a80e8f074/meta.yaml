@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/8ac8f5baa09e41458214ea9a80e8f074/artifacts
+deleted_time: 1731775157237
+end_time: 1731535719047
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 8ac8f5baa09e41458214ea9a80e8f074
+run_name: receptive-lynx-458
+run_uuid: 8ac8f5baa09e41458214ea9a80e8f074
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731535714499
+status: 3
+tags: []
+user_id: marialaustsen

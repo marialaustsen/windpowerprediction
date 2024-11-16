@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/8c4789eaa2314857b4c6397773aebf81/artifacts
+deleted_time: 1731775157237
+end_time: 1731538987640
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 8c4789eaa2314857b4c6397773aebf81
+run_name: big-skunk-462
+run_uuid: 8c4789eaa2314857b4c6397773aebf81
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731538982944
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/6b5542fde3ae4e4da0bde43142b5ed37/artifacts
+deleted_time: 1731775157237
+end_time: 1731529754793
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 6b5542fde3ae4e4da0bde43142b5ed37
+run_name: bemused-mouse-68
+run_uuid: 6b5542fde3ae4e4da0bde43142b5ed37
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731529753616
+status: 3
+tags: []
+user_id: marialaustsen

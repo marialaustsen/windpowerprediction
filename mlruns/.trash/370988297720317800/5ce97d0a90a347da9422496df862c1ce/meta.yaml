@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/5ce97d0a90a347da9422496df862c1ce/artifacts
+deleted_time: 1731775157237
+end_time: 1731526839486
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 5ce97d0a90a347da9422496df862c1ce
+run_name: illustrious-dog-903
+run_uuid: 5ce97d0a90a347da9422496df862c1ce
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731526838251
+status: 3
+tags: []
+user_id: marialaustsen

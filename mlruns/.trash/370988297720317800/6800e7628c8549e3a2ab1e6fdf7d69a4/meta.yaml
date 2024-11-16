@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/6800e7628c8549e3a2ab1e6fdf7d69a4/artifacts
+deleted_time: 1731775157237
+end_time: 1731523388459
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 6800e7628c8549e3a2ab1e6fdf7d69a4
+run_name: whimsical-worm-909
+run_uuid: 6800e7628c8549e3a2ab1e6fdf7d69a4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731523384023
+status: 3
+tags: []
+user_id: marialaustsen

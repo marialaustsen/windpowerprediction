@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/838231125438357871/408e70b7954b4334a0d14b17e31d86b1/artifacts
+deleted_time: 1731780911060
+end_time: 1731780761884
+entry_point_name: ''
+experiment_id: '838231125438357871'
+lifecycle_stage: deleted
+run_id: 408e70b7954b4334a0d14b17e31d86b1
+run_name: receptive-carp-34
+run_uuid: 408e70b7954b4334a0d14b17e31d86b1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731780760744
+status: 3
+tags: []
+user_id: marialaustsen

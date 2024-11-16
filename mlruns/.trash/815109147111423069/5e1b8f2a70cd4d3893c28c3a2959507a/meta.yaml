@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/815109147111423069/5e1b8f2a70cd4d3893c28c3a2959507a/artifacts
+deleted_time: 1731778484095
+end_time: 1731776838701
+entry_point_name: ''
+experiment_id: '815109147111423069'
+lifecycle_stage: deleted
+run_id: 5e1b8f2a70cd4d3893c28c3a2959507a
+run_name: nervous-mare-630
+run_uuid: 5e1b8f2a70cd4d3893c28c3a2959507a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731776811465
+status: 3
+tags: []
+user_id: marialaustsen

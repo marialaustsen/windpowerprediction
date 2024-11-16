@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/12afb0dd7083472e8de463cc3d18704f/artifacts
+deleted_time: 1731775157237
+end_time: 1731773053282
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 12afb0dd7083472e8de463cc3d18704f
+run_name: chill-kite-281
+run_uuid: 12afb0dd7083472e8de463cc3d18704f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731773052076
+status: 3
+tags: []
+user_id: marialaustsen

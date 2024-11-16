@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/414958548922396705/17aa33a553f54080a44309219800ed7c/artifacts
+deleted_time: 1731779659576
+end_time: 1731778541212
+entry_point_name: ''
+experiment_id: '414958548922396705'
+lifecycle_stage: deleted
+run_id: 17aa33a553f54080a44309219800ed7c
+run_name: mysterious-bird-723
+run_uuid: 17aa33a553f54080a44309219800ed7c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731778540012
+status: 3
+tags: []
+user_id: marialaustsen

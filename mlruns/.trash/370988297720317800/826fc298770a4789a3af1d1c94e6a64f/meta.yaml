@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/826fc298770a4789a3af1d1c94e6a64f/artifacts
+deleted_time: 1731775157237
+end_time: 1731751491116
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 826fc298770a4789a3af1d1c94e6a64f
+run_name: abundant-shrike-497
+run_uuid: 826fc298770a4789a3af1d1c94e6a64f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731751490044
+status: 3
+tags: []
+user_id: marialaustsen

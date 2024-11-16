@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/67157f6805eb41f59895d475b723cc80/artifacts
+end_time: 1731787300134
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: active
+run_id: 67157f6805eb41f59895d475b723cc80
+run_name: likeable-mule-880
+run_uuid: 67157f6805eb41f59895d475b723cc80
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731787299032
+status: 3
+tags: []
+user_id: marialaustsen

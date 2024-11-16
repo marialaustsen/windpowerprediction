@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/357244972995397005/87989f0c1d3c4f71a16e6b35707bb96f/artifacts
+deleted_time: 1731779661612
+end_time: 1731779334945
+entry_point_name: ''
+experiment_id: '357244972995397005'
+lifecycle_stage: deleted
+run_id: 87989f0c1d3c4f71a16e6b35707bb96f
+run_name: sassy-hen-803
+run_uuid: 87989f0c1d3c4f71a16e6b35707bb96f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731779333737
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/370988297720317800/775f55fa2ed14d6885189d532356506c/artifacts
+deleted_time: 1731775157237
+end_time: 1731770849251
+entry_point_name: ''
+experiment_id: '370988297720317800'
+lifecycle_stage: deleted
+run_id: 775f55fa2ed14d6885189d532356506c
+run_name: caring-worm-531
+run_uuid: 775f55fa2ed14d6885189d532356506c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731770797780
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/bdf49b08b3b3485786575baff2cc611d/artifacts
+deleted_time: 1731945868084
+end_time: 1731858759670
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: bdf49b08b3b3485786575baff2cc611d
+run_name: mercurial-gull-792
+run_uuid: bdf49b08b3b3485786575baff2cc611d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858717926
+status: 3
+tags: []
+user_id: marialaustsen

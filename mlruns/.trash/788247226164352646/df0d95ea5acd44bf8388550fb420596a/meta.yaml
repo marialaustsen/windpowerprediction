@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/df0d95ea5acd44bf8388550fb420596a/artifacts
+deleted_time: 1731945868084
+end_time: 1731939065848
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: df0d95ea5acd44bf8388550fb420596a
+run_name: aged-colt-612
+run_uuid: df0d95ea5acd44bf8388550fb420596a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939026477
+status: 3
+tags: []
+user_id: marialaustsen

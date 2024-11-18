@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/251632237004629308/ef4a94ca718a443aabfc207ebb34f1e2/artifacts
+deleted_time: 1731835373758
+end_time: 1731835204258
+entry_point_name: ''
+experiment_id: '251632237004629308'
+lifecycle_stage: deleted
+run_id: ef4a94ca718a443aabfc207ebb34f1e2
+run_name: abrasive-stork-209
+run_uuid: ef4a94ca718a443aabfc207ebb34f1e2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731835203028
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/3ecc84d833cb419aa12f0e3f3d10389b/artifacts
+deleted_time: 1731945868084
+end_time: 1731939669315
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 3ecc84d833cb419aa12f0e3f3d10389b
+run_name: monumental-goose-285
+run_uuid: 3ecc84d833cb419aa12f0e3f3d10389b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939668224
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/46dd4e719e8147939394902b9767ff84/artifacts
+deleted_time: 1731945868084
+end_time: 1731788297372
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 46dd4e719e8147939394902b9767ff84
+run_name: sneaky-cat-395
+run_uuid: 46dd4e719e8147939394902b9767ff84
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788296343
+status: 3
+tags: []
+user_id: marialaustsen

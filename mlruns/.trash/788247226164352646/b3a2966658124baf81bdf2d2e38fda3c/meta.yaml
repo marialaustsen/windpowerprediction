@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/b3a2966658124baf81bdf2d2e38fda3c/artifacts
+deleted_time: 1731945868084
+end_time: 1731939069076
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: b3a2966658124baf81bdf2d2e38fda3c
+run_name: youthful-shrike-388
+run_uuid: b3a2966658124baf81bdf2d2e38fda3c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939068107
+status: 3
+tags: []
+user_id: marialaustsen

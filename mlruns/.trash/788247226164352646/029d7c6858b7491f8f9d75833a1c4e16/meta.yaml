@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/029d7c6858b7491f8f9d75833a1c4e16/artifacts
+deleted_time: 1731945868084
+end_time: 1731840542293
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 029d7c6858b7491f8f9d75833a1c4e16
+run_name: skittish-dog-508
+run_uuid: 029d7c6858b7491f8f9d75833a1c4e16
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731840488704
+status: 3
+tags: []
+user_id: marialaustsen

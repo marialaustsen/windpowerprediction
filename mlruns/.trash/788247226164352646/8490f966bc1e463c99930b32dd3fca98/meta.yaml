@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/8490f966bc1e463c99930b32dd3fca98/artifacts
+deleted_time: 1731945868084
+end_time: 1731835264282
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 8490f966bc1e463c99930b32dd3fca98
+run_name: nimble-flea-647
+run_uuid: 8490f966bc1e463c99930b32dd3fca98
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731835212921
+status: 3
+tags: []
+user_id: marialaustsen

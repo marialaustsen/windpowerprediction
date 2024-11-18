@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/67c252253dc24069ab65b119c446e5cd/artifacts
+deleted_time: 1731945868084
+end_time: 1731786053097
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 67c252253dc24069ab65b119c446e5cd
+run_name: hilarious-snail-194
+run_uuid: 67c252253dc24069ab65b119c446e5cd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731786051864
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/ffcd98e6c310416bb99ae874a3d8bd2b/artifacts
+deleted_time: 1731945873120
+end_time: 1731781232285
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: deleted
+run_id: ffcd98e6c310416bb99ae874a3d8bd2b
+run_name: rare-calf-31
+run_uuid: ffcd98e6c310416bb99ae874a3d8bd2b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731781230015
+status: 3
+tags: []
+user_id: marialaustsen

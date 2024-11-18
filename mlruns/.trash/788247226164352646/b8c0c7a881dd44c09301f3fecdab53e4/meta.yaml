@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/b8c0c7a881dd44c09301f3fecdab53e4/artifacts
+deleted_time: 1731945868084
+end_time: 1731859783210
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: b8c0c7a881dd44c09301f3fecdab53e4
+run_name: amazing-roo-302
+run_uuid: b8c0c7a881dd44c09301f3fecdab53e4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731859782114
+status: 3
+tags: []
+user_id: marialaustsen

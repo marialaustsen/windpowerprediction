@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/33b13b13a67f4e588b6f01ef520f671e/artifacts
+deleted_time: 1731945868084
+end_time: 1731786368889
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 33b13b13a67f4e588b6f01ef520f671e
+run_name: fun-tern-385
+run_uuid: 33b13b13a67f4e588b6f01ef520f671e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731786316426
+status: 3
+tags: []
+user_id: marialaustsen

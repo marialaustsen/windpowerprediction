@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/7b95262874bf4822b926048ef2aa075d/artifacts
+end_time: 1731945765351
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: active
+run_id: 7b95262874bf4822b926048ef2aa075d
+run_name: thoughtful-goose-310
+run_uuid: 7b95262874bf4822b926048ef2aa075d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945764298
+status: 3
+tags: []
+user_id: marialaustsen

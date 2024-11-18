@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/3eb6db340add4579bd517e22b4cce478/artifacts
+deleted_time: 1731945868084
+end_time: 1731860220675
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 3eb6db340add4579bd517e22b4cce478
+run_name: abrasive-snail-907
+run_uuid: 3eb6db340add4579bd517e22b4cce478
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860219547
+status: 3
+tags: []
+user_id: marialaustsen

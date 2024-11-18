@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/f3e5781b286f4ac8a3c1727f01dd608b/artifacts
+end_time: 1731949871916
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: f3e5781b286f4ac8a3c1727f01dd608b
+run_name: judicious-shad-479
+run_uuid: f3e5781b286f4ac8a3c1727f01dd608b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731949868116
+status: 3
+tags: []
+user_id: marialaustsen

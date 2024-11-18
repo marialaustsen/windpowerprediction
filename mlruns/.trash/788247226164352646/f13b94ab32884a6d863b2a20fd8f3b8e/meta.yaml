@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/f13b94ab32884a6d863b2a20fd8f3b8e/artifacts
+deleted_time: 1731945868084
+end_time: 1731937336537
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: f13b94ab32884a6d863b2a20fd8f3b8e
+run_name: vaunted-shrike-385
+run_uuid: f13b94ab32884a6d863b2a20fd8f3b8e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937296585
+status: 3
+tags: []
+user_id: marialaustsen

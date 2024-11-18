@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/53550b1142554227804688ddfbfe2dae/artifacts
+deleted_time: 1731945868084
+end_time: 1731788121093
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 53550b1142554227804688ddfbfe2dae
+run_name: stylish-sow-678
+run_uuid: 53550b1142554227804688ddfbfe2dae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788067270
+status: 3
+tags: []
+user_id: marialaustsen

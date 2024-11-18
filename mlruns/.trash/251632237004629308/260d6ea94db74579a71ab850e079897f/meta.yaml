@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/251632237004629308/260d6ea94db74579a71ab850e079897f/artifacts
+deleted_time: 1731835373758
+end_time: 1731835201788
+entry_point_name: ''
+experiment_id: '251632237004629308'
+lifecycle_stage: deleted
+run_id: 260d6ea94db74579a71ab850e079897f
+run_name: exultant-kite-726
+run_uuid: 260d6ea94db74579a71ab850e079897f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731835200409
+status: 3
+tags: []
+user_id: marialaustsen

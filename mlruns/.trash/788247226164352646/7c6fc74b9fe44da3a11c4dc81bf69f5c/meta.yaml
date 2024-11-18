@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/7c6fc74b9fe44da3a11c4dc81bf69f5c/artifacts
+deleted_time: 1731945868084
+end_time: 1731859346749
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 7c6fc74b9fe44da3a11c4dc81bf69f5c
+run_name: nimble-wren-38
+run_uuid: 7c6fc74b9fe44da3a11c4dc81bf69f5c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731859306346
+status: 3
+tags: []
+user_id: marialaustsen

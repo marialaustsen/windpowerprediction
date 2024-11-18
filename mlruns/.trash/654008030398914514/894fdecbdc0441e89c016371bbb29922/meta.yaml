@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/894fdecbdc0441e89c016371bbb29922/artifacts
+deleted_time: 1731945873120
+end_time: 1731937893097
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: deleted
+run_id: 894fdecbdc0441e89c016371bbb29922
+run_name: melodic-deer-191
+run_uuid: 894fdecbdc0441e89c016371bbb29922
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937890829
+status: 3
+tags: []
+user_id: marialaustsen

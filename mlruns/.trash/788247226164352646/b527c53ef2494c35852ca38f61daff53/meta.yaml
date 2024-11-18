@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/b527c53ef2494c35852ca38f61daff53/artifacts
+deleted_time: 1731945868084
+end_time: 1731785334810
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: b527c53ef2494c35852ca38f61daff53
+run_name: grandiose-hare-462
+run_uuid: b527c53ef2494c35852ca38f61daff53
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731785282505
+status: 3
+tags: []
+user_id: marialaustsen

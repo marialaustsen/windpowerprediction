@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/53a040eb9efd4b49aaf5b2407f45e694/artifacts
+deleted_time: 1731945868084
+end_time: 1731860217281
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 53a040eb9efd4b49aaf5b2407f45e694
+run_name: whimsical-dog-261
+run_uuid: 53a040eb9efd4b49aaf5b2407f45e694
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860175277
+status: 3
+tags: []
+user_id: marialaustsen

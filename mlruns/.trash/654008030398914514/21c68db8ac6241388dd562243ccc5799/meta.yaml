@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/21c68db8ac6241388dd562243ccc5799/artifacts
+deleted_time: 1731945873120
+end_time: 1731939622950
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: deleted
+run_id: 21c68db8ac6241388dd562243ccc5799
+run_name: bald-newt-354
+run_uuid: 21c68db8ac6241388dd562243ccc5799
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939620784
+status: 3
+tags: []
+user_id: marialaustsen

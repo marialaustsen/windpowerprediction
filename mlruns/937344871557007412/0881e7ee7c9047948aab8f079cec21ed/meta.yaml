@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/0881e7ee7c9047948aab8f079cec21ed/artifacts
+end_time: 1731945718562
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: 0881e7ee7c9047948aab8f079cec21ed
+run_name: caring-goose-632
+run_uuid: 0881e7ee7c9047948aab8f079cec21ed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945716409
+status: 3
+tags: []
+user_id: marialaustsen

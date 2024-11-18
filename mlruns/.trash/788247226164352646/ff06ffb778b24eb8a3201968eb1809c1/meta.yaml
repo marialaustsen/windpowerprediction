@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/ff06ffb778b24eb8a3201968eb1809c1/artifacts
+deleted_time: 1731945868084
+end_time: 1731835749537
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: ff06ffb778b24eb8a3201968eb1809c1
+run_name: casual-stag-784
+run_uuid: ff06ffb778b24eb8a3201968eb1809c1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731835697589
+status: 3
+tags: []
+user_id: marialaustsen

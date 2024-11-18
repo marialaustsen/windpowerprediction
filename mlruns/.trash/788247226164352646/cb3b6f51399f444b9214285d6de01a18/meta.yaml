@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/cb3b6f51399f444b9214285d6de01a18/artifacts
+deleted_time: 1731945868084
+end_time: 1731858637390
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: cb3b6f51399f444b9214285d6de01a18
+run_name: glamorous-shark-74
+run_uuid: cb3b6f51399f444b9214285d6de01a18
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858636400
+status: 3
+tags: []
+user_id: marialaustsen

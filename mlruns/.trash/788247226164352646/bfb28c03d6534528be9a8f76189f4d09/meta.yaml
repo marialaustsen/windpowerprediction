@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/bfb28c03d6534528be9a8f76189f4d09/artifacts
+deleted_time: 1731945868084
+end_time: 1731857968792
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: bfb28c03d6534528be9a8f76189f4d09
+run_name: luxuriant-snipe-254
+run_uuid: bfb28c03d6534528be9a8f76189f4d09
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731857967738
+status: 3
+tags: []
+user_id: marialaustsen

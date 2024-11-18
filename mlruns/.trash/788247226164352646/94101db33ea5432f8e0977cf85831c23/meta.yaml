@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/94101db33ea5432f8e0977cf85831c23/artifacts
+deleted_time: 1731945868084
+end_time: 1731787452866
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 94101db33ea5432f8e0977cf85831c23
+run_name: bittersweet-asp-258
+run_uuid: 94101db33ea5432f8e0977cf85831c23
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731787451736
+status: 3
+tags: []
+user_id: marialaustsen

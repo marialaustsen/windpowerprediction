@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/199beff73d96452d9bfc1f8b95470d3a/artifacts
+deleted_time: 1731945868084
+end_time: 1731858638443
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 199beff73d96452d9bfc1f8b95470d3a
+run_name: smiling-zebra-95
+run_uuid: 199beff73d96452d9bfc1f8b95470d3a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858637456
+status: 3
+tags: []
+user_id: marialaustsen

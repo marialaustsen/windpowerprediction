@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d1fd5a0cc34f4108addce6ee5ae552cc/artifacts
+deleted_time: 1731945868084
+end_time: 1731787302573
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: d1fd5a0cc34f4108addce6ee5ae552cc
+run_name: clumsy-bass-816
+run_uuid: d1fd5a0cc34f4108addce6ee5ae552cc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731787301429
+status: 3
+tags: []
+user_id: marialaustsen

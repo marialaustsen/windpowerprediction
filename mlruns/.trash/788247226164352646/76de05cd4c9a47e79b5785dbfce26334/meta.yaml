@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/76de05cd4c9a47e79b5785dbfce26334/artifacts
+deleted_time: 1731945868084
+end_time: 1731857964451
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 76de05cd4c9a47e79b5785dbfce26334
+run_name: painted-hound-386
+run_uuid: 76de05cd4c9a47e79b5785dbfce26334
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731857923400
+status: 3
+tags: []
+user_id: marialaustsen

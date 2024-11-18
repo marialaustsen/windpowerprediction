@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/3c1da1f2546d4c08886dfee093740b9f/artifacts
+deleted_time: 1731945868084
+end_time: 1731785334810
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 3c1da1f2546d4c08886dfee093740b9f
+run_name: dashing-lark-375
+run_uuid: 3c1da1f2546d4c08886dfee093740b9f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731785282505
+status: 3
+tags: []
+user_id: marialaustsen

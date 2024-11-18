@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d92259982a614ed29cc7d2273d1a464f/artifacts
+deleted_time: 1731945868084
+end_time: 1731859346749
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: d92259982a614ed29cc7d2273d1a464f
+run_name: capable-seal-359
+run_uuid: d92259982a614ed29cc7d2273d1a464f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731859306346
+status: 3
+tags: []
+user_id: marialaustsen

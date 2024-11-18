@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/e35e127979be4c69a9e577f95bc1090e/artifacts
+deleted_time: 1731945868084
+end_time: 1731858759670
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: e35e127979be4c69a9e577f95bc1090e
+run_name: luminous-kite-265
+run_uuid: e35e127979be4c69a9e577f95bc1090e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858717926
+status: 3
+tags: []
+user_id: marialaustsen

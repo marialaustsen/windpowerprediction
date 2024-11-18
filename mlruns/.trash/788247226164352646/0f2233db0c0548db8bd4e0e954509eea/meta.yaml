@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/0f2233db0c0548db8bd4e0e954509eea/artifacts
+deleted_time: 1731945868084
+end_time: 1731787450420
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 0f2233db0c0548db8bd4e0e954509eea
+run_name: upset-shark-57
+run_uuid: 0f2233db0c0548db8bd4e0e954509eea
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731787449334
+status: 3
+tags: []
+user_id: marialaustsen

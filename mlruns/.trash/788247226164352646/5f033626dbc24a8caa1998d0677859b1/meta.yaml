@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/5f033626dbc24a8caa1998d0677859b1/artifacts
+deleted_time: 1731945868084
+end_time: 1731857964451
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 5f033626dbc24a8caa1998d0677859b1
+run_name: righteous-swan-504
+run_uuid: 5f033626dbc24a8caa1998d0677859b1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731857923400
+status: 3
+tags: []
+user_id: marialaustsen

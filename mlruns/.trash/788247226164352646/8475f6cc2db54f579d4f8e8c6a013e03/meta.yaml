@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/8475f6cc2db54f579d4f8e8c6a013e03/artifacts
+deleted_time: 1731945868084
+end_time: 1731860116338
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 8475f6cc2db54f579d4f8e8c6a013e03
+run_name: shivering-kite-125
+run_uuid: 8475f6cc2db54f579d4f8e8c6a013e03
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860115193
+status: 3
+tags: []
+user_id: marialaustsen

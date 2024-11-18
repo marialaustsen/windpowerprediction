@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/42793bc91c2f439e8bda7744f224d890/artifacts
+deleted_time: 1731945868084
+end_time: 1731939252355
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 42793bc91c2f439e8bda7744f224d890
+run_name: righteous-sheep-755
+run_uuid: 42793bc91c2f439e8bda7744f224d890
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939251246
+status: 3
+tags: []
+user_id: marialaustsen

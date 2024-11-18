@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/058a2eaa58f84b46af670ad74b09207f/artifacts
+end_time: 1731950673331
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: active
+run_id: 058a2eaa58f84b46af670ad74b09207f
+run_name: grandiose-whale-812
+run_uuid: 058a2eaa58f84b46af670ad74b09207f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950633805
+status: 3
+tags: []
+user_id: marialaustsen

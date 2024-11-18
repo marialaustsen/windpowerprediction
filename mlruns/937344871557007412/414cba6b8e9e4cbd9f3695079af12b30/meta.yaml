@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/414cba6b8e9e4cbd9f3695079af12b30/artifacts
+end_time: 1731949971076
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: 414cba6b8e9e4cbd9f3695079af12b30
+run_name: Experiment_DecisionTreeRegressor
+run_uuid: 414cba6b8e9e4cbd9f3695079af12b30
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731949965462
+status: 3
+tags: []
+user_id: marialaustsen

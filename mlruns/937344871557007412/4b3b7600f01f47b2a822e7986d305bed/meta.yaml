@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/4b3b7600f01f47b2a822e7986d305bed/artifacts
+end_time: 1731949871916
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: 4b3b7600f01f47b2a822e7986d305bed
+run_name: adventurous-rook-717
+run_uuid: 4b3b7600f01f47b2a822e7986d305bed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731949868116
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d477eebbb7094c179f13fe0d0386e186/artifacts
+deleted_time: 1731945868084
+end_time: 1731854110277
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: d477eebbb7094c179f13fe0d0386e186
+run_name: serious-gull-743
+run_uuid: d477eebbb7094c179f13fe0d0386e186
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854059196
+status: 3
+tags: []
+user_id: marialaustsen

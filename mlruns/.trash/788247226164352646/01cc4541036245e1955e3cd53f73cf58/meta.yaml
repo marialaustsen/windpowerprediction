@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/01cc4541036245e1955e3cd53f73cf58/artifacts
+deleted_time: 1731945868084
+end_time: 1731860221926
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 01cc4541036245e1955e3cd53f73cf58
+run_name: stylish-stag-761
+run_uuid: 01cc4541036245e1955e3cd53f73cf58
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860220761
+status: 3
+tags: []
+user_id: marialaustsen

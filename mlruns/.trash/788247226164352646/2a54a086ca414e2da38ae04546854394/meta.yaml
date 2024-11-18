@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/2a54a086ca414e2da38ae04546854394/artifacts
+deleted_time: 1731945868084
+end_time: 1731937336537
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 2a54a086ca414e2da38ae04546854394
+run_name: adorable-stag-656
+run_uuid: 2a54a086ca414e2da38ae04546854394
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937296585
+status: 3
+tags: []
+user_id: marialaustsen

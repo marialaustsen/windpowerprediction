@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/1a066f5f80364baab24b42826d154501/artifacts
+deleted_time: 1731945868084
+end_time: 1731788061125
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 1a066f5f80364baab24b42826d154501
+run_name: luminous-fawn-823
+run_uuid: 1a066f5f80364baab24b42826d154501
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788059899
+status: 3
+tags: []
+user_id: marialaustsen

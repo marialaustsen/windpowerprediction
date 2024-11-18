@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/26b8823f90f24c8fa3e0c2bd25dcd7d3/artifacts
+deleted_time: 1731945868084
+end_time: 1731939072267
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 26b8823f90f24c8fa3e0c2bd25dcd7d3
+run_name: rebellious-midge-755
+run_uuid: 26b8823f90f24c8fa3e0c2bd25dcd7d3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939071242
+status: 3
+tags: []
+user_id: marialaustsen

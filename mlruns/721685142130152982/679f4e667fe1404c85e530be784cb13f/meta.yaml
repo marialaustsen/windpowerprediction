@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/679f4e667fe1404c85e530be784cb13f/artifacts
+end_time: 1731949866358
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: active
+run_id: 679f4e667fe1404c85e530be784cb13f
+run_name: painted-whale-151
+run_uuid: 679f4e667fe1404c85e530be784cb13f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731949862554
+status: 3
+tags: []
+user_id: marialaustsen

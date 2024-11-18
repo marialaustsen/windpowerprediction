@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/c4801dd497c54f7a91a2c2c4452018dd/artifacts
+deleted_time: 1731945868084
+end_time: 1731854110277
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: c4801dd497c54f7a91a2c2c4452018dd
+run_name: charming-fawn-99
+run_uuid: c4801dd497c54f7a91a2c2c4452018dd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854059196
+status: 3
+tags: []
+user_id: marialaustsen

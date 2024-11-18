@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/e7dff953f92c406fa34fc1fac2ec6bd5/artifacts
+deleted_time: 1731945868084
+end_time: 1731937338577
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: e7dff953f92c406fa34fc1fac2ec6bd5
+run_name: hilarious-vole-731
+run_uuid: e7dff953f92c406fa34fc1fac2ec6bd5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937337557
+status: 3
+tags: []
+user_id: marialaustsen

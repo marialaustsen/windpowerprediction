@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/895da4bb13094b55b6b469baa69ccbae/artifacts
+deleted_time: 1731945868084
+end_time: 1731859348919
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 895da4bb13094b55b6b469baa69ccbae
+run_name: welcoming-stag-178
+run_uuid: 895da4bb13094b55b6b469baa69ccbae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731859347896
+status: 3
+tags: []
+user_id: marialaustsen

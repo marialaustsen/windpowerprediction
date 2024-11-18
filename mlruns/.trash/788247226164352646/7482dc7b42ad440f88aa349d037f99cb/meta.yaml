@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/7482dc7b42ad440f88aa349d037f99cb/artifacts
+deleted_time: 1731945868084
+end_time: 1731860115112
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 7482dc7b42ad440f88aa349d037f99cb
+run_name: skittish-moth-6
+run_uuid: 7482dc7b42ad440f88aa349d037f99cb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860113960
+status: 3
+tags: []
+user_id: marialaustsen

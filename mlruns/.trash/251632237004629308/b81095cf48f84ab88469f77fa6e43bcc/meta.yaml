@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/251632237004629308/b81095cf48f84ab88469f77fa6e43bcc/artifacts
+deleted_time: 1731835373758
+end_time: 1731835202947
+entry_point_name: ''
+experiment_id: '251632237004629308'
+lifecycle_stage: deleted
+run_id: b81095cf48f84ab88469f77fa6e43bcc
+run_name: merciful-dog-2
+run_uuid: b81095cf48f84ab88469f77fa6e43bcc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731835201862
+status: 3
+tags: []
+user_id: marialaustsen

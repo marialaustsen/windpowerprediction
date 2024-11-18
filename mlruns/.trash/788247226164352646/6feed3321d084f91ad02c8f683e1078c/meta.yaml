@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/6feed3321d084f91ad02c8f683e1078c/artifacts
+deleted_time: 1731945868084
+end_time: 1731856688084
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 6feed3321d084f91ad02c8f683e1078c
+run_name: adorable-wasp-523
+run_uuid: 6feed3321d084f91ad02c8f683e1078c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731856687074
+status: 3
+tags: []
+user_id: marialaustsen

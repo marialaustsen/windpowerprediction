@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/4c951039055a470a8c132f68fa170e14/artifacts
+deleted_time: 1731945868084
+end_time: 1731853838129
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 4c951039055a470a8c132f68fa170e14
+run_name: clean-hog-346
+run_uuid: 4c951039055a470a8c132f68fa170e14
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731853837065
+status: 3
+tags: []
+user_id: marialaustsen

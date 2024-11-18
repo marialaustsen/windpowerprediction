@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/b25e31c032c64e018977cd322d566eae/artifacts
+deleted_time: 1731945868084
+end_time: 1731841010754
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: b25e31c032c64e018977cd322d566eae
+run_name: bold-crab-663
+run_uuid: b25e31c032c64e018977cd322d566eae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731840956989
+status: 3
+tags: []
+user_id: marialaustsen

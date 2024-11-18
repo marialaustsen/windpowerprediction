@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/6be30b653d8f4c1b92519364bdeda158/artifacts
+deleted_time: 1731945873120
+end_time: 1731854058186
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: deleted
+run_id: 6be30b653d8f4c1b92519364bdeda158
+run_name: youthful-squirrel-4
+run_uuid: 6be30b653d8f4c1b92519364bdeda158
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854055892
+status: 3
+tags: []
+user_id: marialaustsen

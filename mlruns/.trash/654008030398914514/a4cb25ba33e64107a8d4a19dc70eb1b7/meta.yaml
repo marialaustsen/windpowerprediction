@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/a4cb25ba33e64107a8d4a19dc70eb1b7/artifacts
+deleted_time: 1731945873120
+end_time: 1731854463575
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: deleted
+run_id: a4cb25ba33e64107a8d4a19dc70eb1b7
+run_name: stately-stag-825
+run_uuid: a4cb25ba33e64107a8d4a19dc70eb1b7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854461241
+status: 3
+tags: []
+user_id: marialaustsen

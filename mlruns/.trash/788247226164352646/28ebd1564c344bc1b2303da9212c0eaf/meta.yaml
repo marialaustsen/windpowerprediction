@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/28ebd1564c344bc1b2303da9212c0eaf/artifacts
+deleted_time: 1731945868084
+end_time: 1731939065848
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 28ebd1564c344bc1b2303da9212c0eaf
+run_name: bemused-tern-25
+run_uuid: 28ebd1564c344bc1b2303da9212c0eaf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939026477
+status: 3
+tags: []
+user_id: marialaustsen

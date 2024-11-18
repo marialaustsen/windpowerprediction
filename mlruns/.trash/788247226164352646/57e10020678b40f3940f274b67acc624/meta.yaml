@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/57e10020678b40f3940f274b67acc624/artifacts
+deleted_time: 1731945868084
+end_time: 1731856683897
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 57e10020678b40f3940f274b67acc624
+run_name: carefree-finch-926
+run_uuid: 57e10020678b40f3940f274b67acc624
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731856682924
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/e8ac2a1f28db4102bfb628c1ce94f4d5/artifacts
+deleted_time: 1731945868084
+end_time: 1731835749537
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: e8ac2a1f28db4102bfb628c1ce94f4d5
+run_name: charming-sloth-504
+run_uuid: e8ac2a1f28db4102bfb628c1ce94f4d5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731835697589
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/f1ec7385cfae468da5e5904cb85714f1/artifacts
+deleted_time: 1731945868084
+end_time: 1731858636335
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: f1ec7385cfae468da5e5904cb85714f1
+run_name: capricious-kite-231
+run_uuid: f1ec7385cfae468da5e5904cb85714f1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858635354
+status: 3
+tags: []
+user_id: marialaustsen

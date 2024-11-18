@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d52e689d4dbc45498c7d4689ac19f585/artifacts
+deleted_time: 1731945868084
+end_time: 1731937936780
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: d52e689d4dbc45498c7d4689ac19f585
+run_name: omniscient-stoat-119
+run_uuid: d52e689d4dbc45498c7d4689ac19f585
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937935795
+status: 3
+tags: []
+user_id: marialaustsen

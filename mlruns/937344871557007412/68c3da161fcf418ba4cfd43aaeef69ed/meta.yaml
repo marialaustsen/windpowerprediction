@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/68c3da161fcf418ba4cfd43aaeef69ed/artifacts
+end_time: 1731950632852
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: 68c3da161fcf418ba4cfd43aaeef69ed
+run_name: clean-crow-946
+run_uuid: 68c3da161fcf418ba4cfd43aaeef69ed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950630770
+status: 3
+tags: []
+user_id: marialaustsen

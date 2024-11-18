@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/d47e416194674e86af3c411dd04d7615/artifacts
+end_time: 1731945718562
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: d47e416194674e86af3c411dd04d7615
+run_name: valuable-stork-214
+run_uuid: d47e416194674e86af3c411dd04d7615
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945716409
+status: 3
+tags: []
+user_id: marialaustsen

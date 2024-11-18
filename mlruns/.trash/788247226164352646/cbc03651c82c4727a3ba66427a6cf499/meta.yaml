@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/cbc03651c82c4727a3ba66427a6cf499/artifacts
+deleted_time: 1731945868084
+end_time: 1731837517299
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: cbc03651c82c4727a3ba66427a6cf499
+run_name: sedate-fly-286
+run_uuid: cbc03651c82c4727a3ba66427a6cf499
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731837516170
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/dfb3bb194be94db582223e2d42b35fa5/artifacts
+deleted_time: 1731945868084
+end_time: 1731939457050
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: dfb3bb194be94db582223e2d42b35fa5
+run_name: redolent-quail-181
+run_uuid: dfb3bb194be94db582223e2d42b35fa5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939417520
+status: 3
+tags: []
+user_id: marialaustsen

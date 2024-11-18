@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/9088eb71ce554ce2b60605417c6e829b/artifacts
+deleted_time: 1731945868084
+end_time: 1731781284052
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 9088eb71ce554ce2b60605417c6e829b
+run_name: whimsical-dove-125
+run_uuid: 9088eb71ce554ce2b60605417c6e829b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731781233261
+status: 3
+tags: []
+user_id: marialaustsen

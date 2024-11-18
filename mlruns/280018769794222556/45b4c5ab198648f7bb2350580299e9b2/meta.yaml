@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/45b4c5ab198648f7bb2350580299e9b2/artifacts
+end_time: 1731949611577
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: active
+run_id: 45b4c5ab198648f7bb2350580299e9b2
+run_name: grandiose-bear-17
+run_uuid: 45b4c5ab198648f7bb2350580299e9b2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731949572224
+status: 3
+tags: []
+user_id: marialaustsen

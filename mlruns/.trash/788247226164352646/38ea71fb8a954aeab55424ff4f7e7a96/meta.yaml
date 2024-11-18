@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/38ea71fb8a954aeab55424ff4f7e7a96/artifacts
+deleted_time: 1731945868084
+end_time: 1731837579018
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 38ea71fb8a954aeab55424ff4f7e7a96
+run_name: skittish-perch-88
+run_uuid: 38ea71fb8a954aeab55424ff4f7e7a96
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731837527484
+status: 3
+tags: []
+user_id: marialaustsen

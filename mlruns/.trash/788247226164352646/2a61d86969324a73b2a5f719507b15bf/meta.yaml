@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/2a61d86969324a73b2a5f719507b15bf/artifacts
+deleted_time: 1731945868084
+end_time: 1731788121093
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 2a61d86969324a73b2a5f719507b15bf
+run_name: spiffy-foal-885
+run_uuid: 2a61d86969324a73b2a5f719507b15bf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788067270
+status: 3
+tags: []
+user_id: marialaustsen

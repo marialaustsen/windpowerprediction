@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/f27d5bc51adf41089014cfe881cf00cd/artifacts
+end_time: 1731950012789
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: active
+run_id: f27d5bc51adf41089014cfe881cf00cd
+run_name: amusing-turtle-770
+run_uuid: f27d5bc51adf41089014cfe881cf00cd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731949971090
+status: 3
+tags: []
+user_id: marialaustsen

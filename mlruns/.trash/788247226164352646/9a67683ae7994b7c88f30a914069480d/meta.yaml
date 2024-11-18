@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/9a67683ae7994b7c88f30a914069480d/artifacts
+deleted_time: 1731945868084
+end_time: 1731939459089
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 9a67683ae7994b7c88f30a914069480d
+run_name: bright-vole-111
+run_uuid: 9a67683ae7994b7c88f30a914069480d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939458133
+status: 3
+tags: []
+user_id: marialaustsen

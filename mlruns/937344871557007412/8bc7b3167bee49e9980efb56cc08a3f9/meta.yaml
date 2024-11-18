@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/8bc7b3167bee49e9980efb56cc08a3f9/artifacts
+end_time: 1731945946888
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: 8bc7b3167bee49e9980efb56cc08a3f9
+run_name: handsome-stoat-870
+run_uuid: 8bc7b3167bee49e9980efb56cc08a3f9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945942945
+status: 3
+tags: []
+user_id: marialaustsen

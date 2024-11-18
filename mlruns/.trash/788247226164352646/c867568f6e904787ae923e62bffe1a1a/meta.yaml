@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/c867568f6e904787ae923e62bffe1a1a/artifacts
+deleted_time: 1731945868084
+end_time: 1731939807104
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: c867568f6e904787ae923e62bffe1a1a
+run_name: traveling-conch-716
+run_uuid: c867568f6e904787ae923e62bffe1a1a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939767086
+status: 3
+tags: []
+user_id: marialaustsen

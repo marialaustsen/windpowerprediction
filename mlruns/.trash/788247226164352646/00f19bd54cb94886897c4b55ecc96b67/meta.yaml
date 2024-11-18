@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/00f19bd54cb94886897c4b55ecc96b67/artifacts
+deleted_time: 1731945868084
+end_time: 1731937206076
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 00f19bd54cb94886897c4b55ecc96b67
+run_name: caring-asp-598
+run_uuid: 00f19bd54cb94886897c4b55ecc96b67
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937205068
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/e3cbbf3c17ba418fab0fd9f404703574/artifacts
+deleted_time: 1731945868084
+end_time: 1731853835878
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: e3cbbf3c17ba418fab0fd9f404703574
+run_name: adventurous-flea-710
+run_uuid: e3cbbf3c17ba418fab0fd9f404703574
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731853834861
+status: 3
+tags: []
+user_id: marialaustsen

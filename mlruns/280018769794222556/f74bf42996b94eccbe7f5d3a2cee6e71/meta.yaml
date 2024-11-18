@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/f74bf42996b94eccbe7f5d3a2cee6e71/artifacts
+end_time: 1731945759031
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: active
+run_id: f74bf42996b94eccbe7f5d3a2cee6e71
+run_name: abrasive-vole-513
+run_uuid: f74bf42996b94eccbe7f5d3a2cee6e71
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945719531
+status: 3
+tags: []
+user_id: marialaustsen

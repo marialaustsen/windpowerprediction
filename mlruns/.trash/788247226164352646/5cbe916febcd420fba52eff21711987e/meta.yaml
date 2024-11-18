@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/5cbe916febcd420fba52eff21711987e/artifacts
+deleted_time: 1731945868084
+end_time: 1731939663879
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 5cbe916febcd420fba52eff21711987e
+run_name: dazzling-donkey-344
+run_uuid: 5cbe916febcd420fba52eff21711987e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939623932
+status: 3
+tags: []
+user_id: marialaustsen

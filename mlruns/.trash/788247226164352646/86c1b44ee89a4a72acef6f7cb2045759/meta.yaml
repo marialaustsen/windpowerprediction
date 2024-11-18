@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/86c1b44ee89a4a72acef6f7cb2045759/artifacts
+deleted_time: 1731945868084
+end_time: 1731840948353
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 86c1b44ee89a4a72acef6f7cb2045759
+run_name: classy-sloth-824
+run_uuid: 86c1b44ee89a4a72acef6f7cb2045759
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731840550853
+status: 3
+tags: []
+user_id: marialaustsen

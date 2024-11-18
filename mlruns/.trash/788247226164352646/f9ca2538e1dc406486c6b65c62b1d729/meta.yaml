@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/f9ca2538e1dc406486c6b65c62b1d729/artifacts
+deleted_time: 1731945868084
+end_time: 1731859785418
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: f9ca2538e1dc406486c6b65c62b1d729
+run_name: salty-rat-397
+run_uuid: f9ca2538e1dc406486c6b65c62b1d729
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731859784363
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/66a27539831d49508eb0531dbc0e71cb/artifacts
+deleted_time: 1731945868084
+end_time: 1731937340933
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 66a27539831d49508eb0531dbc0e71cb
+run_name: spiffy-skunk-802
+run_uuid: 66a27539831d49508eb0531dbc0e71cb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937339829
+status: 3
+tags: []
+user_id: marialaustsen

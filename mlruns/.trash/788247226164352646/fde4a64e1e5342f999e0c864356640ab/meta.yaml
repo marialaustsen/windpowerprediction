@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/fde4a64e1e5342f999e0c864356640ab/artifacts
+deleted_time: 1731945868084
+end_time: 1731937204945
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: fde4a64e1e5342f999e0c864356640ab
+run_name: upset-moose-66
+run_uuid: fde4a64e1e5342f999e0c864356640ab
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937203951
+status: 3
+tags: []
+user_id: marialaustsen

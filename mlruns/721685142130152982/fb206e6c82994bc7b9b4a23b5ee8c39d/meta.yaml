@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/fb206e6c82994bc7b9b4a23b5ee8c39d/artifacts
+end_time: 1731967415311
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: active
+run_id: fb206e6c82994bc7b9b4a23b5ee8c39d
+run_name: auspicious-fox-44
+run_uuid: fb206e6c82994bc7b9b4a23b5ee8c39d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731967413243
+status: 3
+tags: []
+user_id: marialaustsen

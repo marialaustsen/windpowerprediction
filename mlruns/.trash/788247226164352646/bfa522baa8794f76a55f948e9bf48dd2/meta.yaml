@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/bfa522baa8794f76a55f948e9bf48dd2/artifacts
+deleted_time: 1731945868084
+end_time: 1731786918270
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: bfa522baa8794f76a55f948e9bf48dd2
+run_name: worried-sponge-239
+run_uuid: bfa522baa8794f76a55f948e9bf48dd2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731786865576
+status: 3
+tags: []
+user_id: marialaustsen

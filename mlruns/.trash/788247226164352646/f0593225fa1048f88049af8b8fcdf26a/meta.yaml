@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/f0593225fa1048f88049af8b8fcdf26a/artifacts
+deleted_time: 1731945868084
+end_time: 1731858761812
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: f0593225fa1048f88049af8b8fcdf26a
+run_name: learned-moth-2
+run_uuid: f0593225fa1048f88049af8b8fcdf26a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858760704
+status: 3
+tags: []
+user_id: marialaustsen

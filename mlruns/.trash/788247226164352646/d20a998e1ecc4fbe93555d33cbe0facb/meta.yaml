@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d20a998e1ecc4fbe93555d33cbe0facb/artifacts
+deleted_time: 1731945868084
+end_time: 1731856681880
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: d20a998e1ecc4fbe93555d33cbe0facb
+run_name: traveling-mare-912
+run_uuid: d20a998e1ecc4fbe93555d33cbe0facb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731856630455
+status: 3
+tags: []
+user_id: marialaustsen

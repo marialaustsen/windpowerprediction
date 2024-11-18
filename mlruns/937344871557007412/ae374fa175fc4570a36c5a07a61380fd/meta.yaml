@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/ae374fa175fc4570a36c5a07a61380fd/artifacts
+end_time: 1731950632852
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: ae374fa175fc4570a36c5a07a61380fd
+run_name: persistent-hawk-344
+run_uuid: ae374fa175fc4570a36c5a07a61380fd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950630770
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/2fd78930d5864372a15d2f2ef02c889e/artifacts
+deleted_time: 1731945868084
+end_time: 1731785274977
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 2fd78930d5864372a15d2f2ef02c889e
+run_name: worried-cow-113
+run_uuid: 2fd78930d5864372a15d2f2ef02c889e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731785273821
+status: 3
+tags: []
+user_id: marialaustsen

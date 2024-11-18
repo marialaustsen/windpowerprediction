@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/9956aedf340e4bee9543ac04ff896491/artifacts
+deleted_time: 1731945868084
+end_time: 1731840549666
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 9956aedf340e4bee9543ac04ff896491
+run_name: luminous-hare-595
+run_uuid: 9956aedf340e4bee9543ac04ff896491
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731840548393
+status: 3
+tags: []
+user_id: marialaustsen

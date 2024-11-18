@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/a0f13402dfca40f6b5614b0a320e4e30/artifacts
+deleted_time: 1731945868084
+end_time: 1731854114893
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: a0f13402dfca40f6b5614b0a320e4e30
+run_name: rebellious-perch-27
+run_uuid: a0f13402dfca40f6b5614b0a320e4e30
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854113775
+status: 3
+tags: []
+user_id: marialaustsen

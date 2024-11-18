@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/e027659ca5c84209bb833cb52942669d/artifacts
+deleted_time: 1731945868084
+end_time: 1731858634340
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: e027659ca5c84209bb833cb52942669d
+run_name: worried-mole-251
+run_uuid: e027659ca5c84209bb833cb52942669d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858594332
+status: 3
+tags: []
+user_id: marialaustsen

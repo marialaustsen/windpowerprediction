@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/7727bd23332149d2ba4364a2aadd8460/artifacts
+deleted_time: 1731945868084
+end_time: 1731786855478
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 7727bd23332149d2ba4364a2aadd8460
+run_name: traveling-rat-381
+run_uuid: 7727bd23332149d2ba4364a2aadd8460
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731786854387
+status: 3
+tags: []
+user_id: marialaustsen

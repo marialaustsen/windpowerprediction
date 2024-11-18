@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/c1d0699a11154fcfa37bf3f3fad69ad7/artifacts
+deleted_time: 1731945868084
+end_time: 1731939068066
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: c1d0699a11154fcfa37bf3f3fad69ad7
+run_name: glamorous-rook-446
+run_uuid: c1d0699a11154fcfa37bf3f3fad69ad7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939067099
+status: 3
+tags: []
+user_id: marialaustsen

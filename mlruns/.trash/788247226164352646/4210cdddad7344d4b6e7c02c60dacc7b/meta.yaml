@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/4210cdddad7344d4b6e7c02c60dacc7b/artifacts
+deleted_time: 1731945868084
+end_time: 1731858759670
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 4210cdddad7344d4b6e7c02c60dacc7b
+run_name: rambunctious-hen-222
+run_uuid: 4210cdddad7344d4b6e7c02c60dacc7b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858717926
+status: 3
+tags: []
+user_id: marialaustsen

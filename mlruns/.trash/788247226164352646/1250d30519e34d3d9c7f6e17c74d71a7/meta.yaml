@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/1250d30519e34d3d9c7f6e17c74d71a7/artifacts
+deleted_time: 1731945868084
+end_time: null
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 1250d30519e34d3d9c7f6e17c74d71a7
+run_name: marvelous-cow-984
+run_uuid: 1250d30519e34d3d9c7f6e17c74d71a7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788364835
+status: 1
+tags: []
+user_id: marialaustsen

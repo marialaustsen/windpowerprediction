@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/5bb6d306bdfc4f8e97c63895766be9c8/artifacts
+deleted_time: 1731945868084
+end_time: 1731937336537
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 5bb6d306bdfc4f8e97c63895766be9c8
+run_name: gifted-penguin-231
+run_uuid: 5bb6d306bdfc4f8e97c63895766be9c8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937296585
+status: 3
+tags: []
+user_id: marialaustsen

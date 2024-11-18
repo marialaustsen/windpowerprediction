@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/8279fa8a47a649ff9b90593701c7f5b7/artifacts
+deleted_time: 1731945868084
+end_time: 1731859784296
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 8279fa8a47a649ff9b90593701c7f5b7
+run_name: popular-sponge-475
+run_uuid: 8279fa8a47a649ff9b90593701c7f5b7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731859783280
+status: 3
+tags: []
+user_id: marialaustsen

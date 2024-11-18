@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/215a250b87cd46948b3a9ff39504a3fd/artifacts
+deleted_time: 1731945868084
+end_time: 1731937200905
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 215a250b87cd46948b3a9ff39504a3fd
+run_name: thundering-turtle-93
+run_uuid: 215a250b87cd46948b3a9ff39504a3fd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937160060
+status: 3
+tags: []
+user_id: marialaustsen

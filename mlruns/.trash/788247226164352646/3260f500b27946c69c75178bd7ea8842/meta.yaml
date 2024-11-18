@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/3260f500b27946c69c75178bd7ea8842/artifacts
+deleted_time: 1731945868084
+end_time: 1731859351177
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 3260f500b27946c69c75178bd7ea8842
+run_name: fortunate-horse-483
+run_uuid: 3260f500b27946c69c75178bd7ea8842
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731859350106
+status: 3
+tags: []
+user_id: marialaustsen

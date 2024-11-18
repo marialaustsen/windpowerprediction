@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/1b42d3edd90445369224f42262e16392/artifacts
+deleted_time: 1731945868084
+end_time: 1731860110598
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 1b42d3edd90445369224f42262e16392
+run_name: magnificent-bass-585
+run_uuid: 1b42d3edd90445369224f42262e16392
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860069816
+status: 3
+tags: []
+user_id: marialaustsen

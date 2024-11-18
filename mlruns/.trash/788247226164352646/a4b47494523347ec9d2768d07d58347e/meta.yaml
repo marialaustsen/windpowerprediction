@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/a4b47494523347ec9d2768d07d58347e/artifacts
+deleted_time: 1731945868084
+end_time: 1731854519075
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: a4b47494523347ec9d2768d07d58347e
+run_name: sincere-conch-327
+run_uuid: a4b47494523347ec9d2768d07d58347e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854518082
+status: 3
+tags: []
+user_id: marialaustsen

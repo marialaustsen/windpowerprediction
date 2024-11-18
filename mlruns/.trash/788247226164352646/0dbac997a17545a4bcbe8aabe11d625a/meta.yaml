@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/0dbac997a17545a4bcbe8aabe11d625a/artifacts
+deleted_time: 1731945868084
+end_time: 1731787548937
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 0dbac997a17545a4bcbe8aabe11d625a
+run_name: treasured-shark-396
+run_uuid: 0dbac997a17545a4bcbe8aabe11d625a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731787494082
+status: 3
+tags: []
+user_id: marialaustsen

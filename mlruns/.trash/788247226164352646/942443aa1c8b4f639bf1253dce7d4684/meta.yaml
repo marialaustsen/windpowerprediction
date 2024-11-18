@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/942443aa1c8b4f639bf1253dce7d4684/artifacts
+deleted_time: 1731945868084
+end_time: 1731860224539
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 942443aa1c8b4f639bf1253dce7d4684
+run_name: gregarious-bee-714
+run_uuid: 942443aa1c8b4f639bf1253dce7d4684
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860223329
+status: 3
+tags: []
+user_id: marialaustsen

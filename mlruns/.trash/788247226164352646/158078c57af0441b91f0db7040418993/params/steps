@@ -1,0 +1,1 @@
+[('scaler', StandardScaler()), ('randomforrests', RandomForestRegressor(max_depth=3, min_samples_split=10, n_estimators=50))]

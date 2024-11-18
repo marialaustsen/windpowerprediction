@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d16aa18d1cc341d7a9934a9b37c657c8/artifacts
+deleted_time: 1731945868084
+end_time: 1731937940084
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: d16aa18d1cc341d7a9934a9b37c657c8
+run_name: melodic-grub-857
+run_uuid: d16aa18d1cc341d7a9934a9b37c657c8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937939030
+status: 3
+tags: []
+user_id: marialaustsen

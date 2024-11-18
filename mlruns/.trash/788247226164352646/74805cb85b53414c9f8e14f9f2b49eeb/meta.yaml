@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/74805cb85b53414c9f8e14f9f2b49eeb/artifacts
+deleted_time: 1731945868084
+end_time: 1731783681702
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 74805cb85b53414c9f8e14f9f2b49eeb
+run_name: invincible-dog-922
+run_uuid: 74805cb85b53414c9f8e14f9f2b49eeb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731783630707
+status: 3
+tags: []
+user_id: marialaustsen

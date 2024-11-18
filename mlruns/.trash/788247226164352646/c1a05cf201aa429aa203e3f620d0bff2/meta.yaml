@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/c1a05cf201aa429aa203e3f620d0bff2/artifacts
+deleted_time: 1731945868084
+end_time: 1731785915571
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: c1a05cf201aa429aa203e3f620d0bff2
+run_name: able-shoat-696
+run_uuid: c1a05cf201aa429aa203e3f620d0bff2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731785864476
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d22c5726b24e4ad38d4f1af5dcf003ae/artifacts
+deleted_time: 1731945868084
+end_time: 1731837519831
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: d22c5726b24e4ad38d4f1af5dcf003ae
+run_name: debonair-quail-285
+run_uuid: d22c5726b24e4ad38d4f1af5dcf003ae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731837518621
+status: 3
+tags: []
+user_id: marialaustsen

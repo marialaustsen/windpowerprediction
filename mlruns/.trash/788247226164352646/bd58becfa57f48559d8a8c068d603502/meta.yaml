@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/bd58becfa57f48559d8a8c068d603502/artifacts
+deleted_time: 1731945868084
+end_time: 1731939457050
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: bd58becfa57f48559d8a8c068d603502
+run_name: shivering-duck-588
+run_uuid: bd58becfa57f48559d8a8c068d603502
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939417520
+status: 3
+tags: []
+user_id: marialaustsen

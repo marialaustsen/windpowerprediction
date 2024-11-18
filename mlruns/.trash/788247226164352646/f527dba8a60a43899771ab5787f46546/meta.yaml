@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/f527dba8a60a43899771ab5787f46546/artifacts
+deleted_time: 1731945868084
+end_time: 1731858634340
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: f527dba8a60a43899771ab5787f46546
+run_name: adventurous-shad-200
+run_uuid: f527dba8a60a43899771ab5787f46546
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858594332
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/26b2dfc8500e4d229fc486a4b8f65d27/artifacts
+deleted_time: 1731945873120
+end_time: 1731856629447
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: deleted
+run_id: 26b2dfc8500e4d229fc486a4b8f65d27
+run_name: placid-finch-977
+run_uuid: 26b2dfc8500e4d229fc486a4b8f65d27
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731856627115
+status: 3
+tags: []
+user_id: marialaustsen

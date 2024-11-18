@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/b30f6b9dea3b40c59d11106e21f66bbc/artifacts
+end_time: 1731950956524
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: active
+run_id: b30f6b9dea3b40c59d11106e21f66bbc
+run_name: fun-gull-616
+run_uuid: b30f6b9dea3b40c59d11106e21f66bbc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950914462
+status: 3
+tags: []
+user_id: marialaustsen

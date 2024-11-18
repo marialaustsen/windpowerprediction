@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/28baaadf600b47c7a4ac7353f03ad185/artifacts
+deleted_time: 1731945868084
+end_time: 1731939813690
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 28baaadf600b47c7a4ac7353f03ad185
+run_name: adaptable-ram-84
+run_uuid: 28baaadf600b47c7a4ac7353f03ad185
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939812593
+status: 3
+tags: []
+user_id: marialaustsen

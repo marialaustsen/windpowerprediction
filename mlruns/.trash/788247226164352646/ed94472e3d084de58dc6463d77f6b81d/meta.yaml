@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/ed94472e3d084de58dc6463d77f6b81d/artifacts
+deleted_time: 1731945868084
+end_time: 1731937753187
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: ed94472e3d084de58dc6463d77f6b81d
+run_name: secretive-lynx-500
+run_uuid: ed94472e3d084de58dc6463d77f6b81d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937713302
+status: 3
+tags: []
+user_id: marialaustsen

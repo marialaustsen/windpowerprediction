@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/4251a2fda94a481a8ff250c9fb170065/artifacts
+deleted_time: 1731945868084
+end_time: 1731937207167
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 4251a2fda94a481a8ff250c9fb170065
+run_name: mercurial-shrimp-607
+run_uuid: 4251a2fda94a481a8ff250c9fb170065
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937206122
+status: 3
+tags: []
+user_id: marialaustsen

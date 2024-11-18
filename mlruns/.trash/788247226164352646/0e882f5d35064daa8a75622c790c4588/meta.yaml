@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/0e882f5d35064daa8a75622c790c4588/artifacts
+deleted_time: 1731945868084
+end_time: 1731858634340
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 0e882f5d35064daa8a75622c790c4588
+run_name: stately-flea-686
+run_uuid: 0e882f5d35064daa8a75622c790c4588
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731858594332
+status: 3
+tags: []
+user_id: marialaustsen

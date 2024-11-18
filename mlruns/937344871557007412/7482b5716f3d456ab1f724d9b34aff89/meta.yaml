@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/7482b5716f3d456ab1f724d9b34aff89/artifacts
+end_time: 1731949871916
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: 7482b5716f3d456ab1f724d9b34aff89
+run_name: industrious-dog-658
+run_uuid: 7482b5716f3d456ab1f724d9b34aff89
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731949868116
+status: 3
+tags: []
+user_id: marialaustsen

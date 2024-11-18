@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/358a7e8f435a4e3aab9d39cf93c05db6/artifacts
+deleted_time: 1731945868084
+end_time: 1731939251192
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 358a7e8f435a4e3aab9d39cf93c05db6
+run_name: rogue-dolphin-313
+run_uuid: 358a7e8f435a4e3aab9d39cf93c05db6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939250097
+status: 3
+tags: []
+user_id: marialaustsen

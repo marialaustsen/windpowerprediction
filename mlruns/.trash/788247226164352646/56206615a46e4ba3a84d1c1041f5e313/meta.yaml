@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/56206615a46e4ba3a84d1c1041f5e313/artifacts
+deleted_time: 1731945868084
+end_time: 1731860110598
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 56206615a46e4ba3a84d1c1041f5e313
+run_name: nosy-snail-175
+run_uuid: 56206615a46e4ba3a84d1c1041f5e313
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860069816
+status: 3
+tags: []
+user_id: marialaustsen

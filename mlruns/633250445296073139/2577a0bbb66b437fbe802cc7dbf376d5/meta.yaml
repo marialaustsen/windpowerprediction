@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/2577a0bbb66b437fbe802cc7dbf376d5/artifacts
+end_time: 1731945764246
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: active
+run_id: 2577a0bbb66b437fbe802cc7dbf376d5
+run_name: melodic-croc-968
+run_uuid: 2577a0bbb66b437fbe802cc7dbf376d5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945763209
+status: 3
+tags: []
+user_id: marialaustsen

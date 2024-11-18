@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d6d98dd4859f48a99261fe831c4feea7/artifacts
+deleted_time: 1731945868084
+end_time: 1731937336537
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: d6d98dd4859f48a99261fe831c4feea7
+run_name: gregarious-quail-577
+run_uuid: d6d98dd4859f48a99261fe831c4feea7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937296585
+status: 3
+tags: []
+user_id: marialaustsen

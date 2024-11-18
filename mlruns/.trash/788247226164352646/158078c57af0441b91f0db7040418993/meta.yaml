@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/158078c57af0441b91f0db7040418993/artifacts
+deleted_time: 1731945868084
+end_time: 1731854886643
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 158078c57af0441b91f0db7040418993
+run_name: luxuriant-conch-315
+run_uuid: 158078c57af0441b91f0db7040418993
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854885646
+status: 3
+tags: []
+user_id: marialaustsen

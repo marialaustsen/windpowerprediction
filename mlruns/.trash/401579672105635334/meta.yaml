@@ -1,0 +1,7 @@
+artifact_location: mlflow-artifacts:/401579672105635334
+creation_time: 1731834881305
+experiment_id: '401579672105635334'
+last_update_time: 1731835370768
+lifecycle_stage: deleted
+name: MyExperiment
+tags: {}

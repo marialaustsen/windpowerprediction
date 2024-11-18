@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/aeed3a65d5784472a26ba7d3ba4e7bdd/artifacts
+deleted_time: 1731945868084
+end_time: 1731837579018
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: aeed3a65d5784472a26ba7d3ba4e7bdd
+run_name: bedecked-worm-706
+run_uuid: aeed3a65d5784472a26ba7d3ba4e7bdd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731837527484
+status: 3
+tags: []
+user_id: marialaustsen

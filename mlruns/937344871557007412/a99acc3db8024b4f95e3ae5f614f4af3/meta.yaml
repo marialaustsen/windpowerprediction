@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/a99acc3db8024b4f95e3ae5f614f4af3/artifacts
+end_time: 1731967620380
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: active
+run_id: a99acc3db8024b4f95e3ae5f614f4af3
+run_name: awesome-crow-787
+run_uuid: a99acc3db8024b4f95e3ae5f614f4af3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731967618247
+status: 3
+tags: []
+user_id: marialaustsen

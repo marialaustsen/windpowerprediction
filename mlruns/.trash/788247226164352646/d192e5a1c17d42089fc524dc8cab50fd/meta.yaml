@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/d192e5a1c17d42089fc524dc8cab50fd/artifacts
+deleted_time: 1731945868084
+end_time: 1731788302441
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: d192e5a1c17d42089fc524dc8cab50fd
+run_name: calm-bee-650
+run_uuid: d192e5a1c17d42089fc524dc8cab50fd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788301170
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/a1ab20b4d2674e60a73d1f36e3d24194/artifacts
+deleted_time: 1731945868084
+end_time: 1731857964451
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: a1ab20b4d2674e60a73d1f36e3d24194
+run_name: puzzled-conch-100
+run_uuid: a1ab20b4d2674e60a73d1f36e3d24194
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731857923400
+status: 3
+tags: []
+user_id: marialaustsen

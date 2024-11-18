@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/df489eaeefbe4105a8eb2907ae903415/artifacts
+deleted_time: 1731945868084
+end_time: 1731788059804
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: df489eaeefbe4105a8eb2907ae903415
+run_name: rare-mole-529
+run_uuid: df489eaeefbe4105a8eb2907ae903415
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731788058608
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/0fa7186952d24854a29c20d99fbc9e07/artifacts
+deleted_time: 1731945868084
+end_time: 1731841014169
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 0fa7186952d24854a29c20d99fbc9e07
+run_name: carefree-cub-673
+run_uuid: 0fa7186952d24854a29c20d99fbc9e07
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731841013014
+status: 3
+tags: []
+user_id: marialaustsen

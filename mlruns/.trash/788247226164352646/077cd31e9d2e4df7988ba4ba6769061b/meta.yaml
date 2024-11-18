@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/077cd31e9d2e4df7988ba4ba6769061b/artifacts
+deleted_time: 1731945868084
+end_time: 1731860217281
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 077cd31e9d2e4df7988ba4ba6769061b
+run_name: marvelous-foal-480
+run_uuid: 077cd31e9d2e4df7988ba4ba6769061b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860175277
+status: 3
+tags: []
+user_id: marialaustsen

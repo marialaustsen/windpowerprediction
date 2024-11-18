@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/681af04dfb874ff1a25c84f259f9a038/artifacts
+deleted_time: 1731945868084
+end_time: 1731785334810
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 681af04dfb874ff1a25c84f259f9a038
+run_name: upbeat-lynx-984
+run_uuid: 681af04dfb874ff1a25c84f259f9a038
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731785282505
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/f5af4da74d2e427abd1d58ac70bc4e70/artifacts
+deleted_time: 1731945868084
+end_time: 1731860110598
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: f5af4da74d2e427abd1d58ac70bc4e70
+run_name: abrasive-snipe-72
+run_uuid: f5af4da74d2e427abd1d58ac70bc4e70
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731860069816
+status: 3
+tags: []
+user_id: marialaustsen

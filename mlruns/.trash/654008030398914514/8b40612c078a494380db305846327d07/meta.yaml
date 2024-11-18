@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/654008030398914514/8b40612c078a494380db305846327d07/artifacts
+deleted_time: 1731945873120
+end_time: 1731840955968
+entry_point_name: ''
+experiment_id: '654008030398914514'
+lifecycle_stage: deleted
+run_id: 8b40612c078a494380db305846327d07
+run_name: indecisive-zebra-617
+run_uuid: 8b40612c078a494380db305846327d07
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731840953639
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/33dd12a1bae24bd096f78ade12f6db58/artifacts
+deleted_time: 1731945868084
+end_time: 1731937757641
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 33dd12a1bae24bd096f78ade12f6db58
+run_name: luminous-goose-496
+run_uuid: 33dd12a1bae24bd096f78ade12f6db58
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937756517
+status: 3
+tags: []
+user_id: marialaustsen

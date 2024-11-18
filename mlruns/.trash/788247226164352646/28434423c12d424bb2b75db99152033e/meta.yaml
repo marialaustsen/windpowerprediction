@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/28434423c12d424bb2b75db99152033e/artifacts
+deleted_time: 1731945868084
+end_time: 1731939254800
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 28434423c12d424bb2b75db99152033e
+run_name: delicate-rat-918
+run_uuid: 28434423c12d424bb2b75db99152033e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939253594
+status: 3
+tags: []
+user_id: marialaustsen

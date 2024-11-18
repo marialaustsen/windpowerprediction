@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/e2d117c84d1e4b64a1bf1911cabc7ea0/artifacts
+end_time: 1731950673331
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: active
+run_id: e2d117c84d1e4b64a1bf1911cabc7ea0
+run_name: nebulous-bat-561
+run_uuid: e2d117c84d1e4b64a1bf1911cabc7ea0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950633805
+status: 3
+tags: []
+user_id: marialaustsen

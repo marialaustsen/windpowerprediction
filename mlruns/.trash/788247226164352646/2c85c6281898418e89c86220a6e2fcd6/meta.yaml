@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/2c85c6281898418e89c86220a6e2fcd6/artifacts
+deleted_time: 1731945868084
+end_time: 1731783681702
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 2c85c6281898418e89c86220a6e2fcd6
+run_name: invincible-sloth-466
+run_uuid: 2c85c6281898418e89c86220a6e2fcd6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731783630707
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/2810f18cd4d4414a9e3b50825ca622b2/artifacts
+deleted_time: 1731945868084
+end_time: 1731939460081
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 2810f18cd4d4414a9e3b50825ca622b2
+run_name: victorious-swan-923
+run_uuid: 2810f18cd4d4414a9e3b50825ca622b2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939459130
+status: 3
+tags: []
+user_id: marialaustsen

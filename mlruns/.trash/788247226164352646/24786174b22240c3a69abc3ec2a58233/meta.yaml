@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/24786174b22240c3a69abc3ec2a58233/artifacts
+deleted_time: 1731945868084
+end_time: 1731939065848
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 24786174b22240c3a69abc3ec2a58233
+run_name: salty-calf-577
+run_uuid: 24786174b22240c3a69abc3ec2a58233
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731939026477
+status: 3
+tags: []
+user_id: marialaustsen

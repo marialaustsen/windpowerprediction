@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/e566ac75c5194820853201458a8fe60f/artifacts
+deleted_time: 1731945868084
+end_time: 1731937933733
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: e566ac75c5194820853201458a8fe60f
+run_name: flawless-asp-557
+run_uuid: e566ac75c5194820853201458a8fe60f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731937894088
+status: 3
+tags: []
+user_id: marialaustsen

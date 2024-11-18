@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/869bff14a601464ab0c4e45969d5f4ea/artifacts
+deleted_time: 1731945868084
+end_time: 1731854116078
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 869bff14a601464ab0c4e45969d5f4ea
+run_name: funny-goat-558
+run_uuid: 869bff14a601464ab0c4e45969d5f4ea
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854114972
+status: 3
+tags: []
+user_id: marialaustsen

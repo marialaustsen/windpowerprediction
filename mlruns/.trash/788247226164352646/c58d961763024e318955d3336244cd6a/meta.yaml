@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/c58d961763024e318955d3336244cd6a/artifacts
+deleted_time: 1731945868084
+end_time: 1731854521221
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: c58d961763024e318955d3336244cd6a
+run_name: luxuriant-snake-452
+run_uuid: c58d961763024e318955d3336244cd6a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854520206
+status: 3
+tags: []
+user_id: marialaustsen

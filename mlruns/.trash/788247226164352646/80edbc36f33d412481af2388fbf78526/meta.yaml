@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/80edbc36f33d412481af2388fbf78526/artifacts
+deleted_time: 1731945868084
+end_time: 1731842920800
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 80edbc36f33d412481af2388fbf78526
+run_name: mercurial-stoat-271
+run_uuid: 80edbc36f33d412481af2388fbf78526
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731841019330
+status: 3
+tags: []
+user_id: marialaustsen

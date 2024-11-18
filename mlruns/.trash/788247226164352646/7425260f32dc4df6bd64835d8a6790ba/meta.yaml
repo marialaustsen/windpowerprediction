@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/7425260f32dc4df6bd64835d8a6790ba/artifacts
+deleted_time: 1731945868084
+end_time: 1731837516093
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 7425260f32dc4df6bd64835d8a6790ba
+run_name: exultant-jay-885
+run_uuid: 7425260f32dc4df6bd64835d8a6790ba
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731837515011
+status: 3
+tags: []
+user_id: marialaustsen

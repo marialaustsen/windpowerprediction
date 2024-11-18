@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/cdc6061829a4461bb0cc828c6f06fd9f/artifacts
+deleted_time: 1731945868084
+end_time: 1731854515927
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: cdc6061829a4461bb0cc828c6f06fd9f
+run_name: youthful-ant-349
+run_uuid: cdc6061829a4461bb0cc828c6f06fd9f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854464549
+status: 3
+tags: []
+user_id: marialaustsen

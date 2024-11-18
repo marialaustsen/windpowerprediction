@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/c54c2e72825a498e95c17a42db0ed79d/artifacts
+deleted_time: 1731945868084
+end_time: 1731857969943
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: c54c2e72825a498e95c17a42db0ed79d
+run_name: loud-shrew-253
+run_uuid: c54c2e72825a498e95c17a42db0ed79d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731857968886
+status: 3
+tags: []
+user_id: marialaustsen

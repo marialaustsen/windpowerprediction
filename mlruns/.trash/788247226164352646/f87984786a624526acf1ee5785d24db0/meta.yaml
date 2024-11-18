@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/f87984786a624526acf1ee5785d24db0/artifacts
+deleted_time: 1731945868084
+end_time: 1731854515927
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: f87984786a624526acf1ee5785d24db0
+run_name: enchanting-midge-662
+run_uuid: f87984786a624526acf1ee5785d24db0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731854464549
+status: 3
+tags: []
+user_id: marialaustsen

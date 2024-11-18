@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/632e40346a3e42569ae27103e96cc5ed/artifacts
+deleted_time: 1731945868084
+end_time: 1731840548299
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: 632e40346a3e42569ae27103e96cc5ed
+run_name: wistful-robin-732
+run_uuid: 632e40346a3e42569ae27103e96cc5ed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731840547050
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/788247226164352646/e4ed5497aee948e790eadbb2793a40be/artifacts
+deleted_time: 1731945868084
+end_time: 1731786310267
+entry_point_name: ''
+experiment_id: '788247226164352646'
+lifecycle_stage: deleted
+run_id: e4ed5497aee948e790eadbb2793a40be
+run_name: wise-bass-460
+run_uuid: e4ed5497aee948e790eadbb2793a40be
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731786309028
+status: 3
+tags: []
+user_id: marialaustsen

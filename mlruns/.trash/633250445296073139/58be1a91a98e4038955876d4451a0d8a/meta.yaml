@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/58be1a91a98e4038955876d4451a0d8a/artifacts
+deleted_time: 1732118392447
+end_time: 1732027513875
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 58be1a91a98e4038955876d4451a0d8a
+run_name: vaunted-sloth-386
+run_uuid: 58be1a91a98e4038955876d4451a0d8a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027512897
+status: 3
+tags: []
+user_id: marialaustsen

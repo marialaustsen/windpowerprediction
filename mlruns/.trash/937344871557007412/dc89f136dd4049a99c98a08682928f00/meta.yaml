@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/dc89f136dd4049a99c98a08682928f00/artifacts
+deleted_time: 1732118386435
+end_time: 1732048803828
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: dc89f136dd4049a99c98a08682928f00
+run_name: intelligent-loon-108
+run_uuid: dc89f136dd4049a99c98a08682928f00
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048801656
+status: 3
+tags: []
+user_id: marialaustsen

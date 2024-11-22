@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/85c13731956a4fdf94bed5f5a61225de/artifacts
+deleted_time: 1732118389083
+end_time: 1732046320444
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 85c13731956a4fdf94bed5f5a61225de
+run_name: rumbling-fawn-661
+run_uuid: 85c13731956a4fdf94bed5f5a61225de
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046281243
+status: 3
+tags: []
+user_id: marialaustsen

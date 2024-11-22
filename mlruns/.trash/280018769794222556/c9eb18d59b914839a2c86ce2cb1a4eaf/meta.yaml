@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/c9eb18d59b914839a2c86ce2cb1a4eaf/artifacts
+deleted_time: 1732118389083
+end_time: 1732041164391
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: c9eb18d59b914839a2c86ce2cb1a4eaf
+run_name: bouncy-whale-599
+run_uuid: c9eb18d59b914839a2c86ce2cb1a4eaf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041123493
+status: 3
+tags: []
+user_id: marialaustsen

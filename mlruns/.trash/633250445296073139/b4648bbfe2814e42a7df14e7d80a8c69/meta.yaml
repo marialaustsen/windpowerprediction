@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/b4648bbfe2814e42a7df14e7d80a8c69/artifacts
+deleted_time: 1732118392447
+end_time: 1732041360568
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: b4648bbfe2814e42a7df14e7d80a8c69
+run_name: polite-stag-898
+run_uuid: b4648bbfe2814e42a7df14e7d80a8c69
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041359584
+status: 3
+tags: []
+user_id: marialaustsen

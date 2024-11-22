@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/2fb268aa2c1046519a9bff6a102b535b/artifacts
+deleted_time: 1732118392447
+end_time: 1732041362612
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 2fb268aa2c1046519a9bff6a102b535b
+run_name: traveling-asp-646
+run_uuid: 2fb268aa2c1046519a9bff6a102b535b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041361629
+status: 3
+tags: []
+user_id: marialaustsen

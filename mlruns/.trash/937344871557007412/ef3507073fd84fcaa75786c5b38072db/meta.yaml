@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/ef3507073fd84fcaa75786c5b38072db/artifacts
+deleted_time: 1732118386435
+end_time: 1732046280267
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: ef3507073fd84fcaa75786c5b38072db
+run_name: nervous-shad-465
+run_uuid: ef3507073fd84fcaa75786c5b38072db
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046278102
+status: 3
+tags: []
+user_id: marialaustsen

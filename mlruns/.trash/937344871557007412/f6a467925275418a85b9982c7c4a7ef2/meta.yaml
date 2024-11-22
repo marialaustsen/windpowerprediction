@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/f6a467925275418a85b9982c7c4a7ef2/artifacts
+deleted_time: 1732118386435
+end_time: 1731949871916
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: f6a467925275418a85b9982c7c4a7ef2
+run_name: worried-kite-241
+run_uuid: f6a467925275418a85b9982c7c4a7ef2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731949868116
+status: 3
+tags: []
+user_id: marialaustsen

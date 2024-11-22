@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/d42cfebf3e85419facfc449ca1a2fba3/artifacts
+deleted_time: 1732118392447
+end_time: 1732050559791
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: d42cfebf3e85419facfc449ca1a2fba3
+run_name: useful-snipe-194
+run_uuid: d42cfebf3e85419facfc449ca1a2fba3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050558781
+status: 3
+tags: []
+user_id: marialaustsen

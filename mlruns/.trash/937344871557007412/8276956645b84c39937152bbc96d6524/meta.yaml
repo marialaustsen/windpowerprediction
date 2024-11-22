@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/8276956645b84c39937152bbc96d6524/artifacts
+deleted_time: 1732118386435
+end_time: 1732042955491
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 8276956645b84c39937152bbc96d6524
+run_name: calm-shad-850
+run_uuid: 8276956645b84c39937152bbc96d6524
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732042953121
+status: 3
+tags: []
+user_id: marialaustsen

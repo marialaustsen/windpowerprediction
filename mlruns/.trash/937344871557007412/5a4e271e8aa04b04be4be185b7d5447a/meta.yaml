@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/5a4e271e8aa04b04be4be185b7d5447a/artifacts
+deleted_time: 1732118386435
+end_time: 1732034791163
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 5a4e271e8aa04b04be4be185b7d5447a
+run_name: abundant-deer-735
+run_uuid: 5a4e271e8aa04b04be4be185b7d5447a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732034788735
+status: 3
+tags: []
+user_id: marialaustsen

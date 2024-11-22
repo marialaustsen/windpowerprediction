@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/6a512f8961f641969d15e5479d831944/artifacts
+deleted_time: 1732118389083
+end_time: 1732045261947
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 6a512f8961f641969d15e5479d831944
+run_name: mercurial-chimp-736
+run_uuid: 6a512f8961f641969d15e5479d831944
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045219999
+status: 3
+tags: []
+user_id: marialaustsen

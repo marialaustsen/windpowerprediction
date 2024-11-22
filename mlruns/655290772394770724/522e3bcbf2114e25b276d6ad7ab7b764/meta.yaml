@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/522e3bcbf2114e25b276d6ad7ab7b764/artifacts
+end_time: 1732212871985
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 522e3bcbf2114e25b276d6ad7ab7b764
+run_name: suave-snake-350
+run_uuid: 522e3bcbf2114e25b276d6ad7ab7b764
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212869849
+status: 3
+tags: []
+user_id: marialaustsen

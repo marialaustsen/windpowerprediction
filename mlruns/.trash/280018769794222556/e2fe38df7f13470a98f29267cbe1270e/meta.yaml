@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/e2fe38df7f13470a98f29267cbe1270e/artifacts
+deleted_time: 1732118389083
+end_time: 1732046376136
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: e2fe38df7f13470a98f29267cbe1270e
+run_name: brawny-calf-803
+run_uuid: e2fe38df7f13470a98f29267cbe1270e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046334326
+status: 3
+tags: []
+user_id: marialaustsen

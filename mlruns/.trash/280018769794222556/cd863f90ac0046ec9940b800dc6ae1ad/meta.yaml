@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/cd863f90ac0046ec9940b800dc6ae1ad/artifacts
+deleted_time: 1732118389083
+end_time: 1732011236624
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: cd863f90ac0046ec9940b800dc6ae1ad
+run_name: gentle-koi-856
+run_uuid: cd863f90ac0046ec9940b800dc6ae1ad
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011195317
+status: 3
+tags: []
+user_id: marialaustsen

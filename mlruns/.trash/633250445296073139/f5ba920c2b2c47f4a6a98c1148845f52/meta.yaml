@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/f5ba920c2b2c47f4a6a98c1148845f52/artifacts
+deleted_time: 1732118392447
+end_time: 1732049136240
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: f5ba920c2b2c47f4a6a98c1148845f52
+run_name: sincere-horse-857
+run_uuid: f5ba920c2b2c47f4a6a98c1148845f52
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049135208
+status: 3
+tags: []
+user_id: marialaustsen

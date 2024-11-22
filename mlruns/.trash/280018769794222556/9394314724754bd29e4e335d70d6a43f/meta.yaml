@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/9394314724754bd29e4e335d70d6a43f/artifacts
+deleted_time: 1732118389083
+end_time: 1732048395647
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 9394314724754bd29e4e335d70d6a43f
+run_name: resilient-trout-193
+run_uuid: 9394314724754bd29e4e335d70d6a43f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048356102
+status: 3
+tags: []
+user_id: marialaustsen

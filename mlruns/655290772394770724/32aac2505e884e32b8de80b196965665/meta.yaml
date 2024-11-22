@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/32aac2505e884e32b8de80b196965665/artifacts
+end_time: 1732206061427
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 32aac2505e884e32b8de80b196965665
+run_name: colorful-ray-390
+run_uuid: 32aac2505e884e32b8de80b196965665
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206059280
+status: 3
+tags: []
+user_id: marialaustsen

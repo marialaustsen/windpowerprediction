@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/76af88951a044ba9a331dd4cc4212ff1/artifacts
+deleted_time: 1732118386435
+end_time: 1732034791163
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 76af88951a044ba9a331dd4cc4212ff1
+run_name: fun-snail-344
+run_uuid: 76af88951a044ba9a331dd4cc4212ff1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732034788735
+status: 3
+tags: []
+user_id: marialaustsen

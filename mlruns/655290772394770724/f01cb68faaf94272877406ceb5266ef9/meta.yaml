@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/f01cb68faaf94272877406ceb5266ef9/artifacts
+end_time: 1732206653109
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: f01cb68faaf94272877406ceb5266ef9
+run_name: wistful-whale-312
+run_uuid: f01cb68faaf94272877406ceb5266ef9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206651284
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/88794f94afb14284976757d88acc65c5/artifacts
+end_time: 1732121172538
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 88794f94afb14284976757d88acc65c5
+run_name: invincible-pug-763
+run_uuid: 88794f94afb14284976757d88acc65c5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121170384
+status: 3
+tags: []
+user_id: marialaustsen

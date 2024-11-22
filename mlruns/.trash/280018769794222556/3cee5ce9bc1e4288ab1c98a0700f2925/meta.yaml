@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/3cee5ce9bc1e4288ab1c98a0700f2925/artifacts
+deleted_time: 1732118389083
+end_time: 1731967288681
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 3cee5ce9bc1e4288ab1c98a0700f2925
+run_name: agreeable-hound-453
+run_uuid: 3cee5ce9bc1e4288ab1c98a0700f2925
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731967249414
+status: 3
+tags: []
+user_id: marialaustsen

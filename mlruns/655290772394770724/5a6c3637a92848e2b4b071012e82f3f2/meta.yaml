@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/5a6c3637a92848e2b4b071012e82f3f2/artifacts
+end_time: 1732206643103
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 5a6c3637a92848e2b4b071012e82f3f2
+run_name: wise-fish-93
+run_uuid: 5a6c3637a92848e2b4b071012e82f3f2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206603551
+status: 3
+tags: []
+user_id: marialaustsen

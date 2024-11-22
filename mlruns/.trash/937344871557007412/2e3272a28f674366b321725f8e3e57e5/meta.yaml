@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/2e3272a28f674366b321725f8e3e57e5/artifacts
+deleted_time: 1732118386435
+end_time: 1732047577787
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 2e3272a28f674366b321725f8e3e57e5
+run_name: bouncy-elk-739
+run_uuid: 2e3272a28f674366b321725f8e3e57e5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047575563
+status: 3
+tags: []
+user_id: marialaustsen

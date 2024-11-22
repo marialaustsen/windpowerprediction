@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/2f51ffa9a37842ed8334c31b3cb47ded/artifacts
+deleted_time: 1732118392447
+end_time: 1732049379726
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 2f51ffa9a37842ed8334c31b3cb47ded
+run_name: smiling-flea-710
+run_uuid: 2f51ffa9a37842ed8334c31b3cb47ded
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049378656
+status: 3
+tags: []
+user_id: marialaustsen

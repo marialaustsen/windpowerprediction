@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/90da3f510acd48c79d01174ab92d475e/artifacts
+deleted_time: 1732118377864
+end_time: 1731946339822
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: 90da3f510acd48c79d01174ab92d475e
+run_name: vaunted-shark-26
+run_uuid: 90da3f510acd48c79d01174ab92d475e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731946336027
+status: 3
+tags: []
+user_id: marialaustsen

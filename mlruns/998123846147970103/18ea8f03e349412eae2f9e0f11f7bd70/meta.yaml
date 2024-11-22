@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/18ea8f03e349412eae2f9e0f11f7bd70/artifacts
+end_time: 1732206646155
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 18ea8f03e349412eae2f9e0f11f7bd70
+run_name: fortunate-smelt-658
+run_uuid: 18ea8f03e349412eae2f9e0f11f7bd70
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206645098
+status: 3
+tags: []
+user_id: marialaustsen

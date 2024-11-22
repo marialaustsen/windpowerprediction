@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/ed56887fea8947509c12107d76d2868a/artifacts
+deleted_time: 1732118386435
+end_time: 1732049087472
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: ed56887fea8947509c12107d76d2868a
+run_name: agreeable-bear-252
+run_uuid: ed56887fea8947509c12107d76d2868a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049085315
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/f5977143b1bc47ec87c6ca99918ffc0a/artifacts
+deleted_time: 1732118377864
+end_time: 1732027520297
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: f5977143b1bc47ec87c6ca99918ffc0a
+run_name: unequaled-steed-917
+run_uuid: f5977143b1bc47ec87c6ca99918ffc0a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027518495
+status: 3
+tags: []
+user_id: marialaustsen

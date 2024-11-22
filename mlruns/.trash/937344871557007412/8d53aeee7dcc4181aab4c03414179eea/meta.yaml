@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/8d53aeee7dcc4181aab4c03414179eea/artifacts
+deleted_time: 1732118386435
+end_time: 1732049333654
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 8d53aeee7dcc4181aab4c03414179eea
+run_name: amazing-bear-444
+run_uuid: 8d53aeee7dcc4181aab4c03414179eea
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049331502
+status: 3
+tags: []
+user_id: marialaustsen

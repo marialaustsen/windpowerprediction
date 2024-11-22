@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/13df9143317a474185bdbb4608455e33/artifacts
+end_time: 1732206213845
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 13df9143317a474185bdbb4608455e33
+run_name: redolent-midge-386
+run_uuid: 13df9143317a474185bdbb4608455e33
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206174190
+status: 3
+tags: []
+user_id: marialaustsen

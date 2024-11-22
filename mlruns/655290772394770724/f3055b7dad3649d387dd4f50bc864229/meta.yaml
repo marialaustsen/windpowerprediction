@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/f3055b7dad3649d387dd4f50bc864229/artifacts
+end_time: 1732206697589
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: f3055b7dad3649d387dd4f50bc864229
+run_name: bedecked-robin-564
+run_uuid: f3055b7dad3649d387dd4f50bc864229
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206657251
+status: 3
+tags: []
+user_id: marialaustsen

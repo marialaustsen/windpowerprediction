@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/014b92053a9a4ea99466ba0e132cf633/artifacts
+deleted_time: 1732118389083
+end_time: 1732027510933
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 014b92053a9a4ea99466ba0e132cf633
+run_name: gentle-rook-465
+run_uuid: 014b92053a9a4ea99466ba0e132cf633
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027471647
+status: 3
+tags: []
+user_id: marialaustsen

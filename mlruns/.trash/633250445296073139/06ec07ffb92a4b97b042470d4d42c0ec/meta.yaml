@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/06ec07ffb92a4b97b042470d4d42c0ec/artifacts
+deleted_time: 1732118392447
+end_time: 1731967668098
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 06ec07ffb92a4b97b042470d4d42c0ec
+run_name: painted-trout-36
+run_uuid: 06ec07ffb92a4b97b042470d4d42c0ec
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731967667059
+status: 3
+tags: []
+user_id: marialaustsen

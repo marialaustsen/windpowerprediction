@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/15173173e1744116bcdcc3646c1a0a85/artifacts
+deleted_time: 1732118377864
+end_time: 1731950629889
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: 15173173e1744116bcdcc3646c1a0a85
+run_name: ambitious-lynx-567
+run_uuid: 15173173e1744116bcdcc3646c1a0a85
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950627875
+status: 3
+tags: []
+user_id: marialaustsen

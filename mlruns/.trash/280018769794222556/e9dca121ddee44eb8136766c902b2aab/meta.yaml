@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/e9dca121ddee44eb8136766c902b2aab/artifacts
+deleted_time: 1732118389083
+end_time: 1732041356662
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: e9dca121ddee44eb8136766c902b2aab
+run_name: dazzling-fox-954
+run_uuid: e9dca121ddee44eb8136766c902b2aab
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041317910
+status: 3
+tags: []
+user_id: marialaustsen

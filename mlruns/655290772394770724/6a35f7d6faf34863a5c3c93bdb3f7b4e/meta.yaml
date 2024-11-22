@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/6a35f7d6faf34863a5c3c93bdb3f7b4e/artifacts
+end_time: 1732120094611
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 6a35f7d6faf34863a5c3c93bdb3f7b4e
+run_name: painted-kit-207
+run_uuid: 6a35f7d6faf34863a5c3c93bdb3f7b4e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120092398
+status: 3
+tags: []
+user_id: marialaustsen

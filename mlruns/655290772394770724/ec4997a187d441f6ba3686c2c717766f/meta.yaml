@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ec4997a187d441f6ba3686c2c717766f/artifacts
+end_time: 1732206653109
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ec4997a187d441f6ba3686c2c717766f
+run_name: nosy-boar-8
+run_uuid: ec4997a187d441f6ba3686c2c717766f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206651284
+status: 3
+tags: []
+user_id: marialaustsen

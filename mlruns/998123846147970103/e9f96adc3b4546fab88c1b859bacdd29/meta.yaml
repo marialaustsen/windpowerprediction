@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/e9f96adc3b4546fab88c1b859bacdd29/artifacts
+end_time: 1732120146397
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: e9f96adc3b4546fab88c1b859bacdd29
+run_name: shivering-finch-733
+run_uuid: e9f96adc3b4546fab88c1b859bacdd29
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120145309
+status: 3
+tags: []
+user_id: marialaustsen

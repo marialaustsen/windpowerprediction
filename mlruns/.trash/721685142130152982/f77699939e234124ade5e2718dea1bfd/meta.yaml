@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/f77699939e234124ade5e2718dea1bfd/artifacts
+deleted_time: 1732118377864
+end_time: 1732041119370
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: f77699939e234124ade5e2718dea1bfd
+run_name: bemused-moth-446
+run_uuid: f77699939e234124ade5e2718dea1bfd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041117592
+status: 3
+tags: []
+user_id: marialaustsen

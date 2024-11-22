@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/e6068a61056c487290e395d5fafc5356/artifacts
+end_time: 1732213024597
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: e6068a61056c487290e395d5fafc5356
+run_name: agreeable-fly-411
+run_uuid: e6068a61056c487290e395d5fafc5356
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212985153
+status: 3
+tags: []
+user_id: marialaustsen

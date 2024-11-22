@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/725def2cec5548aebcbd2840080c3565/artifacts
+deleted_time: 1732118389083
+end_time: 1732042941177
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 725def2cec5548aebcbd2840080c3565
+run_name: monumental-chimp-118
+run_uuid: 725def2cec5548aebcbd2840080c3565
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732042901009
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/76642f871b8d48029da100e969211ed1/artifacts
+end_time: 1732212984163
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 76642f871b8d48029da100e969211ed1
+run_name: bouncy-hen-937
+run_uuid: 76642f871b8d48029da100e969211ed1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212981985
+status: 3
+tags: []
+user_id: marialaustsen

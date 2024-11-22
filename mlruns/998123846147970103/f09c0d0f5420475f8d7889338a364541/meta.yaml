@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/f09c0d0f5420475f8d7889338a364541/artifacts
+end_time: 1732121364703
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: f09c0d0f5420475f8d7889338a364541
+run_name: exultant-wren-363
+run_uuid: f09c0d0f5420475f8d7889338a364541
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121363687
+status: 3
+tags: []
+user_id: marialaustsen

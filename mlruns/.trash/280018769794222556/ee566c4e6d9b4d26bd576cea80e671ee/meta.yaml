@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/ee566c4e6d9b4d26bd576cea80e671ee/artifacts
+deleted_time: 1732118389083
+end_time: 1732047202603
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: ee566c4e6d9b4d26bd576cea80e671ee
+run_name: fortunate-steed-563
+run_uuid: ee566c4e6d9b4d26bd576cea80e671ee
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047163570
+status: 3
+tags: []
+user_id: marialaustsen

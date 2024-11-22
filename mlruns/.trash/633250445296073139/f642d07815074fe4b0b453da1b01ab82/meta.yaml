@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/f642d07815074fe4b0b453da1b01ab82/artifacts
+deleted_time: 1732118392447
+end_time: 1732049840616
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: f642d07815074fe4b0b453da1b01ab82
+run_name: adorable-pug-613
+run_uuid: f642d07815074fe4b0b453da1b01ab82
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049839564
+status: 3
+tags: []
+user_id: marialaustsen

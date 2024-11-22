@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/2edcc47c87764a7d82954ca37dc17183/artifacts
+deleted_time: 1732118386435
+end_time: 1731945718562
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 2edcc47c87764a7d82954ca37dc17183
+run_name: suave-ray-247
+run_uuid: 2edcc47c87764a7d82954ca37dc17183
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945716409
+status: 3
+tags: []
+user_id: marialaustsen

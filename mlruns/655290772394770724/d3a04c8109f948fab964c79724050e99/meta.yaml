@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/d3a04c8109f948fab964c79724050e99/artifacts
+end_time: 1732121313774
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: d3a04c8109f948fab964c79724050e99
+run_name: defiant-mouse-933
+run_uuid: d3a04c8109f948fab964c79724050e99
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121311553
+status: 3
+tags: []
+user_id: marialaustsen

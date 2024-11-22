@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/edbc16f4fa3f4ed0a8a75324ae2c919c/artifacts
+end_time: 1732121360492
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: edbc16f4fa3f4ed0a8a75324ae2c919c
+run_name: defiant-finch-309
+run_uuid: edbc16f4fa3f4ed0a8a75324ae2c919c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121359484
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/a276e717a7c947ada50ce8480bf0673f/artifacts
+deleted_time: 1732118392447
+end_time: 1732048974248
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: a276e717a7c947ada50ce8480bf0673f
+run_name: amazing-trout-101
+run_uuid: a276e717a7c947ada50ce8480bf0673f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048973101
+status: 3
+tags: []
+user_id: marialaustsen

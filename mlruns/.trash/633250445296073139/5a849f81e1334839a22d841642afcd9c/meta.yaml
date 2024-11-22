@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/5a849f81e1334839a22d841642afcd9c/artifacts
+deleted_time: 1732118392447
+end_time: 1732046324534
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 5a849f81e1334839a22d841642afcd9c
+run_name: lyrical-snake-326
+run_uuid: 5a849f81e1334839a22d841642afcd9c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046323499
+status: 3
+tags: []
+user_id: marialaustsen

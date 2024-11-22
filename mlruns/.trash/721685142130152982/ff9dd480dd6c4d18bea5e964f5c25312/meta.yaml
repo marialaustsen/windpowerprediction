@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/ff9dd480dd6c4d18bea5e964f5c25312/artifacts
+deleted_time: 1732118377864
+end_time: 1732048351934
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: ff9dd480dd6c4d18bea5e964f5c25312
+run_name: fearless-owl-64
+run_uuid: ff9dd480dd6c4d18bea5e964f5c25312
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048349734
+status: 3
+tags: []
+user_id: marialaustsen

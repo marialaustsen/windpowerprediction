@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/c195b3038f3d42a7a81abfb60b8e26f0/artifacts
+end_time: 1732120017417
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: c195b3038f3d42a7a81abfb60b8e26f0
+run_name: whimsical-seal-863
+run_uuid: c195b3038f3d42a7a81abfb60b8e26f0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119978072
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/08f29a26dff9417f842e8bc20d165144/artifacts
+end_time: 1732206064618
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 08f29a26dff9417f842e8bc20d165144
+run_name: luminous-conch-981
+run_uuid: 08f29a26dff9417f842e8bc20d165144
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206062410
+status: 3
+tags: []
+user_id: marialaustsen

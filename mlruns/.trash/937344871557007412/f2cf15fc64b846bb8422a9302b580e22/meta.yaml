@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/f2cf15fc64b846bb8422a9302b580e22/artifacts
+deleted_time: 1732118386435
+end_time: 1732027523436
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: f2cf15fc64b846bb8422a9302b580e22
+run_name: unruly-sloth-756
+run_uuid: f2cf15fc64b846bb8422a9302b580e22
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027521253
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/4645208df12c4ed4be39d88e023e3dc4/artifacts
+deleted_time: 1732118389083
+end_time: 1731950673331
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 4645208df12c4ed4be39d88e023e3dc4
+run_name: worried-sow-525
+run_uuid: 4645208df12c4ed4be39d88e023e3dc4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950633805
+status: 3
+tags: []
+user_id: marialaustsen

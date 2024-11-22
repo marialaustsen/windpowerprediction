@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/d16ea676a44444a7baac7336e99943cf/artifacts
+deleted_time: 1732118392447
+end_time: 1732048851552
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: d16ea676a44444a7baac7336e99943cf
+run_name: flawless-horse-286
+run_uuid: d16ea676a44444a7baac7336e99943cf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048850472
+status: 3
+tags: []
+user_id: marialaustsen

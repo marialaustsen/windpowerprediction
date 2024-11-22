@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/d440d5a3327d4cff9b4fa18442b8db1b/artifacts
+end_time: 1732206697589
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: d440d5a3327d4cff9b4fa18442b8db1b
+run_name: delicate-midge-481
+run_uuid: d440d5a3327d4cff9b4fa18442b8db1b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206657251
+status: 3
+tags: []
+user_id: marialaustsen

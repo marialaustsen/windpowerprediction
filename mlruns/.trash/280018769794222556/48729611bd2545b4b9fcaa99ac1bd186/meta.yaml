@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/48729611bd2545b4b9fcaa99ac1bd186/artifacts
+deleted_time: 1732118389083
+end_time: 1732047202603
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 48729611bd2545b4b9fcaa99ac1bd186
+run_name: dazzling-conch-503
+run_uuid: 48729611bd2545b4b9fcaa99ac1bd186
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047163570
+status: 3
+tags: []
+user_id: marialaustsen

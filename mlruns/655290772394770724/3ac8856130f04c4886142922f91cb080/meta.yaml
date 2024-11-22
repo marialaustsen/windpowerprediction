@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/3ac8856130f04c4886142922f91cb080/artifacts
+end_time: 1732119974034
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 3ac8856130f04c4886142922f91cb080
+run_name: incongruous-mink-224
+run_uuid: 3ac8856130f04c4886142922f91cb080
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119971857
+status: 3
+tags: []
+user_id: marialaustsen

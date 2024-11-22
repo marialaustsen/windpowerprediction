@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/0205f8929d8a446b85cf8eb100b95391/artifacts
+deleted_time: 1732118386435
+end_time: 1731967248481
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 0205f8929d8a446b85cf8eb100b95391
+run_name: loud-frog-450
+run_uuid: 0205f8929d8a446b85cf8eb100b95391
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731967246368
+status: 3
+tags: []
+user_id: marialaustsen

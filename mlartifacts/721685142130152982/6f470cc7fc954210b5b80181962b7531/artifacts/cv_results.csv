@@ -1,0 +1,2 @@
+mean_fit_time,std_fit_time,mean_score_time,std_score_time,params,split0_test_score,split1_test_score,split2_test_score,split3_test_score,split4_test_score,mean_test_score,std_test_score,rank_test_score
+0.0017496585845947266,0.00032849863830991836,0.000628519058227539,8.48560360904628e-05,{},-5.315489152496858,-4.166559134178467,-4.307051023190064,-3.1533755048672454,-4.202237194313417,-4.228942401809211,0.685293190999145,1

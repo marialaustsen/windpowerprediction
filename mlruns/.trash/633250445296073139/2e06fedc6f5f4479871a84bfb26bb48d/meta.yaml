@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/2e06fedc6f5f4479871a84bfb26bb48d/artifacts
+deleted_time: 1732118392447
+end_time: 1731967663911
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 2e06fedc6f5f4479871a84bfb26bb48d
+run_name: nervous-stork-2
+run_uuid: 2e06fedc6f5f4479871a84bfb26bb48d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731967662936
+status: 3
+tags: []
+user_id: marialaustsen

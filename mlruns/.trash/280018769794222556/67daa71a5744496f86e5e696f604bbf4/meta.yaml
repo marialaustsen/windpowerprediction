@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/67daa71a5744496f86e5e696f604bbf4/artifacts
+deleted_time: 1732118389083
+end_time: 1732027565039
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 67daa71a5744496f86e5e696f604bbf4
+run_name: fearless-wren-466
+run_uuid: 67daa71a5744496f86e5e696f604bbf4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027524462
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/1d3949ebde9d4ba5a48f34001538c472/artifacts
+deleted_time: 1732118389083
+end_time: 1732011410572
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 1d3949ebde9d4ba5a48f34001538c472
+run_name: industrious-worm-172
+run_uuid: 1d3949ebde9d4ba5a48f34001538c472
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011368325
+status: 3
+tags: []
+user_id: marialaustsen

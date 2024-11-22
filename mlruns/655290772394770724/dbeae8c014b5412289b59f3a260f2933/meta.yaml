@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/dbeae8c014b5412289b59f3a260f2933/artifacts
+end_time: 1732212875077
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: dbeae8c014b5412289b59f3a260f2933
+run_name: polite-fish-945
+run_uuid: dbeae8c014b5412289b59f3a260f2933
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212872957
+status: 3
+tags: []
+user_id: marialaustsen

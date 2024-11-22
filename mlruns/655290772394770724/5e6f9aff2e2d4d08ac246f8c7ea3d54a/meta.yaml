@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/5e6f9aff2e2d4d08ac246f8c7ea3d54a/artifacts
+end_time: 1732212906323
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 5e6f9aff2e2d4d08ac246f8c7ea3d54a
+run_name: painted-shrike-102
+run_uuid: 5e6f9aff2e2d4d08ac246f8c7ea3d54a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212876070
+status: 3
+tags: []
+user_id: marialaustsen

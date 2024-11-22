@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/be42b82db47f4203bf102d89427e9f90/artifacts
+deleted_time: 1732118392447
+end_time: 1732011185502
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: be42b82db47f4203bf102d89427e9f90
+run_name: capricious-tern-399
+run_uuid: be42b82db47f4203bf102d89427e9f90
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011184462
+status: 3
+tags: []
+user_id: marialaustsen

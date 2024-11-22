@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/1062d177157f4ab4986a03acd1ca55db/artifacts
+end_time: 1732206653109
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 1062d177157f4ab4986a03acd1ca55db
+run_name: grandiose-stag-889
+run_uuid: 1062d177157f4ab4986a03acd1ca55db
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206651284
+status: 3
+tags: []
+user_id: marialaustsen

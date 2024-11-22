@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/e06665d7cf7649d7aba3f3bf721d4f61/artifacts
+deleted_time: 1732118392447
+end_time: 1732047624745
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: e06665d7cf7649d7aba3f3bf721d4f61
+run_name: able-duck-115
+run_uuid: e06665d7cf7649d7aba3f3bf721d4f61
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047623690
+status: 3
+tags: []
+user_id: marialaustsen

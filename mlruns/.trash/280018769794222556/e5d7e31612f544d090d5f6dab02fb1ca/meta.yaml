@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/e5d7e31612f544d090d5f6dab02fb1ca/artifacts
+deleted_time: 1732118389083
+end_time: 1732046320444
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: e5d7e31612f544d090d5f6dab02fb1ca
+run_name: bright-calf-678
+run_uuid: e5d7e31612f544d090d5f6dab02fb1ca
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046281243
+status: 3
+tags: []
+user_id: marialaustsen

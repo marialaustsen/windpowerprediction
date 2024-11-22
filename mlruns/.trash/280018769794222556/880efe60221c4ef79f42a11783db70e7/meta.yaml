@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/880efe60221c4ef79f42a11783db70e7/artifacts
+deleted_time: 1732118389083
+end_time: 1731950956524
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 880efe60221c4ef79f42a11783db70e7
+run_name: nervous-dolphin-557
+run_uuid: 880efe60221c4ef79f42a11783db70e7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950914462
+status: 3
+tags: []
+user_id: marialaustsen

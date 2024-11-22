@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/48ead030b87f47fd9f454f225f556696/artifacts
+deleted_time: 1732118386435
+end_time: 1732049795562
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 48ead030b87f47fd9f454f225f556696
+run_name: stately-colt-790
+run_uuid: 48ead030b87f47fd9f454f225f556696
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049793245
+status: 3
+tags: []
+user_id: marialaustsen

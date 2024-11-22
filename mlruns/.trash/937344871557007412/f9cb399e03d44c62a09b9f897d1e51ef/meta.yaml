@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/f9cb399e03d44c62a09b9f897d1e51ef/artifacts
+deleted_time: 1732118386435
+end_time: 1732051679793
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: f9cb399e03d44c62a09b9f897d1e51ef
+run_name: beautiful-swan-90
+run_uuid: f9cb399e03d44c62a09b9f897d1e51ef
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051677580
+status: 3
+tags: []
+user_id: marialaustsen

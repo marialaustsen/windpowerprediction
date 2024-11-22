@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/e353dc8e4d7740d8b765e6b5b1c242b3/artifacts
+end_time: 1732206173122
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: e353dc8e4d7740d8b765e6b5b1c242b3
+run_name: rare-ram-937
+run_uuid: e353dc8e4d7740d8b765e6b5b1c242b3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206170912
+status: 3
+tags: []
+user_id: marialaustsen

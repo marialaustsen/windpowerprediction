@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/245e43d165e840879574667a9dccc42c/artifacts
+deleted_time: 1732118389083
+end_time: 1732051666433
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 245e43d165e840879574667a9dccc42c
+run_name: sedate-duck-48
+run_uuid: 245e43d165e840879574667a9dccc42c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051626919
+status: 3
+tags: []
+user_id: marialaustsen

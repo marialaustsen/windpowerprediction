@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/e65a7be5fe124bc29e0ae645d7ea1e89/artifacts
+deleted_time: 1732118392447
+end_time: 1732048399799
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: e65a7be5fe124bc29e0ae645d7ea1e89
+run_name: blushing-ray-521
+run_uuid: e65a7be5fe124bc29e0ae645d7ea1e89
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048398745
+status: 3
+tags: []
+user_id: marialaustsen

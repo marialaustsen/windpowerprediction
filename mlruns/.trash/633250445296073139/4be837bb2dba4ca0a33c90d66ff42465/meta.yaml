@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/4be837bb2dba4ca0a33c90d66ff42465/artifacts
+deleted_time: 1732118392447
+end_time: 1731945998447
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 4be837bb2dba4ca0a33c90d66ff42465
+run_name: bright-sow-861
+run_uuid: 4be837bb2dba4ca0a33c90d66ff42465
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945996556
+status: 3
+tags: []
+user_id: marialaustsen

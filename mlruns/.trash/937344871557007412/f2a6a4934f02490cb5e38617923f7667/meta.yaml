@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/f2a6a4934f02490cb5e38617923f7667/artifacts
+deleted_time: 1732118386435
+end_time: 1732011140673
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: f2a6a4934f02490cb5e38617923f7667
+run_name: angry-wren-791
+run_uuid: f2a6a4934f02490cb5e38617923f7667
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011138521
+status: 3
+tags: []
+user_id: marialaustsen

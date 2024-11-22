@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/859cdbf8cf6a496cbd12cd7b2f610028/artifacts
+end_time: 1732121363643
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 859cdbf8cf6a496cbd12cd7b2f610028
+run_name: fun-wolf-104
+run_uuid: 859cdbf8cf6a496cbd12cd7b2f610028
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121362628
+status: 3
+tags: []
+user_id: marialaustsen

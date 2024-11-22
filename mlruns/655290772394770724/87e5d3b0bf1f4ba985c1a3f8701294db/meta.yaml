@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/87e5d3b0bf1f4ba985c1a3f8701294db/artifacts
+end_time: 1732119977108
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 87e5d3b0bf1f4ba985c1a3f8701294db
+run_name: silent-fox-3
+run_uuid: 87e5d3b0bf1f4ba985c1a3f8701294db
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119975015
+status: 3
+tags: []
+user_id: marialaustsen

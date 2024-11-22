@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/8d9776d38f3449028f27e526a77a4d92/artifacts
+deleted_time: 1732118389083
+end_time: 1732050555746
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 8d9776d38f3449028f27e526a77a4d92
+run_name: overjoyed-owl-401
+run_uuid: 8d9776d38f3449028f27e526a77a4d92
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050516065
+status: 3
+tags: []
+user_id: marialaustsen

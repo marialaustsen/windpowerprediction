@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/7fbde49bf0d44b43bd6c706227214614/artifacts
+deleted_time: 1732118386435
+end_time: 1731950912663
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 7fbde49bf0d44b43bd6c706227214614
+run_name: honorable-fawn-251
+run_uuid: 7fbde49bf0d44b43bd6c706227214614
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950908828
+status: 3
+tags: []
+user_id: marialaustsen

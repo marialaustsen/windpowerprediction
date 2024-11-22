@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/0e12b62fec604672bdb01648740cd75c/artifacts
+deleted_time: 1732118386435
+end_time: 1732027470672
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 0e12b62fec604672bdb01648740cd75c
+run_name: abrasive-wolf-213
+run_uuid: 0e12b62fec604672bdb01648740cd75c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027468524
+status: 3
+tags: []
+user_id: marialaustsen

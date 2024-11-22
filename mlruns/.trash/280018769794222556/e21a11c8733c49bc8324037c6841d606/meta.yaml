@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/e21a11c8733c49bc8324037c6841d606/artifacts
+deleted_time: 1732118389083
+end_time: 1731950673331
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: e21a11c8733c49bc8324037c6841d606
+run_name: redolent-ram-99
+run_uuid: e21a11c8733c49bc8324037c6841d606
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950633805
+status: 3
+tags: []
+user_id: marialaustsen

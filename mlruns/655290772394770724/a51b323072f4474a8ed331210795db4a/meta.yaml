@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/a51b323072f4474a8ed331210795db4a/artifacts
+end_time: 1732212984163
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: a51b323072f4474a8ed331210795db4a
+run_name: powerful-mule-815
+run_uuid: a51b323072f4474a8ed331210795db4a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212981985
+status: 3
+tags: []
+user_id: marialaustsen

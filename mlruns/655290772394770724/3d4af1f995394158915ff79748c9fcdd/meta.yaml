@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/3d4af1f995394158915ff79748c9fcdd/artifacts
+end_time: 1732206173122
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 3d4af1f995394158915ff79748c9fcdd
+run_name: upset-fox-480
+run_uuid: 3d4af1f995394158915ff79748c9fcdd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206170912
+status: 3
+tags: []
+user_id: marialaustsen

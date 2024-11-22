@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/e68e57c2d69540d291a0c47a6da42fa5/artifacts
+deleted_time: 1732118377864
+end_time: 1732011137566
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: e68e57c2d69540d291a0c47a6da42fa5
+run_name: sincere-asp-144
+run_uuid: e68e57c2d69540d291a0c47a6da42fa5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011135297
+status: 3
+tags: []
+user_id: marialaustsen

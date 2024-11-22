@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/4fb2ba681d93425a984b26938bd3ea02/artifacts
+deleted_time: 1732118389083
+end_time: 1732050775862
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 4fb2ba681d93425a984b26938bd3ea02
+run_name: flawless-koi-469
+run_uuid: 4fb2ba681d93425a984b26938bd3ea02
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050734016
+status: 3
+tags: []
+user_id: marialaustsen

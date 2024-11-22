@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/ac12a46807334bf2863302193d4214b3/artifacts
+deleted_time: 1732118392447
+end_time: 1732047206604
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: ac12a46807334bf2863302193d4214b3
+run_name: selective-cub-91
+run_uuid: ac12a46807334bf2863302193d4214b3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047205607
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/69cb73ac7c8d44d389d79899e35dc4fc/artifacts
+deleted_time: 1732118389083
+end_time: 1732047618525
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 69cb73ac7c8d44d389d79899e35dc4fc
+run_name: popular-stork-13
+run_uuid: 69cb73ac7c8d44d389d79899e35dc4fc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047578834
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/37db753a95bb43feba47696d887b7114/artifacts
+end_time: 1732119977108
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 37db753a95bb43feba47696d887b7114
+run_name: intrigued-skink-407
+run_uuid: 37db753a95bb43feba47696d887b7114
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119975015
+status: 3
+tags: []
+user_id: marialaustsen

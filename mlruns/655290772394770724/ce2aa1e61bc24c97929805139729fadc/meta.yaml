@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ce2aa1e61bc24c97929805139729fadc/artifacts
+end_time: 1732120097671
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ce2aa1e61bc24c97929805139729fadc
+run_name: thoughtful-sheep-876
+run_uuid: ce2aa1e61bc24c97929805139729fadc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120095584
+status: 3
+tags: []
+user_id: marialaustsen

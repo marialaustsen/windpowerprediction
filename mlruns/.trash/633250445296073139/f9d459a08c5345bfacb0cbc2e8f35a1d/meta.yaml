@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/f9d459a08c5345bfacb0cbc2e8f35a1d/artifacts
+deleted_time: 1732118392447
+end_time: 1732050558745
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: f9d459a08c5345bfacb0cbc2e8f35a1d
+run_name: popular-bass-818
+run_uuid: f9d459a08c5345bfacb0cbc2e8f35a1d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050557748
+status: 3
+tags: []
+user_id: marialaustsen

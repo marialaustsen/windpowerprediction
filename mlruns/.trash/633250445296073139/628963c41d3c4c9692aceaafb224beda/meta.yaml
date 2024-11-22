@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/628963c41d3c4c9692aceaafb224beda/artifacts
+deleted_time: 1732118392447
+end_time: 1732027517055
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 628963c41d3c4c9692aceaafb224beda
+run_name: clumsy-hare-967
+run_uuid: 628963c41d3c4c9692aceaafb224beda
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027516017
+status: 3
+tags: []
+user_id: marialaustsen

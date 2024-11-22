@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/f3012a780e24431b9ddfc87f45a1e9e9/artifacts
+deleted_time: 1732118392447
+end_time: 1731945762079
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: f3012a780e24431b9ddfc87f45a1e9e9
+run_name: gaudy-finch-663
+run_uuid: f3012a780e24431b9ddfc87f45a1e9e9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945761072
+status: 3
+tags: []
+user_id: marialaustsen

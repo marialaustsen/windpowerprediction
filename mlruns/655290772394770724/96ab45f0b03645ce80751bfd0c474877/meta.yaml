@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/96ab45f0b03645ce80751bfd0c474877/artifacts
+end_time: 1732122582574
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 96ab45f0b03645ce80751bfd0c474877
+run_name: suave-mink-923
+run_uuid: 96ab45f0b03645ce80751bfd0c474877
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122542765
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/4303ecec88404a2c89b1da43e32fced1/artifacts
+deleted_time: 1732118386435
+end_time: 1732046280267
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 4303ecec88404a2c89b1da43e32fced1
+run_name: merciful-hawk-721
+run_uuid: 4303ecec88404a2c89b1da43e32fced1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046278102
+status: 3
+tags: []
+user_id: marialaustsen

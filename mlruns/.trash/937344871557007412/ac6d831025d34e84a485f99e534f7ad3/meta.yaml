@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/ac6d831025d34e84a485f99e534f7ad3/artifacts
+deleted_time: 1732118386435
+end_time: 1731967248481
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: ac6d831025d34e84a485f99e534f7ad3
+run_name: luxuriant-yak-886
+run_uuid: ac6d831025d34e84a485f99e534f7ad3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731967246368
+status: 3
+tags: []
+user_id: marialaustsen

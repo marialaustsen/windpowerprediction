@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/7aabeee31cf34283abd9c61bf19d339f/artifacts
+end_time: 1732121175633
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 7aabeee31cf34283abd9c61bf19d339f
+run_name: omniscient-tern-326
+run_uuid: 7aabeee31cf34283abd9c61bf19d339f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121173477
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/a073ee9f3da8483eaa6779e8f364ac3c/artifacts
+deleted_time: 1732118392447
+end_time: 1732045211255
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: a073ee9f3da8483eaa6779e8f364ac3c
+run_name: amazing-shrimp-3
+run_uuid: a073ee9f3da8483eaa6779e8f364ac3c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045210216
+status: 3
+tags: []
+user_id: marialaustsen

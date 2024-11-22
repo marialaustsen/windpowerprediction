@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/f7becd9ca38e4a9fa4330014ae5aca26/artifacts
+deleted_time: 1732118389083
+end_time: 1732051721721
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: f7becd9ca38e4a9fa4330014ae5aca26
+run_name: delightful-seal-147
+run_uuid: f7becd9ca38e4a9fa4330014ae5aca26
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051680804
+status: 3
+tags: []
+user_id: marialaustsen

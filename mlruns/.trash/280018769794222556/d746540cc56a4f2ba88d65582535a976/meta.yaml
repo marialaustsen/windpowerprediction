@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/d746540cc56a4f2ba88d65582535a976/artifacts
+deleted_time: 1732118389083
+end_time: 1732048395647
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: d746540cc56a4f2ba88d65582535a976
+run_name: adventurous-cub-33
+run_uuid: d746540cc56a4f2ba88d65582535a976
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048356102
+status: 3
+tags: []
+user_id: marialaustsen

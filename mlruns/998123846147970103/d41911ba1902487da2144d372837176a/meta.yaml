@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/d41911ba1902487da2144d372837176a/artifacts
+end_time: 1732206112348
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: d41911ba1902487da2144d372837176a
+run_name: skittish-tern-297
+run_uuid: d41911ba1902487da2144d372837176a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206111346
+status: 3
+tags: []
+user_id: marialaustsen

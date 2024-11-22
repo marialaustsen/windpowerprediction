@@ -1,0 +1,26 @@
+artifact_path: best_estimator
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.17.1
+model_size_bytes: 1025
+model_uuid: 134bd5682f9f4ae5af9ff3983ae9d270
+run_id: e36414d5072f4457a81002809edb93cd
+signature:
+  inputs: '[{"type": "double", "name": "Speed", "required": true}, {"type": "double",
+    "name": "Direction_sin", "required": true}, {"type": "double", "name": "Direction_cos",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2024-11-19 20:42:01.188289'

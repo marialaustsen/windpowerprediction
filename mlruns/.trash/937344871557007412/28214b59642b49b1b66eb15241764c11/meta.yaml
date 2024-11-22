@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/28214b59642b49b1b66eb15241764c11/artifacts
+deleted_time: 1732118386435
+end_time: 1732048355089
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 28214b59642b49b1b66eb15241764c11
+run_name: kindly-shrike-564
+run_uuid: 28214b59642b49b1b66eb15241764c11
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048352900
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/bfe23e1fafc8463bbc10a0095e350e39/artifacts
+end_time: 1732119730549
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: bfe23e1fafc8463bbc10a0095e350e39
+run_name: puzzled-shrimp-707
+run_uuid: bfe23e1fafc8463bbc10a0095e350e39
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119728107
+status: 3
+tags: []
+user_id: marialaustsen

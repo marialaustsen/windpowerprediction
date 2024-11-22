@@ -1,0 +1,4 @@
+Pipeline(steps=[('scaler', StandardScaler()),
+                ('feature_selection',
+                 SelectKBest(score_func=<function f_regression at 0x172f2cc20>)),
+                ('model', LinearRegression())])

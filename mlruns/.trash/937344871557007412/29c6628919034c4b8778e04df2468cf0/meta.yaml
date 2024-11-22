@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/29c6628919034c4b8778e04df2468cf0/artifacts
+deleted_time: 1732118386435
+end_time: 1732049795562
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 29c6628919034c4b8778e04df2468cf0
+run_name: bold-chimp-908
+run_uuid: 29c6628919034c4b8778e04df2468cf0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049793245
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/621dbd46043a4fe09cf7104a96eddc15/artifacts
+end_time: 1732120144142
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 621dbd46043a4fe09cf7104a96eddc15
+run_name: gregarious-wasp-286
+run_uuid: 621dbd46043a4fe09cf7104a96eddc15
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120143092
+status: 3
+tags: []
+user_id: marialaustsen

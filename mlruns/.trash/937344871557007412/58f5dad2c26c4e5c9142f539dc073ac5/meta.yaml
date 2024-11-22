@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/58f5dad2c26c4e5c9142f539dc073ac5/artifacts
+deleted_time: 1732118386435
+end_time: 1732042955491
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 58f5dad2c26c4e5c9142f539dc073ac5
+run_name: carefree-crane-685
+run_uuid: 58f5dad2c26c4e5c9142f539dc073ac5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732042953121
+status: 3
+tags: []
+user_id: marialaustsen

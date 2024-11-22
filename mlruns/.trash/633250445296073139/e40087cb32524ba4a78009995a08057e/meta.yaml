@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/e40087cb32524ba4a78009995a08057e/artifacts
+deleted_time: 1732118392447
+end_time: 1732034834589
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: e40087cb32524ba4a78009995a08057e
+run_name: whimsical-gnu-377
+run_uuid: e40087cb32524ba4a78009995a08057e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732034833541
+status: 3
+tags: []
+user_id: marialaustsen

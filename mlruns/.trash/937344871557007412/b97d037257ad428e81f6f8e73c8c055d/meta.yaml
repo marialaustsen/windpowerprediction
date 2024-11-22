@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/b97d037257ad428e81f6f8e73c8c055d/artifacts
+deleted_time: 1732118386435
+end_time: 1732048803828
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: b97d037257ad428e81f6f8e73c8c055d
+run_name: hilarious-stoat-482
+run_uuid: b97d037257ad428e81f6f8e73c8c055d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048801656
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/296fe110853d4269a42321e72ce402dd/artifacts
+deleted_time: 1732118389083
+end_time: 1732051666433
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 296fe110853d4269a42321e72ce402dd
+run_name: exultant-mink-123
+run_uuid: 296fe110853d4269a42321e72ce402dd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051626919
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/b459bf7443b449409260238e2c6fe1d3/artifacts
+deleted_time: 1732118386435
+end_time: 1732045165664
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: b459bf7443b449409260238e2c6fe1d3
+run_name: bedecked-cat-246
+run_uuid: b459bf7443b449409260238e2c6fe1d3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045163473
+status: 3
+tags: []
+user_id: marialaustsen

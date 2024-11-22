@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/a6169e3021d94a8187d24725ebeaf53e/artifacts
+end_time: 1732206105231
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: a6169e3021d94a8187d24725ebeaf53e
+run_name: adorable-panda-730
+run_uuid: a6169e3021d94a8187d24725ebeaf53e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206065626
+status: 3
+tags: []
+user_id: marialaustsen

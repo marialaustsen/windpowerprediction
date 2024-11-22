@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/dfc4816e34a245ea84517aa844099e72/artifacts
+deleted_time: 1732118392447
+end_time: 1732047622584
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: dfc4816e34a245ea84517aa844099e72
+run_name: luminous-bird-413
+run_uuid: dfc4816e34a245ea84517aa844099e72
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047621541
+status: 3
+tags: []
+user_id: marialaustsen

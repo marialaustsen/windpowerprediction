@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/be55d314c8de44e2976916df10ab3584/artifacts
+deleted_time: 1732118386435
+end_time: 1732027470672
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: be55d314c8de44e2976916df10ab3584
+run_name: adorable-shad-249
+run_uuid: be55d314c8de44e2976916df10ab3584
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027468524
+status: 3
+tags: []
+user_id: marialaustsen

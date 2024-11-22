@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/64d8f9dff215406a841ca3f0e50d4577/artifacts
+deleted_time: 1732118386435
+end_time: 1732045219008
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 64d8f9dff215406a841ca3f0e50d4577
+run_name: serious-toad-717
+run_uuid: 64d8f9dff215406a841ca3f0e50d4577
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045216812
+status: 3
+tags: []
+user_id: marialaustsen

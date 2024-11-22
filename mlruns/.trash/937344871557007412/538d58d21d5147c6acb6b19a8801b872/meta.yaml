@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/538d58d21d5147c6acb6b19a8801b872/artifacts
+deleted_time: 1732118386435
+end_time: 1732011140673
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 538d58d21d5147c6acb6b19a8801b872
+run_name: abundant-swan-396
+run_uuid: 538d58d21d5147c6acb6b19a8801b872
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011138521
+status: 3
+tags: []
+user_id: marialaustsen

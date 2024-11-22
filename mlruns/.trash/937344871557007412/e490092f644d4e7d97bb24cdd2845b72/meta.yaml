@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/e490092f644d4e7d97bb24cdd2845b72/artifacts
+deleted_time: 1732118386435
+end_time: 1732050568398
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: e490092f644d4e7d97bb24cdd2845b72
+run_name: hilarious-loon-390
+run_uuid: e490092f644d4e7d97bb24cdd2845b72
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050566171
+status: 3
+tags: []
+user_id: marialaustsen

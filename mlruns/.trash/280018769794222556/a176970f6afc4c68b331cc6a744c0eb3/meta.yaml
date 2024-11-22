@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/a176970f6afc4c68b331cc6a744c0eb3/artifacts
+deleted_time: 1732118389083
+end_time: 1732051721721
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: a176970f6afc4c68b331cc6a744c0eb3
+run_name: vaunted-ape-754
+run_uuid: a176970f6afc4c68b331cc6a744c0eb3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051680804
+status: 3
+tags: []
+user_id: marialaustsen

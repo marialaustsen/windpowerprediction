@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ab2a0616818e4e4d8a4f24befb8fc8f9/artifacts
+end_time: 1732122541760
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ab2a0616818e4e4d8a4f24befb8fc8f9
+run_name: luxuriant-rat-598
+run_uuid: ab2a0616818e4e4d8a4f24befb8fc8f9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122539564
+status: 3
+tags: []
+user_id: marialaustsen

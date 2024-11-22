@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/739fa9f31e0641509005decdc67c83e6/artifacts
+end_time: 1732122484965
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 739fa9f31e0641509005decdc67c83e6
+run_name: resilient-mouse-204
+run_uuid: 739fa9f31e0641509005decdc67c83e6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122483904
+status: 3
+tags: []
+user_id: marialaustsen

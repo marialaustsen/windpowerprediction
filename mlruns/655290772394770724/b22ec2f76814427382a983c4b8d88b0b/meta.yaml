@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/b22ec2f76814427382a983c4b8d88b0b/artifacts
+end_time: 1732119730549
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: b22ec2f76814427382a983c4b8d88b0b
+run_name: vaunted-midge-24
+run_uuid: b22ec2f76814427382a983c4b8d88b0b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119728107
+status: 3
+tags: []
+user_id: marialaustsen

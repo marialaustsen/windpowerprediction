@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/a81501e3cb0f4b2eb11a9a174ca2d721/artifacts
+deleted_time: 1732118392447
+end_time: 1732051671887
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: a81501e3cb0f4b2eb11a9a174ca2d721
+run_name: monumental-ray-662
+run_uuid: a81501e3cb0f4b2eb11a9a174ca2d721
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051670735
+status: 3
+tags: []
+user_id: marialaustsen

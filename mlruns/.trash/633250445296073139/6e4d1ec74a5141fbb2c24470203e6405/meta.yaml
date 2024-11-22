@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/6e4d1ec74a5141fbb2c24470203e6405/artifacts
+deleted_time: 1732118392447
+end_time: 1732051669496
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 6e4d1ec74a5141fbb2c24470203e6405
+run_name: omniscient-bass-494
+run_uuid: 6e4d1ec74a5141fbb2c24470203e6405
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051668434
+status: 3
+tags: []
+user_id: marialaustsen

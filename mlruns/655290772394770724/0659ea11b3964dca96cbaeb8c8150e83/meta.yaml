@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/0659ea11b3964dca96cbaeb8c8150e83/artifacts
+end_time: 1732212906323
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 0659ea11b3964dca96cbaeb8c8150e83
+run_name: respected-crane-958
+run_uuid: 0659ea11b3964dca96cbaeb8c8150e83
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212876070
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/4f0ca8c72f6341bdbf13773ab6eefa1f/artifacts
+end_time: 1732120138941
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 4f0ca8c72f6341bdbf13773ab6eefa1f
+run_name: beautiful-shad-94
+run_uuid: 4f0ca8c72f6341bdbf13773ab6eefa1f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120098655
+status: 3
+tags: []
+user_id: marialaustsen

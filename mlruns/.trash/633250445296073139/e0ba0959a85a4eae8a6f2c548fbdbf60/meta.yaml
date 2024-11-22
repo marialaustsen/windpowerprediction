@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/e0ba0959a85a4eae8a6f2c548fbdbf60/artifacts
+deleted_time: 1732118392447
+end_time: 1732027515972
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: e0ba0959a85a4eae8a6f2c548fbdbf60
+run_name: abundant-roo-284
+run_uuid: e0ba0959a85a4eae8a6f2c548fbdbf60
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027514956
+status: 3
+tags: []
+user_id: marialaustsen

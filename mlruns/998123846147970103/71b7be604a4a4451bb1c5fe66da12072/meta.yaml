@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/71b7be604a4a4451bb1c5fe66da12072/artifacts
+end_time: 1732206647302
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 71b7be604a4a4451bb1c5fe66da12072
+run_name: lyrical-boar-190
+run_uuid: 71b7be604a4a4451bb1c5fe66da12072
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206646210
+status: 3
+tags: []
+user_id: marialaustsen

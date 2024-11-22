@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/0d685dbf5f3c4d0eb507df444abfdea4/artifacts
+deleted_time: 1732118389083
+end_time: 1732046320444
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 0d685dbf5f3c4d0eb507df444abfdea4
+run_name: bright-snail-59
+run_uuid: 0d685dbf5f3c4d0eb507df444abfdea4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046281243
+status: 3
+tags: []
+user_id: marialaustsen

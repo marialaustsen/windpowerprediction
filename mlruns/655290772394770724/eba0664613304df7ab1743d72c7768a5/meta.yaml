@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/eba0664613304df7ab1743d72c7768a5/artifacts
+end_time: 1732206105231
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: eba0664613304df7ab1743d72c7768a5
+run_name: enthused-shrew-807
+run_uuid: eba0664613304df7ab1743d72c7768a5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206065626
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,7 @@
+artifact_location: mlflow-artifacts:/937344871557007412
+creation_time: 1731945716406
+experiment_id: '937344871557007412'
+last_update_time: 1732118386435
+lifecycle_stage: deleted
+name: DecisionTreeRegressor
+tags: {}

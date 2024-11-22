@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/7a246085fc4544fba3f57d2891fe2fa8/artifacts
+end_time: 1732213029631
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 7a246085fc4544fba3f57d2891fe2fa8
+run_name: likeable-finch-601
+run_uuid: 7a246085fc4544fba3f57d2891fe2fa8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732213028646
+status: 3
+tags: []
+user_id: marialaustsen

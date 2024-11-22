@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/9f320fcb24614c189af0258f9ee0b715/artifacts
+end_time: 1732212912337
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 9f320fcb24614c189af0258f9ee0b715
+run_name: casual-hound-985
+run_uuid: 9f320fcb24614c189af0258f9ee0b715
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212911344
+status: 3
+tags: []
+user_id: marialaustsen

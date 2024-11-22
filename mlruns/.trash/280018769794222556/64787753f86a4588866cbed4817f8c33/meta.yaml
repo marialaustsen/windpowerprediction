@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/64787753f86a4588866cbed4817f8c33/artifacts
+deleted_time: 1732118389083
+end_time: 1732048844136
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 64787753f86a4588866cbed4817f8c33
+run_name: powerful-robin-959
+run_uuid: 64787753f86a4588866cbed4817f8c33
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048804809
+status: 3
+tags: []
+user_id: marialaustsen

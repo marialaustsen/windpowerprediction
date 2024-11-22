@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/2983b5479af84b94ac34e2a3bc453574/artifacts
+deleted_time: 1732118389083
+end_time: 1731950956524
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 2983b5479af84b94ac34e2a3bc453574
+run_name: popular-lamb-717
+run_uuid: 2983b5479af84b94ac34e2a3bc453574
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950914462
+status: 3
+tags: []
+user_id: marialaustsen

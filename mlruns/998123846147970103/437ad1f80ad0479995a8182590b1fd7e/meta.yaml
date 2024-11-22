@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/437ad1f80ad0479995a8182590b1fd7e/artifacts
+end_time: 1732206220112
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 437ad1f80ad0479995a8182590b1fd7e
+run_name: rogue-hen-406
+run_uuid: 437ad1f80ad0479995a8182590b1fd7e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206219042
+status: 3
+tags: []
+user_id: marialaustsen

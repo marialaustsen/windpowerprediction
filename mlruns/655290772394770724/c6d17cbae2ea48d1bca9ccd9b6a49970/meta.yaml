@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/c6d17cbae2ea48d1bca9ccd9b6a49970/artifacts
+end_time: 1732206656270
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: c6d17cbae2ea48d1bca9ccd9b6a49970
+run_name: victorious-ox-883
+run_uuid: c6d17cbae2ea48d1bca9ccd9b6a49970
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206654078
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/a0389d4a09694792b1c2401b24729a68/artifacts
+end_time: 1732122441231
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: a0389d4a09694792b1c2401b24729a68
+run_name: adorable-auk-539
+run_uuid: a0389d4a09694792b1c2401b24729a68
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122439050
+status: 3
+tags: []
+user_id: marialaustsen

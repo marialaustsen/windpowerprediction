@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/a68c4ff4f1c544b5aa4f2cc50620a1df/artifacts
+deleted_time: 1732118392447
+end_time: 1732048850419
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: a68c4ff4f1c544b5aa4f2cc50620a1df
+run_name: puzzled-fish-90
+run_uuid: a68c4ff4f1c544b5aa4f2cc50620a1df
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048849367
+status: 3
+tags: []
+user_id: marialaustsen

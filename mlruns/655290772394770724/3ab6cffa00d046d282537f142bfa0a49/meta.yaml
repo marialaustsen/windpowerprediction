@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/3ab6cffa00d046d282537f142bfa0a49/artifacts
+end_time: 1732119730549
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 3ab6cffa00d046d282537f142bfa0a49
+run_name: luminous-roo-137
+run_uuid: 3ab6cffa00d046d282537f142bfa0a49
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119728107
+status: 3
+tags: []
+user_id: marialaustsen

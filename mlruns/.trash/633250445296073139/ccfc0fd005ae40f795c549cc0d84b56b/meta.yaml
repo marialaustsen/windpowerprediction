@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/ccfc0fd005ae40f795c549cc0d84b56b/artifacts
+deleted_time: 1732118392447
+end_time: 1732011359459
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: ccfc0fd005ae40f795c549cc0d84b56b
+run_name: whimsical-fly-269
+run_uuid: ccfc0fd005ae40f795c549cc0d84b56b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011358345
+status: 3
+tags: []
+user_id: marialaustsen

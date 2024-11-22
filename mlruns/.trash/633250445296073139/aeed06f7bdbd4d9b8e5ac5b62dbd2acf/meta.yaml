@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/aeed06f7bdbd4d9b8e5ac5b62dbd2acf/artifacts
+deleted_time: 1732118392447
+end_time: 1732049483759
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: aeed06f7bdbd4d9b8e5ac5b62dbd2acf
+run_name: awesome-sloth-649
+run_uuid: aeed06f7bdbd4d9b8e5ac5b62dbd2acf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049482705
+status: 3
+tags: []
+user_id: marialaustsen

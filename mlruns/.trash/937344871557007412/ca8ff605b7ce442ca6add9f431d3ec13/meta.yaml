@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/ca8ff605b7ce442ca6add9f431d3ec13/artifacts
+deleted_time: 1732118386435
+end_time: 1732042955491
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: ca8ff605b7ce442ca6add9f431d3ec13
+run_name: likeable-fowl-261
+run_uuid: ca8ff605b7ce442ca6add9f431d3ec13
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732042953121
+status: 3
+tags: []
+user_id: marialaustsen

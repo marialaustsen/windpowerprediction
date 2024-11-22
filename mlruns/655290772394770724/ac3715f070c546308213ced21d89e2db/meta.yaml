@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ac3715f070c546308213ced21d89e2db/artifacts
+end_time: 1732120138941
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ac3715f070c546308213ced21d89e2db
+run_name: calm-squid-710
+run_uuid: ac3715f070c546308213ced21d89e2db
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120098655
+status: 3
+tags: []
+user_id: marialaustsen

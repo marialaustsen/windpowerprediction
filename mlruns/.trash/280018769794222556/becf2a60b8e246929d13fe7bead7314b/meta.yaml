@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/becf2a60b8e246929d13fe7bead7314b/artifacts
+deleted_time: 1732118389083
+end_time: 1732049480662
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: becf2a60b8e246929d13fe7bead7314b
+run_name: polite-mink-435
+run_uuid: becf2a60b8e246929d13fe7bead7314b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049439961
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/581b8768a7de4de7b9b6344adef17581/artifacts
+deleted_time: 1732118392447
+end_time: 1732045212377
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 581b8768a7de4de7b9b6344adef17581
+run_name: handsome-ox-945
+run_uuid: 581b8768a7de4de7b9b6344adef17581
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045211307
+status: 3
+tags: []
+user_id: marialaustsen

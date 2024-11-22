@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/de24d104c3c3453d9b212954cb66bc5c/artifacts
+deleted_time: 1732118389083
+end_time: 1732041410455
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: de24d104c3c3453d9b212954cb66bc5c
+run_name: carefree-toad-911
+run_uuid: de24d104c3c3453d9b212954cb66bc5c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041370051
+status: 3
+tags: []
+user_id: marialaustsen

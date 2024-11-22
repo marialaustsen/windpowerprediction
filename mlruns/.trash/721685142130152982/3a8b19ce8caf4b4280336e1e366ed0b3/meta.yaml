@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/3a8b19ce8caf4b4280336e1e366ed0b3/artifacts
+deleted_time: 1732118377864
+end_time: 1732050729800
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: 3a8b19ce8caf4b4280336e1e366ed0b3
+run_name: shivering-stork-460
+run_uuid: 3a8b19ce8caf4b4280336e1e366ed0b3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050727997
+status: 3
+tags: []
+user_id: marialaustsen

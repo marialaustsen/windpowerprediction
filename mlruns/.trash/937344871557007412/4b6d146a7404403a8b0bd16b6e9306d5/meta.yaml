@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/4b6d146a7404403a8b0bd16b6e9306d5/artifacts
+deleted_time: 1732118386435
+end_time: 1732048355089
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 4b6d146a7404403a8b0bd16b6e9306d5
+run_name: handsome-finch-717
+run_uuid: 4b6d146a7404403a8b0bd16b6e9306d5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048352900
+status: 3
+tags: []
+user_id: marialaustsen

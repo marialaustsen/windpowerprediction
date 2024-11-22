@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/397cd185d7f44864b8535977ca8b4f86/artifacts
+end_time: 1732121316881
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 397cd185d7f44864b8535977ca8b4f86
+run_name: auspicious-mare-421
+run_uuid: 397cd185d7f44864b8535977ca8b4f86
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121314725
+status: 3
+tags: []
+user_id: marialaustsen

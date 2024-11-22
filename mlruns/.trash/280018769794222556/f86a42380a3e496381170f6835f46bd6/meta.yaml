@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/f86a42380a3e496381170f6835f46bd6/artifacts
+deleted_time: 1732118389083
+end_time: 1732049480662
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: f86a42380a3e496381170f6835f46bd6
+run_name: sincere-rook-561
+run_uuid: f86a42380a3e496381170f6835f46bd6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049439961
+status: 3
+tags: []
+user_id: marialaustsen

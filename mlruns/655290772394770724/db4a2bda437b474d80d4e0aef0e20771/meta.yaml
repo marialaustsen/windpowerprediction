@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/db4a2bda437b474d80d4e0aef0e20771/artifacts
+end_time: 1732122538592
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: db4a2bda437b474d80d4e0aef0e20771
+run_name: valuable-turtle-708
+run_uuid: db4a2bda437b474d80d4e0aef0e20771
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122536369
+status: 3
+tags: []
+user_id: marialaustsen

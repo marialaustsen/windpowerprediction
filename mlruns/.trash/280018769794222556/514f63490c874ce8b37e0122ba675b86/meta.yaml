@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/514f63490c874ce8b37e0122ba675b86/artifacts
+deleted_time: 1732118389083
+end_time: 1732048966492
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 514f63490c874ce8b37e0122ba675b86
+run_name: calm-steed-347
+run_uuid: 514f63490c874ce8b37e0122ba675b86
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048926161
+status: 3
+tags: []
+user_id: marialaustsen

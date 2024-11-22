@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/63f7a45c229b4bf7aa2fa20c1478d348/artifacts
+deleted_time: 1732118386435
+end_time: 1732047577787
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 63f7a45c229b4bf7aa2fa20c1478d348
+run_name: thundering-penguin-0
+run_uuid: 63f7a45c229b4bf7aa2fa20c1478d348
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047575563
+status: 3
+tags: []
+user_id: marialaustsen

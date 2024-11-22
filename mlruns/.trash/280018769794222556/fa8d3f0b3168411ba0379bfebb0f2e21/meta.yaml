@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/fa8d3f0b3168411ba0379bfebb0f2e21/artifacts
+deleted_time: 1732118389083
+end_time: 1732041410455
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: fa8d3f0b3168411ba0379bfebb0f2e21
+run_name: suave-doe-307
+run_uuid: fa8d3f0b3168411ba0379bfebb0f2e21
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041370051
+status: 3
+tags: []
+user_id: marialaustsen

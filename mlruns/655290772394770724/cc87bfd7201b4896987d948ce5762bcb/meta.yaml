@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/cc87bfd7201b4896987d948ce5762bcb/artifacts
+end_time: 1732120568189
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: cc87bfd7201b4896987d948ce5762bcb
+run_name: placid-midge-865
+run_uuid: cc87bfd7201b4896987d948ce5762bcb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120565897
+status: 3
+tags: []
+user_id: marialaustsen

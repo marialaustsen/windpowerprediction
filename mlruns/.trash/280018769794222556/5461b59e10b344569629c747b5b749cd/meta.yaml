@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/5461b59e10b344569629c747b5b749cd/artifacts
+deleted_time: 1732118389083
+end_time: 1732049128944
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 5461b59e10b344569629c747b5b749cd
+run_name: adaptable-crane-979
+run_uuid: 5461b59e10b344569629c747b5b749cd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049088487
+status: 3
+tags: []
+user_id: marialaustsen

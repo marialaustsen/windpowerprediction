@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/f11e755b6830401ebdbbd2fb16e3f602/artifacts
+end_time: 1732212871985
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: f11e755b6830401ebdbbd2fb16e3f602
+run_name: placid-trout-268
+run_uuid: f11e755b6830401ebdbbd2fb16e3f602
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212869849
+status: 3
+tags: []
+user_id: marialaustsen

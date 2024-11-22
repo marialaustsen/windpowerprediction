@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/3f5f20e95f854dfaa919c3352fff1f94/artifacts
+end_time: 1732212984163
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 3f5f20e95f854dfaa919c3352fff1f94
+run_name: fearless-ray-336
+run_uuid: 3f5f20e95f854dfaa919c3352fff1f94
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212981985
+status: 3
+tags: []
+user_id: marialaustsen

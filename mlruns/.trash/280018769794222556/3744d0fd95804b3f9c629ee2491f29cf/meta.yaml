@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/3744d0fd95804b3f9c629ee2491f29cf/artifacts
+deleted_time: 1732118389083
+end_time: 1732042941177
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 3744d0fd95804b3f9c629ee2491f29cf
+run_name: skittish-panda-728
+run_uuid: 3744d0fd95804b3f9c629ee2491f29cf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732042901009
+status: 3
+tags: []
+user_id: marialaustsen

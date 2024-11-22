@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/d0a147ad7bc44aa8b51dc81a88e63a67/artifacts
+deleted_time: 1732118386435
+end_time: 1732045219008
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: d0a147ad7bc44aa8b51dc81a88e63a67
+run_name: suave-smelt-706
+run_uuid: d0a147ad7bc44aa8b51dc81a88e63a67
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045216812
+status: 3
+tags: []
+user_id: marialaustsen

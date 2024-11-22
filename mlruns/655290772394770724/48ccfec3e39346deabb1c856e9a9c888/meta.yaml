@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/48ccfec3e39346deabb1c856e9a9c888/artifacts
+end_time: 1732122582574
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 48ccfec3e39346deabb1c856e9a9c888
+run_name: merciful-foal-347
+run_uuid: 48ccfec3e39346deabb1c856e9a9c888
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122542765
+status: 3
+tags: []
+user_id: marialaustsen

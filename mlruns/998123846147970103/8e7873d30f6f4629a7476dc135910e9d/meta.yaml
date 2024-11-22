@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/8e7873d30f6f4629a7476dc135910e9d/artifacts
+end_time: 1732122589634
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 8e7873d30f6f4629a7476dc135910e9d
+run_name: illustrious-mole-913
+run_uuid: 8e7873d30f6f4629a7476dc135910e9d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122588624
+status: 3
+tags: []
+user_id: marialaustsen

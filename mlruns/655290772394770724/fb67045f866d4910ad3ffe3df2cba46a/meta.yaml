@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/fb67045f866d4910ad3ffe3df2cba46a/artifacts
+end_time: 1732120094611
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: fb67045f866d4910ad3ffe3df2cba46a
+run_name: bedecked-tern-65
+run_uuid: fb67045f866d4910ad3ffe3df2cba46a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120092398
+status: 3
+tags: []
+user_id: marialaustsen

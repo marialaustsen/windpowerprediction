@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/e36414d5072f4457a81002809edb93cd/artifacts
+deleted_time: 1732118377864
+end_time: 1732048922949
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: e36414d5072f4457a81002809edb93cd
+run_name: Experiment_LinearRegression
+run_uuid: e36414d5072f4457a81002809edb93cd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048919916
+status: 3
+tags: []
+user_id: marialaustsen

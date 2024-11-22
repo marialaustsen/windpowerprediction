@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/9aa3d0d8c16547649af6733597d3d0df/artifacts
+end_time: 1732206213845
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 9aa3d0d8c16547649af6733597d3d0df
+run_name: defiant-gnat-78
+run_uuid: 9aa3d0d8c16547649af6733597d3d0df
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206174190
+status: 3
+tags: []
+user_id: marialaustsen

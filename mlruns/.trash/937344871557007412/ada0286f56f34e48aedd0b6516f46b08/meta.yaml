@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/ada0286f56f34e48aedd0b6516f46b08/artifacts
+deleted_time: 1732118386435
+end_time: 1732041316919
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: ada0286f56f34e48aedd0b6516f46b08
+run_name: tasteful-whale-188
+run_uuid: ada0286f56f34e48aedd0b6516f46b08
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041314783
+status: 3
+tags: []
+user_id: marialaustsen

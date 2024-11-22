@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/dee350162046460e96975316f54ce9d5/artifacts
+deleted_time: 1732118392447
+end_time: 1731950023636
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: dee350162046460e96975316f54ce9d5
+run_name: upbeat-shrimp-719
+run_uuid: dee350162046460e96975316f54ce9d5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731950021837
+status: 3
+tags: []
+user_id: marialaustsen

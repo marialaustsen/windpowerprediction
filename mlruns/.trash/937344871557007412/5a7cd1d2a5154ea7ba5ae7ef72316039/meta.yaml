@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/5a7cd1d2a5154ea7ba5ae7ef72316039/artifacts
+deleted_time: 1732118386435
+end_time: 1732011312537
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 5a7cd1d2a5154ea7ba5ae7ef72316039
+run_name: youthful-donkey-711
+run_uuid: 5a7cd1d2a5154ea7ba5ae7ef72316039
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011310346
+status: 3
+tags: []
+user_id: marialaustsen

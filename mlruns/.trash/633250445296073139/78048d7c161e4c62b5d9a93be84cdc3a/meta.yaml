@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/78048d7c161e4c62b5d9a93be84cdc3a/artifacts
+deleted_time: 1732118392447
+end_time: 1732027518114
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 78048d7c161e4c62b5d9a93be84cdc3a
+run_name: amusing-grouse-133
+run_uuid: 78048d7c161e4c62b5d9a93be84cdc3a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027517096
+status: 3
+tags: []
+user_id: marialaustsen

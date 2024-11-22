@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/5ed61894fda141cd8311b4eaae472e41/artifacts
+deleted_time: 1732118389083
+end_time: 1732050610375
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 5ed61894fda141cd8311b4eaae472e41
+run_name: languid-dog-380
+run_uuid: 5ed61894fda141cd8311b4eaae472e41
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050569401
+status: 3
+tags: []
+user_id: marialaustsen

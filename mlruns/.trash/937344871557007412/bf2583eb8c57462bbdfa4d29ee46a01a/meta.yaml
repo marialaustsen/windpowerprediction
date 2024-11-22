@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/bf2583eb8c57462bbdfa4d29ee46a01a/artifacts
+deleted_time: 1732118386435
+end_time: 1732050732984
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: bf2583eb8c57462bbdfa4d29ee46a01a
+run_name: mysterious-sloth-293
+run_uuid: bf2583eb8c57462bbdfa4d29ee46a01a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050730749
+status: 3
+tags: []
+user_id: marialaustsen

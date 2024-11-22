@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/f2be7b7fa58d47418cbc571d7424e393/artifacts
+end_time: 1732122582574
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: f2be7b7fa58d47418cbc571d7424e393
+run_name: skittish-skunk-874
+run_uuid: f2be7b7fa58d47418cbc571d7424e393
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122542765
+status: 3
+tags: []
+user_id: marialaustsen

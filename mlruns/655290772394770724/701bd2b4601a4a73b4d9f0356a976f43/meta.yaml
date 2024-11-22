@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/701bd2b4601a4a73b4d9f0356a976f43/artifacts
+end_time: 1732206105231
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 701bd2b4601a4a73b4d9f0356a976f43
+run_name: enchanting-tern-426
+run_uuid: 701bd2b4601a4a73b4d9f0356a976f43
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206065626
+status: 3
+tags: []
+user_id: marialaustsen

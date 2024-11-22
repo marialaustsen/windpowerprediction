@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/cda500af11e24ae8829c9724cc290d64/artifacts
+deleted_time: 1732118389083
+end_time: 1732051666433
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: cda500af11e24ae8829c9724cc290d64
+run_name: legendary-tern-890
+run_uuid: cda500af11e24ae8829c9724cc290d64
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051626919
+status: 3
+tags: []
+user_id: marialaustsen

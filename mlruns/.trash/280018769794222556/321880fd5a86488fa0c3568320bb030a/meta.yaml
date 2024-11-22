@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/321880fd5a86488fa0c3568320bb030a/artifacts
+deleted_time: 1732118389083
+end_time: 1731967660994
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 321880fd5a86488fa0c3568320bb030a
+run_name: mysterious-seal-344
+run_uuid: 321880fd5a86488fa0c3568320bb030a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731967621320
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/b09bcc7ec6df408f91a30f9a542b1527/artifacts
+deleted_time: 1732118377864
+end_time: 1732041365927
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: b09bcc7ec6df408f91a30f9a542b1527
+run_name: spiffy-seal-1000
+run_uuid: b09bcc7ec6df408f91a30f9a542b1527
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041364156
+status: 3
+tags: []
+user_id: marialaustsen

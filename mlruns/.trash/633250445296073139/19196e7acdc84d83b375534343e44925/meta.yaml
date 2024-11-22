@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/19196e7acdc84d83b375534343e44925/artifacts
+deleted_time: 1732118392447
+end_time: 1732041114938
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 19196e7acdc84d83b375534343e44925
+run_name: defiant-bird-23
+run_uuid: 19196e7acdc84d83b375534343e44925
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041113945
+status: 3
+tags: []
+user_id: marialaustsen

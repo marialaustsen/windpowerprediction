@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/b0df01d4b96940d6ab4b4ecb812a1869/artifacts
+end_time: 1732119974034
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: b0df01d4b96940d6ab4b4ecb812a1869
+run_name: languid-grouse-399
+run_uuid: b0df01d4b96940d6ab4b4ecb812a1869
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119971857
+status: 3
+tags: []
+user_id: marialaustsen

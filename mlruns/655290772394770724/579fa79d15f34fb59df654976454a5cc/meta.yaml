@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/579fa79d15f34fb59df654976454a5cc/artifacts
+end_time: 1732120138941
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 579fa79d15f34fb59df654976454a5cc
+run_name: righteous-panda-938
+run_uuid: 579fa79d15f34fb59df654976454a5cc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120098655
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/be136649ded24b349182a0d4297f2da7/artifacts
+deleted_time: 1732118386435
+end_time: 1732011140673
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: be136649ded24b349182a0d4297f2da7
+run_name: gaudy-penguin-422
+run_uuid: be136649ded24b349182a0d4297f2da7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011138521
+status: 3
+tags: []
+user_id: marialaustsen

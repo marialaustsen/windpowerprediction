@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/12a97e852aa948f08f2607a393ec87ae/artifacts
+deleted_time: 1732118389083
+end_time: 1732027510933
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 12a97e852aa948f08f2607a393ec87ae
+run_name: victorious-cod-811
+run_uuid: 12a97e852aa948f08f2607a393ec87ae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027471647
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/f00dae982e33491bb9e3b4e235d2f214/artifacts
+deleted_time: 1732118389083
+end_time: 1732042941177
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: f00dae982e33491bb9e3b4e235d2f214
+run_name: amusing-shark-832
+run_uuid: f00dae982e33491bb9e3b4e235d2f214
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732042901009
+status: 3
+tags: []
+user_id: marialaustsen

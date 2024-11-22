@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/c11409bb1e8748479ec8187bc04393ae/artifacts
+end_time: 1732207930928
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: c11409bb1e8748479ec8187bc04393ae
+run_name: omniscient-moth-548
+run_uuid: c11409bb1e8748479ec8187bc04393ae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732207929908
+status: 3
+tags: []
+user_id: marialaustsen

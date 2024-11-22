@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/607e4ee1fc784171b32ddf0c572c1f59/artifacts
+end_time: 1732212875077
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 607e4ee1fc784171b32ddf0c572c1f59
+run_name: brawny-donkey-20
+run_uuid: 607e4ee1fc784171b32ddf0c572c1f59
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212872957
+status: 3
+tags: []
+user_id: marialaustsen

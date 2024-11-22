@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/1e8a806583444fc99c550ec26c693b0a/artifacts
+end_time: 1732207923770
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 1e8a806583444fc99c550ec26c693b0a
+run_name: mercurial-boar-820
+run_uuid: 1e8a806583444fc99c550ec26c693b0a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732207884639
+status: 3
+tags: []
+user_id: marialaustsen

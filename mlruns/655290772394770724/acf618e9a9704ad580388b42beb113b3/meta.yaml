@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/acf618e9a9704ad580388b42beb113b3/artifacts
+end_time: 1732122541760
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: acf618e9a9704ad580388b42beb113b3
+run_name: victorious-vole-326
+run_uuid: acf618e9a9704ad580388b42beb113b3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122539564
+status: 3
+tags: []
+user_id: marialaustsen

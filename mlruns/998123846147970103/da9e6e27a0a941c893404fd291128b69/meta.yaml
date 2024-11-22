@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/da9e6e27a0a941c893404fd291128b69/artifacts
+end_time: 1732120141971
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: da9e6e27a0a941c893404fd291128b69
+run_name: indecisive-goose-946
+run_uuid: da9e6e27a0a941c893404fd291128b69
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120140955
+status: 3
+tags: []
+user_id: marialaustsen

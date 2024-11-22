@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/17cfae80f48b49058d44a1fe3091b523/artifacts
+deleted_time: 1732118392447
+end_time: 1732041361593
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 17cfae80f48b49058d44a1fe3091b523
+run_name: colorful-seal-831
+run_uuid: 17cfae80f48b49058d44a1fe3091b523
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732041360609
+status: 3
+tags: []
+user_id: marialaustsen

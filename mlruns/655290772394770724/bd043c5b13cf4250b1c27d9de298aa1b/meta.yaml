@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/bd043c5b13cf4250b1c27d9de298aa1b/artifacts
+end_time: 1732206602574
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: bd043c5b13cf4250b1c27d9de298aa1b
+run_name: angry-squirrel-442
+run_uuid: bd043c5b13cf4250b1c27d9de298aa1b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206600447
+status: 3
+tags: []
+user_id: marialaustsen

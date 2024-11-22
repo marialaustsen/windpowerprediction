@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/82ace995dfde445fb53ccd6b27e9d154/artifacts
+end_time: 1732122585504
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 82ace995dfde445fb53ccd6b27e9d154
+run_name: amusing-vole-807
+run_uuid: 82ace995dfde445fb53ccd6b27e9d154
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122584546
+status: 3
+tags: []
+user_id: marialaustsen

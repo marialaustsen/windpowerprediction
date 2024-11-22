@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ae03e592ba3c4ecb937904d47b188e7e/artifacts
+end_time: 1732206173122
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ae03e592ba3c4ecb937904d47b188e7e
+run_name: orderly-snake-334
+run_uuid: ae03e592ba3c4ecb937904d47b188e7e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206170912
+status: 3
+tags: []
+user_id: marialaustsen

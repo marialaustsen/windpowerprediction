@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1732041358558
+current_stage: None
+description: ''
+last_updated_timestamp: 1732041358558
+name: Best_Power_Prediction_Model
+run_id: c3d02b4c053f4d75b24d1358b0d3d224
+run_link: ''
+source: mlflow-artifacts:/633250445296073139/c3d02b4c053f4d75b24d1358b0d3d224/artifacts/model
+status: READY
+status_message: null
+storage_location: mlflow-artifacts:/633250445296073139/c3d02b4c053f4d75b24d1358b0d3d224/artifacts/model
+user_id: null
+version: 23

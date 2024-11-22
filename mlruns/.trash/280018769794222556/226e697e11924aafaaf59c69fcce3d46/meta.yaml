@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/226e697e11924aafaaf59c69fcce3d46/artifacts
+deleted_time: 1732118389083
+end_time: 1732045261947
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 226e697e11924aafaaf59c69fcce3d46
+run_name: bouncy-pug-890
+run_uuid: 226e697e11924aafaaf59c69fcce3d46
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045219999
+status: 3
+tags: []
+user_id: marialaustsen

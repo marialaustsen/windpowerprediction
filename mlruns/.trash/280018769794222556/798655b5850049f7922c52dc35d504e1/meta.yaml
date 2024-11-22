@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/798655b5850049f7922c52dc35d504e1/artifacts
+deleted_time: 1732118389083
+end_time: 1731949611577
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 798655b5850049f7922c52dc35d504e1
+run_name: rumbling-ant-982
+run_uuid: 798655b5850049f7922c52dc35d504e1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731949572224
+status: 3
+tags: []
+user_id: marialaustsen

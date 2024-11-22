@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/35ed4c474dc14000ba476959e40cbbb1/artifacts
+end_time: 1732122438077
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 35ed4c474dc14000ba476959e40cbbb1
+run_name: sedate-fish-44
+run_uuid: 35ed4c474dc14000ba476959e40cbbb1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122435898
+status: 3
+tags: []
+user_id: marialaustsen

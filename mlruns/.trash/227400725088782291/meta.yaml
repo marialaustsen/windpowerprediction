@@ -1,0 +1,7 @@
+artifact_location: mlflow-artifacts:/227400725088782291
+creation_time: 1732118312410
+experiment_id: '227400725088782291'
+last_update_time: 1732118401008
+lifecycle_stage: deleted
+name: Model_Comparison
+tags: {}

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/6dbac20ae85a41878b0e364c99b0a165/artifacts
+end_time: 1732120620348
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 6dbac20ae85a41878b0e364c99b0a165
+run_name: sincere-pig-593
+run_uuid: 6dbac20ae85a41878b0e364c99b0a165
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120619157
+status: 3
+tags: []
+user_id: marialaustsen

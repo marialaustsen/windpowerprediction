@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/4f699a29041141e89971c29983a01e90/artifacts
+end_time: 1732207926734
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 4f699a29041141e89971c29983a01e90
+run_name: fun-robin-915
+run_uuid: 4f699a29041141e89971c29983a01e90
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732207925770
+status: 3
+tags: []
+user_id: marialaustsen

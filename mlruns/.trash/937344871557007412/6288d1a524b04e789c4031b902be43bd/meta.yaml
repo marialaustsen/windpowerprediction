@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/6288d1a524b04e789c4031b902be43bd/artifacts
+deleted_time: 1732118386435
+end_time: 1732045219008
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 6288d1a524b04e789c4031b902be43bd
+run_name: angry-ant-9
+run_uuid: 6288d1a524b04e789c4031b902be43bd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045216812
+status: 3
+tags: []
+user_id: marialaustsen

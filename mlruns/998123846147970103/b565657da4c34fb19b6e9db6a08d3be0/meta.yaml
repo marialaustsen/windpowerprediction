@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/b565657da4c34fb19b6e9db6a08d3be0/artifacts
+end_time: 1732121224143
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: b565657da4c34fb19b6e9db6a08d3be0
+run_name: rebellious-chimp-38
+run_uuid: b565657da4c34fb19b6e9db6a08d3be0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121222963
+status: 3
+tags: []
+user_id: marialaustsen

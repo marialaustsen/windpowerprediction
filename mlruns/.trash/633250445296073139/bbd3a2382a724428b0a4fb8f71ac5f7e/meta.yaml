@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/bbd3a2382a724428b0a4fb8f71ac5f7e/artifacts
+deleted_time: 1732118392447
+end_time: 1732046323446
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: bbd3a2382a724428b0a4fb8f71ac5f7e
+run_name: mercurial-ram-176
+run_uuid: bbd3a2382a724428b0a4fb8f71ac5f7e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046322423
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/b7aad26ee2ca4a79badc84764a8ed22b/artifacts
+end_time: 1732120568189
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: b7aad26ee2ca4a79badc84764a8ed22b
+run_name: calm-stork-798
+run_uuid: b7aad26ee2ca4a79badc84764a8ed22b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120565897
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/d32b63794bcf4f37be6827734e00a36b/artifacts
+deleted_time: 1732118377864
+end_time: 1732011191142
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: d32b63794bcf4f37be6827734e00a36b
+run_name: wise-wren-504
+run_uuid: d32b63794bcf4f37be6827734e00a36b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011189345
+status: 3
+tags: []
+user_id: marialaustsen

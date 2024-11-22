@@ -1,0 +1,7 @@
+artifact_location: mlflow-artifacts:/721685142130152982
+creation_time: 1731945713370
+experiment_id: '721685142130152982'
+last_update_time: 1732118377864
+lifecycle_stage: deleted
+name: LinearRegression
+tags: {}

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ef129f5259e64bf3aa47d34f91b6a70c/artifacts
+end_time: 1732120017417
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ef129f5259e64bf3aa47d34f91b6a70c
+run_name: nervous-sheep-321
+run_uuid: ef129f5259e64bf3aa47d34f91b6a70c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119978072
+status: 3
+tags: []
+user_id: marialaustsen

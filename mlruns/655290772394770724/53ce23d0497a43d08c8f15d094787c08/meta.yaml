@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/53ce23d0497a43d08c8f15d094787c08/artifacts
+end_time: 1732122481921
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 53ce23d0497a43d08c8f15d094787c08
+run_name: secretive-quail-55
+run_uuid: 53ce23d0497a43d08c8f15d094787c08
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122442226
+status: 3
+tags: []
+user_id: marialaustsen

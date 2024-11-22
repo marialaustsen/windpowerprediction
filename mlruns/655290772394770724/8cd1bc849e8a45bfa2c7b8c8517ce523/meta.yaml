@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/8cd1bc849e8a45bfa2c7b8c8517ce523/artifacts
+end_time: 1732121316881
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 8cd1bc849e8a45bfa2c7b8c8517ce523
+run_name: mercurial-crane-331
+run_uuid: 8cd1bc849e8a45bfa2c7b8c8517ce523
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121314725
+status: 3
+tags: []
+user_id: marialaustsen

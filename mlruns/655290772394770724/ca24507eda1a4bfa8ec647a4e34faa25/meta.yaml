@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ca24507eda1a4bfa8ec647a4e34faa25/artifacts
+end_time: 1732213024597
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ca24507eda1a4bfa8ec647a4e34faa25
+run_name: righteous-fly-110
+run_uuid: ca24507eda1a4bfa8ec647a4e34faa25
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212985153
+status: 3
+tags: []
+user_id: marialaustsen

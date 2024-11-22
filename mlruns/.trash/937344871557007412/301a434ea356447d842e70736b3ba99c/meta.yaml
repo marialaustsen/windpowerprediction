@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/301a434ea356447d842e70736b3ba99c/artifacts
+deleted_time: 1732118386435
+end_time: 1732047162549
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 301a434ea356447d842e70736b3ba99c
+run_name: puzzled-bee-641
+run_uuid: 301a434ea356447d842e70736b3ba99c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047160397
+status: 3
+tags: []
+user_id: marialaustsen

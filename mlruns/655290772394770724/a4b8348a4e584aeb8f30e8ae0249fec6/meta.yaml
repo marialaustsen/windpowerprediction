@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/a4b8348a4e584aeb8f30e8ae0249fec6/artifacts
+end_time: 1732121175633
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: a4b8348a4e584aeb8f30e8ae0249fec6
+run_name: big-eel-295
+run_uuid: a4b8348a4e584aeb8f30e8ae0249fec6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121173477
+status: 3
+tags: []
+user_id: marialaustsen

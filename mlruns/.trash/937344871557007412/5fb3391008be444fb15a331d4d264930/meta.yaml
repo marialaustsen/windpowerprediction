@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/5fb3391008be444fb15a331d4d264930/artifacts
+deleted_time: 1732118386435
+end_time: 1732045219008
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 5fb3391008be444fb15a331d4d264930
+run_name: delicate-donkey-827
+run_uuid: 5fb3391008be444fb15a331d4d264930
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045216812
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/c9d7699a32874ee1bba795b03496d47f/artifacts
+deleted_time: 1732118389083
+end_time: 1732027565039
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: c9d7699a32874ee1bba795b03496d47f
+run_name: big-horse-357
+run_uuid: c9d7699a32874ee1bba795b03496d47f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732027524462
+status: 3
+tags: []
+user_id: marialaustsen

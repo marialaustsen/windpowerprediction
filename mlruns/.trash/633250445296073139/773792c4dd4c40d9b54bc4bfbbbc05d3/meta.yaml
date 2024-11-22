@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/773792c4dd4c40d9b54bc4bfbbbc05d3/artifacts
+deleted_time: 1732118392447
+end_time: 1732046326715
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 773792c4dd4c40d9b54bc4bfbbbc05d3
+run_name: resilient-ox-509
+run_uuid: 773792c4dd4c40d9b54bc4bfbbbc05d3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046325658
+status: 3
+tags: []
+user_id: marialaustsen

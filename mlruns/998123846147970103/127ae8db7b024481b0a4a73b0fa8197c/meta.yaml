@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/127ae8db7b024481b0a4a73b0fa8197c/artifacts
+end_time: 1732122587539
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 127ae8db7b024481b0a4a73b0fa8197c
+run_name: popular-lynx-494
+run_uuid: 127ae8db7b024481b0a4a73b0fa8197c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122586562
+status: 3
+tags: []
+user_id: marialaustsen

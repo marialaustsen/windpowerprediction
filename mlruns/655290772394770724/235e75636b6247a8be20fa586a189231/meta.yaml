@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/235e75636b6247a8be20fa586a189231/artifacts
+end_time: 1732212871985
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 235e75636b6247a8be20fa586a189231
+run_name: luminous-hound-189
+run_uuid: 235e75636b6247a8be20fa586a189231
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732212869849
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/5e8bc8370df9453ca33c7a25cdffea8a/artifacts
+deleted_time: 1732118389083
+end_time: 1732047202603
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 5e8bc8370df9453ca33c7a25cdffea8a
+run_name: funny-shrike-671
+run_uuid: 5e8bc8370df9453ca33c7a25cdffea8a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047163570
+status: 3
+tags: []
+user_id: marialaustsen

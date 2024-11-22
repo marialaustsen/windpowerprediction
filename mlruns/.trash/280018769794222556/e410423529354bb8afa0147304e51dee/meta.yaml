@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/e410423529354bb8afa0147304e51dee/artifacts
+deleted_time: 1732118389083
+end_time: 1731946388376
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: e410423529354bb8afa0147304e51dee
+run_name: colorful-sponge-416
+run_uuid: e410423529354bb8afa0147304e51dee
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731946347237
+status: 3
+tags: []
+user_id: marialaustsen

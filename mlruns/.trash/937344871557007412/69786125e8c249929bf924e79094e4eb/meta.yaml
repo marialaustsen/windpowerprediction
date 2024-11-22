@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/69786125e8c249929bf924e79094e4eb/artifacts
+deleted_time: 1732118386435
+end_time: 1732051333593
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 69786125e8c249929bf924e79094e4eb
+run_name: mysterious-bear-146
+run_uuid: 69786125e8c249929bf924e79094e4eb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051331387
+status: 3
+tags: []
+user_id: marialaustsen

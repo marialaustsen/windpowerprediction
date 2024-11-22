@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/0113e7eee80d4256913771df872be152/artifacts
+end_time: 1732120017417
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 0113e7eee80d4256913771df872be152
+run_name: invincible-shoat-122
+run_uuid: 0113e7eee80d4256913771df872be152
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119978072
+status: 3
+tags: []
+user_id: marialaustsen

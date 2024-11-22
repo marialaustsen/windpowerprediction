@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/a692656ad2544fa7893f3cce33887258/artifacts
+deleted_time: 1732118377864
+end_time: 1732047159463
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: a692656ad2544fa7893f3cce33887258
+run_name: useful-goose-176
+run_uuid: a692656ad2544fa7893f3cce33887258
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047157363
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/d56b7e72dcb446608c571195ecabe69e/artifacts
+deleted_time: 1732118386435
+end_time: 1732034844884
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: d56b7e72dcb446608c571195ecabe69e
+run_name: hilarious-wolf-546
+run_uuid: d56b7e72dcb446608c571195ecabe69e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732034842732
+status: 3
+tags: []
+user_id: marialaustsen

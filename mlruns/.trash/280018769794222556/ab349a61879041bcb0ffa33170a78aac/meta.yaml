@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/ab349a61879041bcb0ffa33170a78aac/artifacts
+deleted_time: 1732118389083
+end_time: 1732045206124
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: ab349a61879041bcb0ffa33170a78aac
+run_name: smiling-snipe-481
+run_uuid: ab349a61879041bcb0ffa33170a78aac
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045166662
+status: 3
+tags: []
+user_id: marialaustsen

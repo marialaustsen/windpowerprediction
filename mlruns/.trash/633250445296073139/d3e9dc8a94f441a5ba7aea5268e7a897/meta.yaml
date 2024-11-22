@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/d3e9dc8a94f441a5ba7aea5268e7a897/artifacts
+deleted_time: 1732118392447
+end_time: 1732049382007
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: d3e9dc8a94f441a5ba7aea5268e7a897
+run_name: intelligent-zebra-65
+run_uuid: d3e9dc8a94f441a5ba7aea5268e7a897
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049380912
+status: 3
+tags: []
+user_id: marialaustsen

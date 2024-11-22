@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/8b173c2e7f654a5591e4ffc34e323286/artifacts
+end_time: 1732206213845
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 8b173c2e7f654a5591e4ffc34e323286
+run_name: debonair-worm-919
+run_uuid: 8b173c2e7f654a5591e4ffc34e323286
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206174190
+status: 3
+tags: []
+user_id: marialaustsen

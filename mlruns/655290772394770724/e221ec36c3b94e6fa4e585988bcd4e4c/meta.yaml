@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/e221ec36c3b94e6fa4e585988bcd4e4c/artifacts
+end_time: 1732121357466
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: e221ec36c3b94e6fa4e585988bcd4e4c
+run_name: unruly-turtle-859
+run_uuid: e221ec36c3b94e6fa4e585988bcd4e4c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121317838
+status: 3
+tags: []
+user_id: marialaustsen

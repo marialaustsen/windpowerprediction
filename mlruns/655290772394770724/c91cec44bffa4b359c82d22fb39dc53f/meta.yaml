@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/c91cec44bffa4b359c82d22fb39dc53f/artifacts
+end_time: 1732122481921
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: c91cec44bffa4b359c82d22fb39dc53f
+run_name: grandiose-hawk-31
+run_uuid: c91cec44bffa4b359c82d22fb39dc53f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122442226
+status: 3
+tags: []
+user_id: marialaustsen

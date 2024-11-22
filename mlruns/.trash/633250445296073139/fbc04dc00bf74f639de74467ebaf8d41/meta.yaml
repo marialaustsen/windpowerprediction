@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/fbc04dc00bf74f639de74467ebaf8d41/artifacts
+deleted_time: 1732118392447
+end_time: 1732048849317
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: fbc04dc00bf74f639de74467ebaf8d41
+run_name: unleashed-fox-496
+run_uuid: fbc04dc00bf74f639de74467ebaf8d41
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048848267
+status: 3
+tags: []
+user_id: marialaustsen

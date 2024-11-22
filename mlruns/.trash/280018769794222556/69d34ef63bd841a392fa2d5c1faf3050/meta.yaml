@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/69d34ef63bd841a392fa2d5c1faf3050/artifacts
+deleted_time: 1732118389083
+end_time: 1732045261947
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 69d34ef63bd841a392fa2d5c1faf3050
+run_name: fearless-rook-394
+run_uuid: 69d34ef63bd841a392fa2d5c1faf3050
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732045219999
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/9626f5cbe5ba47ee9d83f8d28fc7e179/artifacts
+deleted_time: 1732118386435
+end_time: 1732049333654
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 9626f5cbe5ba47ee9d83f8d28fc7e179
+run_name: peaceful-crab-178
+run_uuid: 9626f5cbe5ba47ee9d83f8d28fc7e179
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732049331502
+status: 3
+tags: []
+user_id: marialaustsen

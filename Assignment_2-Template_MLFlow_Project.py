@@ -13,6 +13,7 @@ from pandas.plotting import scatter_matrix
 # This are for example purposes. You may discard them if you don't use them.
 import matplotlib.pyplot as plt
 import seaborn as sns
+from sklearn.feature_selection import SelectKBest, f_regression
 from sklearn.base import BaseEstimator, TransformerMixin, clone
 from sklearn.preprocessing import StandardScaler, FunctionTransformer
 from sklearn.dummy import DummyRegressor
@@ -41,6 +42,8 @@ create an instance of the InfluxDB Client, that will allow us to query the neede
 
 """
 
+####### Data Retrieval: Connects to an InfluxDB database to retrieve historical power generation data and weather forecasts. #######
+
 # Set the needed parameters to connect to the database
 ### THIS SHOULD NOT BE CHANGED ###
 settings = {
@@ -66,11 +69,6 @@ def set_to_dataframe(resulting_set):
 
     return df
 
-# Do not use below line once you have created a MLproject, since it will probably throw an error. This is because below line tries to create a new experiment.
-# mlflow.set_experiment("<ITU Username> - <Descriptive experiment name>")
-# When you have an MLproject, you should define name using the command in a terminal:
-# mlflow run <folder> --experiment-name <experiment_name>
-
 days = 180 # -> You can change this to get any other range of days
 
 ### YOU DON'T NEED TO CHANGE ANYTHING HERE ###
@@ -86,6 +84,7 @@ wind_set  = client.query(
 power_df = set_to_dataframe(power_set)
 wind_df = set_to_dataframe(wind_set)
 
+####### Data Preprocessing: Processes and cleans the data, handling missing values and encoding categorical variables. #######
 
 # Define the data preprocessor
 class CombinedDataPreprocessor(BaseEstimator, TransformerMixin):
@@ -144,7 +143,7 @@ X_processed = data_preprocessor.transform(wind_df)
 print(wind_df.head())
 
 # Process the power data
-y_resample = power_df.resample('h').sum()["Total"]  # Process target separately
+y_resample = power_df.resample('h').mean()["Total"]  # Process target separately
 
 # Step 1: Identify the common time index
 common_index = X_processed.index.intersection(y_resample.index)
@@ -184,29 +183,34 @@ models_with_params = [
     {
         "name": "LinearRegression",
         "estimator": LinearRegression(),
-        "param_grid": {}
+        "param_grid" : {
+            'feature_selection__k': [1, 2, 3],  # Set k to values <= n_features
+        }
     },
     {
         "name": "DecisionTreeRegressor",
         "estimator": DecisionTreeRegressor(),
         "param_grid": {
-            "DecisionTreeRegressor__max_depth": [3, 5, 7, 10],
-            "DecisionTreeRegressor__min_samples_split": [2, 5, 10],
-            "DecisionTreeRegressor__min_samples_leaf": [1, 2, 4]
+            "model__max_depth": [3, 5, 7, 9, 11],
+            "model__min_samples_split": [2, 5, 10],
+            "model__min_samples_leaf": [1, 2, 4]
         }
     },
     {
         "name": "RandomForestRegressor",
         "estimator": RandomForestRegressor(),
         "param_grid": {
-            "RandomForestRegressor__max_depth": [3, 5, 7, 9, 11],
-            "RandomForestRegressor__n_estimators": [50, 100, 150, 200],
-            "RandomForestRegressor__min_samples_split": [2, 5, 10, 20]
+            "model__max_depth": [3, 5, 7, 9, 11],
+            "model__n_estimators": [50, 100, 150, 200],
+            "model__min_samples_split": [2, 5, 10, 20]
         }
     }
 ]
 
-# Model_experimentation function
+####### Model Training and Selection: Trains multiple regression models using cross-validation in grid search and selects the best model based on performance metrics. #######
+
+
+# Model_experimentation function with feature importance analysis
 def model_experimentation(models_with_params, X_train, y_train):
     mlflow.sklearn.autolog()
     all_results = []
@@ -218,12 +222,16 @@ def model_experimentation(models_with_params, X_train, y_train):
     #tscv = TimeSeriesSplit(n_splits=5)
     
     for m in models_with_params:
-        pipeline = Pipeline([
-            ("scaler", StandardScaler()),
-            (m["name"], m["estimator"])
-        ])
+        steps = []
+        if m["name"] == "LinearRegression":
+            steps.append(("scaler", StandardScaler()))
+            steps.append(("feature_selection", SelectKBest(score_func=f_regression, k=3)))
+        steps.append(("model", m["estimator"]))
+        pipeline = Pipeline(steps)
 
-        mlflow.set_experiment(m["name"])
+
+        #mlflow.set_experiment(m["name"])
+        mlflow.set_experiment("All_Models_Comparison")
 
         with mlflow.start_run(run_name=f"Experiment_{m['name']}"):
             param_grid = m.get("param_grid", {})
@@ -242,6 +250,42 @@ def model_experimentation(models_with_params, X_train, y_train):
             mlflow.log_metric("Best_Score_MAE", best_score)
             mlflow.sklearn.log_model(best_model, artifact_path="model")
 
+            # Feature importance analysis
+            model_estimator = best_model.named_steps['model']
+            importances = None
+            feature_names = X_train.columns  # Initial feature names
+
+            if 'feature_selection' in best_model.named_steps:
+                # Get the mask of selected features
+                feature_selector = best_model.named_steps['feature_selection']
+                mask = feature_selector.get_support()
+                # Get the names of selected features
+                feature_names = X_train.columns[mask]
+
+            if hasattr(model_estimator, 'feature_importances_'):
+                importances = model_estimator.feature_importances_
+            elif hasattr(model_estimator, 'coef_'):
+                importances = model_estimator.coef_
+                if importances.ndim > 1:
+                    importances = importances.ravel()  # Flatten the array if necessary
+
+            if importances is not None:
+                # Create a DataFrame for feature importances
+                feature_importances = pd.DataFrame({
+                    'Feature': feature_names,
+                    'Importance': importances
+                })
+                # Sort features by importance
+                feature_importances = feature_importances.sort_values(by='Importance', ascending=False)
+
+                # Log feature importances to MLflow
+                mlflow.log_text(feature_importances.to_csv(index=False), "feature_importances.csv")
+
+                print(f"Feature importances for {m['name']}:")
+                print(feature_importances)
+            else:
+                print(f"Model '{m['name']}' does not provide feature importances.")
+
             all_results.append({
                 "model": m["name"],
                 "best_params": best_params,
@@ -254,8 +298,8 @@ def model_experimentation(models_with_params, X_train, y_train):
                 best_overall_name = m["name"]
                 best_overall_params = best_params
 
-    # Register the best overall model after the loop
-    mlflow.set_experiment("Best_Model")
+    # Register / save the best overall model 
+    mlflow.set_experiment("Best_Of_Model")
     with mlflow.start_run(run_name="Register_Best_Model"):
         mlflow.log_params(best_overall_params)
         mlflow.log_metric("Best_Score_MAE", best_overall_score)
@@ -272,8 +316,9 @@ def model_experimentation(models_with_params, X_train, y_train):
 # Run model experimentation
 results_df, best_model, best_score, best_model_name, best_model_params = model_experimentation(models_with_params, X_train, y_train)
 
-print(results_df)
+print("Results for model experimentation", results_df)
 
+####### Model Evaluation: Evaluates the selected model using cross-validation and calculates performance metrics. #######
 
 def cross_validate_and_plot(best_model, X, y, n_splits=5):
     tscv = TimeSeriesSplit(n_splits=n_splits)
@@ -301,16 +346,16 @@ def cross_validate_and_plot(best_model, X, y, n_splits=5):
 
     return pd.DataFrame(metrics_list)
 
-
 # Cross-validate and plot the best model
 metrics_df = cross_validate_and_plot(best_model, X, y, n_splits=5)
-print(metrics_df)
+print("Results for metrics", metrics_df)
 
-best_model.score(X_train, y_train)
+print("Best model score for train", best_model.score(X_train, y_train))
 
-best_model.score(X_test, y_test)
+print("Best model score for test", best_model.score(X_test, y_test))
 
-# Get all future forecasts regardless of lead time
+########  Get all future forecasts regardless of lead time ######## 
+
 forecasts = client.query(
     "SELECT * FROM MetForecasts where time > now()") # Query written in InfluxQL
 
@@ -322,55 +367,66 @@ newest_forecasts = forecasts.loc[forecasts["Source_time"] == forecasts["Source_t
 
 newest_forecasts.head()
 
-# Load the latest model version
+########  Load the latest model version ######## 
+
 mlflow_client = MlflowClient()
-# Since stages are being deprecated, you can retrieve the latest version using the search method
+
+# Since stages are being deprecated, retrieve the latest version using the search method
 latest_versions = mlflow_client.search_model_versions(f"name='Best_Power_Prediction_Model'")
 latest_version_info = max(latest_versions, key=lambda mv: int(mv.version))
 model_version = latest_version_info.version
-
-
 model = mlflow.pyfunc.load_model(model_uri=f"models:/Best_Power_Prediction_Model/{model_version}")
-print(model)
-print(best_model)
-print(best_score)
+print("Model", model)
+print("Best model", best_model)
+print("Best score", best_score)
 
-# Use the existing data_preprocessor instance
+
+######## Transform new data ######## 
+
+# Use the existing data_preprocessor instance and transform new data
 processed_forecasts = data_preprocessor.transform(newest_forecasts)
 
-print(processed_forecasts)
-# Use the loaded model for prediction on preprocessed data
+print("Processed forecasts", processed_forecasts)
+
+######## Model Prediction: Loads the latest model from MLflow to make predictions on new weather forecast data. ########
+
+# Use the loaded model for prediction on preprocessed new data
 predictions = model.predict(processed_forecasts[["Speed", "Direction_sin", "Direction_cos"]])
 
-# We can transform the predictions array to a Pandas DataFrame
-predictions = pd.DataFrame(predictions, index=processed_forecasts.index, columns=["Total"])
-predictions.tail()
-processed_forecasts.tail()
 
-# Prepare input data
+# Transform the predictions array for total to a Pandas DataFrame
+predictions = pd.DataFrame(predictions, index=processed_forecasts.index, columns=["Total"])
+
+print("Power Predictions", predictions)
+
+######## Local test of Power Prediction ######## 
+# Prepare input data, similar to when testing prediction in terminal
 data = {"columns": ["Speed", "Direction_sin", "Direction_cos"], 
         "data": [[3.725333, 0.707107, 0.707107]]}
 
 input_df = pd.DataFrame(data["data"], columns=data["columns"])
 
 # Make prediction
-predictionsnew = model.predict(input_df)
-print("Power Prediction", predictionsnew)
+prediction_one = model.predict(input_df)
+
+print("Power Predictionnew", prediction_one)
 
 """
 You might want to think how to systematically test your model with new data, 
 compare with the metrics of the best saved model, and update your model if 
 necessary. 
 """
+###### Model Monitoring and Retraining: Evaluates the model on new train and test data, and if performance degrades, retrains the model and updates it in MLflow.#######
+
 # Define the time range for recent data retrieval
-recent_hours = 24  # You can adjust this value as needed
+recent_days = 7  # You can adjust this value as needed
 # Retrieve wind forecasts that correspond to the power data times
 new_wind_set = client.query(
-    f"SELECT * FROM MetForecasts WHERE time > now() - {recent_hours}h AND Lead_hours = '1'"
+    f"SELECT * FROM MetForecasts WHERE time > now() - {recent_days}d AND Lead_hours = '1'"
 )
 # Retrieve recent power data (past)
 new_power_set = client.query(
-    f"SELECT * FROM Generation WHERE time > now() - {recent_hours}h"
+    f"SELECT * FROM Generation WHERE time > now() - {recent_days}d"
 )
 
 # Transform the result sets into dataframes
@@ -382,7 +438,7 @@ new_power_df = set_to_dataframe(new_power_set)
 new_X_processed = data_preprocessor.transform(new_wind_df)
 
 # Process power data
-new_y_resample = new_power_df.resample('h').sum()["Total"]
+new_y_resample = new_power_df.resample('h').mean()["Total"]
 
 # Align the indices
 new_common_index = new_X_processed.index.intersection(new_y_resample.index)
@@ -400,7 +456,7 @@ new_y = new_combined_df["Total"]
 # Step 3: Make Predictions with the Saved Model
 # Assuming 'model' is your saved model loaded from MLflow
 new_predictions = model.predict(new_X)
-
+print("New predictions", new_predictions)
 # Step 4: Evaluate the Model
 mae_new = mean_absolute_error(new_y, new_predictions)
 mse_new = mean_squared_error(new_y, new_predictions)
@@ -414,7 +470,7 @@ mae_test = mean_absolute_error(y_test, y_test_pred)
 print(f"Model MAE on test set: {mae_test}")
 
 # Log evaluation metrics on new data
-mlflow.set_experiment("Model_Evaluation")
+mlflow.set_experiment("Model_Evaluations")
 with mlflow.start_run(run_name="Evaluate_on_New_Data"):
     mlflow.log_metric("New Data MAE", mae_new)
     mlflow.log_metric("New Data MSE", mse_new)
@@ -458,7 +514,7 @@ if mae_new > mae_test * performance_degradation_threshold:
         print("Retrained model performs better. Updating the model in MLflow.")
 
         # Log the retrained model to MLflow
-        mlflow.set_experiment("Best_Model")
+        mlflow.set_experiment("Best_Of_Model")
         with mlflow.start_run(run_name="Retrained_Best_Model"):
             mlflow.log_params(best_model_new.get_params())
             mlflow.log_metric("Test MAE", mae_test_new)

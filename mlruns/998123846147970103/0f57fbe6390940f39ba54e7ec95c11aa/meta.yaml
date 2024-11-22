@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/0f57fbe6390940f39ba54e7ec95c11aa/artifacts
+end_time: 1732122586519
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 0f57fbe6390940f39ba54e7ec95c11aa
+run_name: skittish-fly-727
+run_uuid: 0f57fbe6390940f39ba54e7ec95c11aa
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122585544
+status: 3
+tags: []
+user_id: marialaustsen

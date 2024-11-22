@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/a1a628717bd846aa899962b7b6406d68/artifacts
+deleted_time: 1732118392447
+end_time: 1732050724172
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: a1a628717bd846aa899962b7b6406d68
+run_name: popular-zebra-661
+run_uuid: a1a628717bd846aa899962b7b6406d68
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050723119
+status: 3
+tags: []
+user_id: marialaustsen

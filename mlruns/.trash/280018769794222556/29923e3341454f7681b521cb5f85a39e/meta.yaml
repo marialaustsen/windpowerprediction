@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/29923e3341454f7681b521cb5f85a39e/artifacts
+deleted_time: 1732118389083
+end_time: 1732048966492
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 29923e3341454f7681b521cb5f85a39e
+run_name: rumbling-sponge-407
+run_uuid: 29923e3341454f7681b521cb5f85a39e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732048926161
+status: 3
+tags: []
+user_id: marialaustsen

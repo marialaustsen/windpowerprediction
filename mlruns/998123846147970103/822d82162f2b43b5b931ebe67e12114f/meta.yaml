@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/822d82162f2b43b5b931ebe67e12114f/artifacts
+end_time: 1732120143045
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 822d82162f2b43b5b931ebe67e12114f
+run_name: unruly-crow-327
+run_uuid: 822d82162f2b43b5b931ebe67e12114f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732120142016
+status: 3
+tags: []
+user_id: marialaustsen

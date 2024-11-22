@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/a607d3db9f4246fcbff937ce3dd185de/artifacts
+deleted_time: 1732118386435
+end_time: 1731945718562
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: a607d3db9f4246fcbff937ce3dd185de
+run_name: placid-wren-389
+run_uuid: a607d3db9f4246fcbff937ce3dd185de
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1731945716409
+status: 3
+tags: []
+user_id: marialaustsen

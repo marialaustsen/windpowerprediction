@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/2d1feaf96f174b8fa0c56f5705986bbe/artifacts
+end_time: 1732122438077
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 2d1feaf96f174b8fa0c56f5705986bbe
+run_name: dashing-croc-617
+run_uuid: 2d1feaf96f174b8fa0c56f5705986bbe
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122435898
+status: 3
+tags: []
+user_id: marialaustsen

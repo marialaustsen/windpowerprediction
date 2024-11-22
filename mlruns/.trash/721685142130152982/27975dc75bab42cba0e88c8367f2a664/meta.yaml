@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/721685142130152982/27975dc75bab42cba0e88c8367f2a664/artifacts
+deleted_time: 1732118377864
+end_time: 1732042896892
+entry_point_name: ''
+experiment_id: '721685142130152982'
+lifecycle_stage: deleted
+run_id: 27975dc75bab42cba0e88c8367f2a664
+run_name: luxuriant-cat-329
+run_uuid: 27975dc75bab42cba0e88c8367f2a664
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732042894503
+status: 3
+tags: []
+user_id: marialaustsen

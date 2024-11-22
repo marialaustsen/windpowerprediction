@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/62a5ea17016744b3a5ca18aab34e63af/artifacts
+deleted_time: 1732118392447
+end_time: 1732050723073
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 62a5ea17016744b3a5ca18aab34e63af
+run_name: lyrical-sheep-982
+run_uuid: 62a5ea17016744b3a5ca18aab34e63af
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732050722067
+status: 3
+tags: []
+user_id: marialaustsen

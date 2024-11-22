@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/9ee120cb8cfe4c638013ae4a82db2ec2/artifacts
+deleted_time: 1732118392447
+end_time: 1732011361872
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 9ee120cb8cfe4c638013ae4a82db2ec2
+run_name: glamorous-finch-50
+run_uuid: 9ee120cb8cfe4c638013ae4a82db2ec2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011360707
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/70bafd7aa2ae42b3aa7bb13e51c00bb5/artifacts
+end_time: 1732119730549
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 70bafd7aa2ae42b3aa7bb13e51c00bb5
+run_name: secretive-steed-797
+run_uuid: 70bafd7aa2ae42b3aa7bb13e51c00bb5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732119728107
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/d3192e0e8176413db770ddc414f3e24e/artifacts
+end_time: 1732206649625
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: d3192e0e8176413db770ddc414f3e24e
+run_name: youthful-penguin-9
+run_uuid: d3192e0e8176413db770ddc414f3e24e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206648517
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/4bf2f4ea56604b10aa4a94296b60cfff/artifacts
+end_time: 1732206599456
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 4bf2f4ea56604b10aa4a94296b60cfff
+run_name: gifted-turtle-432
+run_uuid: 4bf2f4ea56604b10aa4a94296b60cfff
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206597286
+status: 3
+tags: []
+user_id: marialaustsen

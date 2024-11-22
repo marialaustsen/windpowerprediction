@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/8573d779912e46a0867282e5c8a2d070/artifacts
+end_time: 1732206064618
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 8573d779912e46a0867282e5c8a2d070
+run_name: bold-roo-874
+run_uuid: 8573d779912e46a0867282e5c8a2d070
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206062410
+status: 3
+tags: []
+user_id: marialaustsen

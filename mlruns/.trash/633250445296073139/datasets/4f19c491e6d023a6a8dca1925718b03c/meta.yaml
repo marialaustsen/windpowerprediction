@@ -1,0 +1,9 @@
+digest: c33069a4
+name: dataset
+profile: '{"num_rows": 691, "num_elements": 2073}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "Speed", "required": true},
+  {"type": "double", "name": "Direction_sin", "required": true}, {"type": "double",
+  "name": "Direction_cos", "required": true}]}'
+source: '{"tags": {"mlflow.user": "marialaustsen", "mlflow.source.name": "/Users/marialaustsen/assignment2/Assignment_2-Template_MLFlow_Project.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "3357f490ce0874428b9fff40c51575caf375dce7"}}'
+source_type: code

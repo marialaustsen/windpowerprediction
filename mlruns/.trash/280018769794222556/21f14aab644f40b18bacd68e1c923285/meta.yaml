@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/280018769794222556/21f14aab644f40b18bacd68e1c923285/artifacts
+deleted_time: 1732118389083
+end_time: 1732047618525
+entry_point_name: ''
+experiment_id: '280018769794222556'
+lifecycle_stage: deleted
+run_id: 21f14aab644f40b18bacd68e1c923285
+run_name: adorable-gull-1
+run_uuid: 21f14aab644f40b18bacd68e1c923285
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732047578834
+status: 3
+tags: []
+user_id: marialaustsen

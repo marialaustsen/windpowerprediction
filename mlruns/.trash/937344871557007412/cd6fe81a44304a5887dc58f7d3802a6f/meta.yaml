@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/cd6fe81a44304a5887dc58f7d3802a6f/artifacts
+deleted_time: 1732118386435
+end_time: 1732051333593
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: cd6fe81a44304a5887dc58f7d3802a6f
+run_name: amusing-koi-266
+run_uuid: cd6fe81a44304a5887dc58f7d3802a6f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051331387
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/633250445296073139/6a7ab87851a84e17801853ecdf1c5710/artifacts
+deleted_time: 1732118392447
+end_time: 1732051376922
+entry_point_name: ''
+experiment_id: '633250445296073139'
+lifecycle_stage: deleted
+run_id: 6a7ab87851a84e17801853ecdf1c5710
+run_name: bustling-worm-343
+run_uuid: 6a7ab87851a84e17801853ecdf1c5710
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732051375950
+status: 3
+tags: []
+user_id: marialaustsen

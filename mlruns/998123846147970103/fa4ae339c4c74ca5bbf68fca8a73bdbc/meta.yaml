@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/fa4ae339c4c74ca5bbf68fca8a73bdbc/artifacts
+end_time: 1732206109208
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: fa4ae339c4c74ca5bbf68fca8a73bdbc
+run_name: receptive-squid-192
+run_uuid: fa4ae339c4c74ca5bbf68fca8a73bdbc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732206108209
+status: 3
+tags: []
+user_id: marialaustsen

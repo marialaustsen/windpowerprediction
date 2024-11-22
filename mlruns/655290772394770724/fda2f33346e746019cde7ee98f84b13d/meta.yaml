@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/fda2f33346e746019cde7ee98f84b13d/artifacts
+end_time: 1732122481921
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: fda2f33346e746019cde7ee98f84b13d
+run_name: resilient-stag-708
+run_uuid: fda2f33346e746019cde7ee98f84b13d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732122442226
+status: 3
+tags: []
+user_id: marialaustsen

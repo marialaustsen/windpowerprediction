@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/1be8c850afab4f30ad33abbe4915dea0/artifacts
+end_time: 1732121172538
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 1be8c850afab4f30ad33abbe4915dea0
+run_name: unequaled-ray-717
+run_uuid: 1be8c850afab4f30ad33abbe4915dea0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732121170384
+status: 3
+tags: []
+user_id: marialaustsen

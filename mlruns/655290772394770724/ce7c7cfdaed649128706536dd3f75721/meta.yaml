@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ce7c7cfdaed649128706536dd3f75721/artifacts
+end_time: 1732207923770
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ce7c7cfdaed649128706536dd3f75721
+run_name: zealous-shrike-284
+run_uuid: ce7c7cfdaed649128706536dd3f75721
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732207884639
+status: 3
+tags: []
+user_id: marialaustsen

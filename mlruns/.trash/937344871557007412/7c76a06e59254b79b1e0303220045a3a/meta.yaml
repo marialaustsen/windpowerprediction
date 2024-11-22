@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/7c76a06e59254b79b1e0303220045a3a/artifacts
+deleted_time: 1732118386435
+end_time: 1732046333333
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: 7c76a06e59254b79b1e0303220045a3a
+run_name: righteous-bear-462
+run_uuid: 7c76a06e59254b79b1e0303220045a3a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732046331119
+status: 3
+tags: []
+user_id: marialaustsen

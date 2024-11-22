@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/937344871557007412/e008d903340640aca0e6f26575f90fa1/artifacts
+deleted_time: 1732118386435
+end_time: 1732011194326
+entry_point_name: ''
+experiment_id: '937344871557007412'
+lifecycle_stage: deleted
+run_id: e008d903340640aca0e6f26575f90fa1
+run_name: bedecked-goose-651
+run_uuid: e008d903340640aca0e6f26575f90fa1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732011192097
+status: 3
+tags: []
+user_id: marialaustsen

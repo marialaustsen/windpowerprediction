@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/a602a00dfd904b1da7f25f109f59371a/artifacts
+end_time: 1732469276175
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: a602a00dfd904b1da7f25f109f59371a
+run_name: thundering-whale-172
+run_uuid: a602a00dfd904b1da7f25f109f59371a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469231937
+status: 3
+tags: []
+user_id: marialaustsen

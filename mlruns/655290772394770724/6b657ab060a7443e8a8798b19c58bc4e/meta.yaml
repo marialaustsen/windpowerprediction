@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/6b657ab060a7443e8a8798b19c58bc4e/artifacts
+end_time: 1732561057785
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 6b657ab060a7443e8a8798b19c58bc4e
+run_name: flawless-bird-908
+run_uuid: 6b657ab060a7443e8a8798b19c58bc4e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561030371
+status: 3
+tags: []
+user_id: marialaustsen

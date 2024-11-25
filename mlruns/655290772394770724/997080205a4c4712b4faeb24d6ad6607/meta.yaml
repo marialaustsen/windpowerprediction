@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/997080205a4c4712b4faeb24d6ad6607/artifacts
+end_time: 1732470548760
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 997080205a4c4712b4faeb24d6ad6607
+run_name: amazing-chimp-362
+run_uuid: 997080205a4c4712b4faeb24d6ad6607
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470546577
+status: 3
+tags: []
+user_id: marialaustsen

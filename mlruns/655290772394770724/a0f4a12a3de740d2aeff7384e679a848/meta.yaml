@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/a0f4a12a3de740d2aeff7384e679a848/artifacts
+end_time: 1732543857490
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: a0f4a12a3de740d2aeff7384e679a848
+run_name: ambitious-rook-972
+run_uuid: a0f4a12a3de740d2aeff7384e679a848
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543817478
+status: 3
+tags: []
+user_id: marialaustsen

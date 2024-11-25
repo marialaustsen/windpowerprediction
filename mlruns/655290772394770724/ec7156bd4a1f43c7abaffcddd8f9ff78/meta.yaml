@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ec7156bd4a1f43c7abaffcddd8f9ff78/artifacts
+end_time: 1732561255712
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ec7156bd4a1f43c7abaffcddd8f9ff78
+run_name: gregarious-duck-518
+run_uuid: ec7156bd4a1f43c7abaffcddd8f9ff78
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561253835
+status: 3
+tags: []
+user_id: marialaustsen

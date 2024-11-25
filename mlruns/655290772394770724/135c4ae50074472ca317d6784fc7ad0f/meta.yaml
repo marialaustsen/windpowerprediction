@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/135c4ae50074472ca317d6784fc7ad0f/artifacts
+end_time: 1732469176389
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 135c4ae50074472ca317d6784fc7ad0f
+run_name: gaudy-sheep-643
+run_uuid: 135c4ae50074472ca317d6784fc7ad0f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469174032
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/8cf1010b12084499a2adef48b8574423/artifacts
+end_time: 1732542882241
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 8cf1010b12084499a2adef48b8574423
+run_name: bald-croc-335
+run_uuid: 8cf1010b12084499a2adef48b8574423
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732542838049
+status: 3
+tags: []
+user_id: marialaustsen

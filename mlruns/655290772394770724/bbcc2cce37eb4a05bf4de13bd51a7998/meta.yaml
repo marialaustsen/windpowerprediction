@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/bbcc2cce37eb4a05bf4de13bd51a7998/artifacts
+end_time: 1732542833869
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: bbcc2cce37eb4a05bf4de13bd51a7998
+run_name: skittish-crane-130
+run_uuid: bbcc2cce37eb4a05bf4de13bd51a7998
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732542832030
+status: 3
+tags: []
+user_id: marialaustsen

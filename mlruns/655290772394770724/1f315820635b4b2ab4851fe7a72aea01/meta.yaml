@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/1f315820635b4b2ab4851fe7a72aea01/artifacts
+end_time: 1732561057785
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 1f315820635b4b2ab4851fe7a72aea01
+run_name: auspicious-snail-270
+run_uuid: 1f315820635b4b2ab4851fe7a72aea01
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561030371
+status: 3
+tags: []
+user_id: marialaustsen

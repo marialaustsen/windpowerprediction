@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/2dcd3a2802c34a79842d4534be1c4640/artifacts
+end_time: 1732543857490
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 2dcd3a2802c34a79842d4534be1c4640
+run_name: bedecked-skink-51
+run_uuid: 2dcd3a2802c34a79842d4534be1c4640
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543817478
+status: 3
+tags: []
+user_id: marialaustsen

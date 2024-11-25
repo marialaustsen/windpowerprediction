@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/0454efb313ef4404b9961db82b4f1057/artifacts
+end_time: 1732470552508
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 0454efb313ef4404b9961db82b4f1057
+run_name: industrious-croc-770
+run_uuid: 0454efb313ef4404b9961db82b4f1057
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470550163
+status: 3
+tags: []
+user_id: marialaustsen

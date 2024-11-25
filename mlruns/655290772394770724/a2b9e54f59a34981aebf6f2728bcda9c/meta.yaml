@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/a2b9e54f59a34981aebf6f2728bcda9c/artifacts
+end_time: 1732470593994
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: a2b9e54f59a34981aebf6f2728bcda9c
+run_name: honorable-ox-431
+run_uuid: a2b9e54f59a34981aebf6f2728bcda9c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470553533
+status: 3
+tags: []
+user_id: marialaustsen

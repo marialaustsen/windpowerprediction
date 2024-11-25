@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/12258bad680942bb85a113fbbe948570/artifacts
+end_time: 1732548088438
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 12258bad680942bb85a113fbbe948570
+run_name: learned-sow-714
+run_uuid: 12258bad680942bb85a113fbbe948570
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732548086378
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/980093331894305987
+creation_time: 1732470596040
+experiment_id: '980093331894305987'
+last_update_time: 1732470596040
+lifecycle_stage: active
+name: Cross_Validation_Evaluation

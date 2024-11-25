@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/a59e0f1af3084e89a9ec48fdf5ab485a/artifacts
+end_time: 1732550023006
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: a59e0f1af3084e89a9ec48fdf5ab485a
+run_name: luxuriant-mule-251
+run_uuid: a59e0f1af3084e89a9ec48fdf5ab485a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732550020421
+status: 3
+tags: []
+user_id: marialaustsen

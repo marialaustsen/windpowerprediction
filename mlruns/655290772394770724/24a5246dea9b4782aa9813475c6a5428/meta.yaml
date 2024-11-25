@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/24a5246dea9b4782aa9813475c6a5428/artifacts
+end_time: 1732561259043
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 24a5246dea9b4782aa9813475c6a5428
+run_name: kindly-cat-854
+run_uuid: 24a5246dea9b4782aa9813475c6a5428
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561256740
+status: 3
+tags: []
+user_id: marialaustsen

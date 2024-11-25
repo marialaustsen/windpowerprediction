@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/2afb43a58a17470ea20445309a88ed0b/artifacts
+end_time: 1732470654323
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 2afb43a58a17470ea20445309a88ed0b
+run_name: hilarious-ant-437
+run_uuid: 2afb43a58a17470ea20445309a88ed0b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470609683
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/79ead407baac437fb125e5865e37a6f5/artifacts
+end_time: 1732469227759
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 79ead407baac437fb125e5865e37a6f5
+run_name: puzzled-boar-76
+run_uuid: 79ead407baac437fb125e5865e37a6f5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469225865
+status: 3
+tags: []
+user_id: marialaustsen

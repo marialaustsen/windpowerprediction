@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/d90bd8214d2541aca45c414514450c1e/artifacts
+end_time: 1732470605432
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: d90bd8214d2541aca45c414514450c1e
+run_name: brawny-worm-690
+run_uuid: d90bd8214d2541aca45c414514450c1e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470603527
+status: 3
+tags: []
+user_id: marialaustsen

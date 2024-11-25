@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/82dfd59ba0f6484595e59324836b166c/artifacts
+end_time: 1732469173052
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 82dfd59ba0f6484595e59324836b166c
+run_name: adaptable-bass-852
+run_uuid: 82dfd59ba0f6484595e59324836b166c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469170895
+status: 3
+tags: []
+user_id: marialaustsen

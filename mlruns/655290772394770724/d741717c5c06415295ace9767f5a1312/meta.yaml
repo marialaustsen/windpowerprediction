@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/d741717c5c06415295ace9767f5a1312/artifacts
+end_time: 1732467096631
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: d741717c5c06415295ace9767f5a1312
+run_name: placid-grub-981
+run_uuid: d741717c5c06415295ace9767f5a1312
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467094504
+status: 3
+tags: []
+user_id: marialaustsen

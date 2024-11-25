@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ddfd98ed79b24de687e0603ad3f68bda/artifacts
+end_time: 1732469217656
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ddfd98ed79b24de687e0603ad3f68bda
+run_name: melodic-sheep-318
+run_uuid: ddfd98ed79b24de687e0603ad3f68bda
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469177367
+status: 3
+tags: []
+user_id: marialaustsen

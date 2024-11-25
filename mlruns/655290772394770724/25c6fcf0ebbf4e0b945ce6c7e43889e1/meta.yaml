@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/25c6fcf0ebbf4e0b945ce6c7e43889e1/artifacts
+end_time: 1732543868138
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 25c6fcf0ebbf4e0b945ce6c7e43889e1
+run_name: adventurous-worm-625
+run_uuid: 25c6fcf0ebbf4e0b945ce6c7e43889e1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543866287
+status: 3
+tags: []
+user_id: marialaustsen

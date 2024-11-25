@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/bf26126714c84de894ff71439a7f392b/artifacts
+end_time: 1732469225097
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: bf26126714c84de894ff71439a7f392b
+run_name: fortunate-sow-381
+run_uuid: bf26126714c84de894ff71439a7f392b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469224023
+status: 3
+tags: []
+user_id: marialaustsen

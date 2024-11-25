@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/b6e37a2c7e4341c4b97276d7783fa1c0/artifacts
+end_time: 1732467143664
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: b6e37a2c7e4341c4b97276d7783fa1c0
+run_name: gentle-vole-961
+run_uuid: b6e37a2c7e4341c4b97276d7783fa1c0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467142546
+status: 3
+tags: []
+user_id: marialaustsen

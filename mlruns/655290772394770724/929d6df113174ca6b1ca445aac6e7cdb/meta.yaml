@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/929d6df113174ca6b1ca445aac6e7cdb/artifacts
+end_time: 1732561305324
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 929d6df113174ca6b1ca445aac6e7cdb
+run_name: angry-pig-426
+run_uuid: 929d6df113174ca6b1ca445aac6e7cdb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561260042
+status: 3
+tags: []
+user_id: marialaustsen

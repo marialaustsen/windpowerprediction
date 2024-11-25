@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/6a2b709cd123437ba78ddd13ab2b89e9/artifacts
+end_time: 1732542837056
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 6a2b709cd123437ba78ddd13ab2b89e9
+run_name: bright-ant-467
+run_uuid: 6a2b709cd123437ba78ddd13ab2b89e9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732542834839
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/7c841fca1a8d453e92e7c5ff04225439/artifacts
+end_time: 1732467140209
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 7c841fca1a8d453e92e7c5ff04225439
+run_name: indecisive-crane-258
+run_uuid: 7c841fca1a8d453e92e7c5ff04225439
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467139194
+status: 3
+tags: []
+user_id: marialaustsen

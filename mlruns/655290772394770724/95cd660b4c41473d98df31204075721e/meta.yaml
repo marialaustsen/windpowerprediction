@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/95cd660b4c41473d98df31204075721e/artifacts
+end_time: 1732469227759
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 95cd660b4c41473d98df31204075721e
+run_name: rambunctious-colt-74
+run_uuid: 95cd660b4c41473d98df31204075721e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469225865
+status: 3
+tags: []
+user_id: marialaustsen

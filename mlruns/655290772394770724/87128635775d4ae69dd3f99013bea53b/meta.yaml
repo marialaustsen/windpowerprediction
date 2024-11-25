@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/87128635775d4ae69dd3f99013bea53b/artifacts
+end_time: 1732543917209
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 87128635775d4ae69dd3f99013bea53b
+run_name: polite-stoat-422
+run_uuid: 87128635775d4ae69dd3f99013bea53b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543872411
+status: 3
+tags: []
+user_id: marialaustsen

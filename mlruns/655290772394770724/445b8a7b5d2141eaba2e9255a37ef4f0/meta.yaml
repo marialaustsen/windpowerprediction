@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/445b8a7b5d2141eaba2e9255a37ef4f0/artifacts
+end_time: 1732469176389
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 445b8a7b5d2141eaba2e9255a37ef4f0
+run_name: tasteful-calf-65
+run_uuid: 445b8a7b5d2141eaba2e9255a37ef4f0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469174032
+status: 3
+tags: []
+user_id: marialaustsen

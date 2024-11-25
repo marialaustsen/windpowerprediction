@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/5544eddaf05d4c0bb5cc05e4f8108e0d/artifacts
+end_time: 1732467137201
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 5544eddaf05d4c0bb5cc05e4f8108e0d
+run_name: brawny-snail-593
+run_uuid: 5544eddaf05d4c0bb5cc05e4f8108e0d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467097621
+status: 3
+tags: []
+user_id: marialaustsen

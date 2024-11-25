@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/60f585d3371a41bf990981ddfa40295f/artifacts
+end_time: 1732550023006
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 60f585d3371a41bf990981ddfa40295f
+run_name: whimsical-kite-967
+run_uuid: 60f585d3371a41bf990981ddfa40295f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732550020421
+status: 3
+tags: []
+user_id: marialaustsen

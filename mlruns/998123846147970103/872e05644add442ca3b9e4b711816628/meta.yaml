@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/998123846147970103/872e05644add442ca3b9e4b711816628/artifacts
+end_time: 1732467142488
+entry_point_name: ''
+experiment_id: '998123846147970103'
+lifecycle_stage: active
+run_id: 872e05644add442ca3b9e4b711816628
+run_name: entertaining-jay-435
+run_uuid: 872e05644add442ca3b9e4b711816628
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467141395
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/d35db77025214d9197d780497db1c9d8/artifacts
+end_time: 1732548052365
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: d35db77025214d9197d780497db1c9d8
+run_name: exultant-robin-267
+run_uuid: d35db77025214d9197d780497db1c9d8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732548050339
+status: 3
+tags: []
+user_id: marialaustsen

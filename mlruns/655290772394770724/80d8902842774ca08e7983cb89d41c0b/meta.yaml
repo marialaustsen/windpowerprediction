@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/80d8902842774ca08e7983cb89d41c0b/artifacts
+end_time: 1732467093553
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 80d8902842774ca08e7983cb89d41c0b
+run_name: legendary-stag-281
+run_uuid: 80d8902842774ca08e7983cb89d41c0b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467090921
+status: 3
+tags: []
+user_id: marialaustsen

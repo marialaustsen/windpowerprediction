@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/51076b18964a48b59025a60a8e8aabd1/artifacts
+end_time: 1732561199767
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 51076b18964a48b59025a60a8e8aabd1
+run_name: capable-zebra-585
+run_uuid: 51076b18964a48b59025a60a8e8aabd1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561197588
+status: 3
+tags: []
+user_id: marialaustsen

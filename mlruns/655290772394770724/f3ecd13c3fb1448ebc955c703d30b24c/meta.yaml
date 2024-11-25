@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/f3ecd13c3fb1448ebc955c703d30b24c/artifacts
+end_time: 1732467147224
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: f3ecd13c3fb1448ebc955c703d30b24c
+run_name: valuable-conch-699
+run_uuid: f3ecd13c3fb1448ebc955c703d30b24c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467145417
+status: 3
+tags: []
+user_id: marialaustsen

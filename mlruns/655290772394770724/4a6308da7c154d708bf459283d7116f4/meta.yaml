@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/4a6308da7c154d708bf459283d7116f4/artifacts
+end_time: 1732548049207
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 4a6308da7c154d708bf459283d7116f4
+run_name: abrasive-swan-398
+run_uuid: 4a6308da7c154d708bf459283d7116f4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732548047091
+status: 3
+tags: []
+user_id: marialaustsen

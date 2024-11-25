@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/eefab8cd8989437ebd62c3d1ae877f56/artifacts
+end_time: 1732550104940
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: eefab8cd8989437ebd62c3d1ae877f56
+run_name: delightful-goose-531
+run_uuid: eefab8cd8989437ebd62c3d1ae877f56
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732550024012
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/1814f6db830b43ae9ee2184b20ca5202/artifacts
+end_time: 1732470608691
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 1814f6db830b43ae9ee2184b20ca5202
+run_name: bright-elk-37
+run_uuid: 1814f6db830b43ae9ee2184b20ca5202
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470606425
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/1a1d13ba0315486eb23640c724d88228/artifacts
+end_time: 1732543871410
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 1a1d13ba0315486eb23640c724d88228
+run_name: calm-fox-254
+run_uuid: 1a1d13ba0315486eb23640c724d88228
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543869138
+status: 3
+tags: []
+user_id: marialaustsen

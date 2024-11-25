@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/a172a4ea979241e596b0e34fd1f8639f/artifacts
+end_time: 1732548085419
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: a172a4ea979241e596b0e34fd1f8639f
+run_name: defiant-yak-12
+run_uuid: a172a4ea979241e596b0e34fd1f8639f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732548083637
+status: 3
+tags: []
+user_id: marialaustsen

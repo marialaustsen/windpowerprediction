@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/ca063251dce34c80bcdca4aeb6a0e889/artifacts
+end_time: 1732469176389
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: ca063251dce34c80bcdca4aeb6a0e889
+run_name: peaceful-wren-36
+run_uuid: ca063251dce34c80bcdca4aeb6a0e889
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469174032
+status: 3
+tags: []
+user_id: marialaustsen

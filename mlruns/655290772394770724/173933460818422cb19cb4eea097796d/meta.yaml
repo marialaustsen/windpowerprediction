@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/173933460818422cb19cb4eea097796d/artifacts
+end_time: 1732469276175
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 173933460818422cb19cb4eea097796d
+run_name: abrasive-panda-283
+run_uuid: 173933460818422cb19cb4eea097796d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732469231937
+status: 3
+tags: []
+user_id: marialaustsen

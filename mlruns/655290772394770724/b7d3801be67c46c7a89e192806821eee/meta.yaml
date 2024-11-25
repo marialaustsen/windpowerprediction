@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/b7d3801be67c46c7a89e192806821eee/artifacts
+end_time: 1732548077057
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: b7d3801be67c46c7a89e192806821eee
+run_name: gregarious-wolf-260
+run_uuid: b7d3801be67c46c7a89e192806821eee
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732548053359
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/0ed7074818b84e69a2101108dc80837c/artifacts
+end_time: 1732550214437
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 0ed7074818b84e69a2101108dc80837c
+run_name: hilarious-fowl-788
+run_uuid: 0ed7074818b84e69a2101108dc80837c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732550127810
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/d3552264a9bc4e04b7368390055fefaa/artifacts
+end_time: 1732543816500
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: d3552264a9bc4e04b7368390055fefaa
+run_name: upset-carp-178
+run_uuid: d3552264a9bc4e04b7368390055fefaa
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543814181
+status: 3
+tags: []
+user_id: marialaustsen

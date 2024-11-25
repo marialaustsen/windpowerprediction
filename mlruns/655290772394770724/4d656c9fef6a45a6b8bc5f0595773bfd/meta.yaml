@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/4d656c9fef6a45a6b8bc5f0595773bfd/artifacts
+end_time: 1732467194169
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 4d656c9fef6a45a6b8bc5f0595773bfd
+run_name: selective-trout-898
+run_uuid: 4d656c9fef6a45a6b8bc5f0595773bfd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467151366
+status: 3
+tags: []
+user_id: marialaustsen

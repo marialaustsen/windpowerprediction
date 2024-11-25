@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/3f4c5e7f34a8476fa9bbd7e0312a34bc/artifacts
+end_time: 1732561259043
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 3f4c5e7f34a8476fa9bbd7e0312a34bc
+run_name: charming-vole-398
+run_uuid: 3f4c5e7f34a8476fa9bbd7e0312a34bc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561256740
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,6 @@
+destination_id: f70a36406a0c197b6e4b1c024fa39c11
+destination_type: RUN
+source_id: f70a36406a0c197b6e4b1c024fa39c11
+source_type: DATASET
+tags:
+  mlflow.data.context: train

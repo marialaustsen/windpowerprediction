@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/2e5e3303bf1a4415a672dbc40c478a6d/artifacts
+end_time: 1732543816500
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 2e5e3303bf1a4415a672dbc40c478a6d
+run_name: dashing-wasp-921
+run_uuid: 2e5e3303bf1a4415a672dbc40c478a6d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543814181
+status: 3
+tags: []
+user_id: marialaustsen

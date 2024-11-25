@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/dd681d8d823e4a6898c1c4afa454d17c/artifacts
+end_time: 1732467150387
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: dd681d8d823e4a6898c1c4afa454d17c
+run_name: bold-hare-999
+run_uuid: dd681d8d823e4a6898c1c4afa454d17c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467148192
+status: 3
+tags: []
+user_id: marialaustsen

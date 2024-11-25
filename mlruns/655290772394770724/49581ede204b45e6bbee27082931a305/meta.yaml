@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/49581ede204b45e6bbee27082931a305/artifacts
+end_time: 1732542833869
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 49581ede204b45e6bbee27082931a305
+run_name: caring-sheep-924
+run_uuid: 49581ede204b45e6bbee27082931a305
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732542832030
+status: 3
+tags: []
+user_id: marialaustsen

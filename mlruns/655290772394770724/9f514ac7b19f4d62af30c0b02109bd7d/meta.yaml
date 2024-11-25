@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/9f514ac7b19f4d62af30c0b02109bd7d/artifacts
+end_time: 1732548077057
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 9f514ac7b19f4d62af30c0b02109bd7d
+run_name: exultant-fly-955
+run_uuid: 9f514ac7b19f4d62af30c0b02109bd7d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732548053359
+status: 3
+tags: []
+user_id: marialaustsen

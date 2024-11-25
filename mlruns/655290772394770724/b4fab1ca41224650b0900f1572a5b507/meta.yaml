@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/b4fab1ca41224650b0900f1572a5b507/artifacts
+end_time: 1732543917209
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: b4fab1ca41224650b0900f1572a5b507
+run_name: inquisitive-pig-156
+run_uuid: b4fab1ca41224650b0900f1572a5b507
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543872411
+status: 3
+tags: []
+user_id: marialaustsen

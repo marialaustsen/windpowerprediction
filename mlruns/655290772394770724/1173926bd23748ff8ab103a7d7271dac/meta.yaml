@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/1173926bd23748ff8ab103a7d7271dac/artifacts
+end_time: 1732470608691
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 1173926bd23748ff8ab103a7d7271dac
+run_name: orderly-quail-325
+run_uuid: 1173926bd23748ff8ab103a7d7271dac
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470606425
+status: 3
+tags: []
+user_id: marialaustsen

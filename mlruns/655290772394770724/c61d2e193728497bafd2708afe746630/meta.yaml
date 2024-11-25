@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/c61d2e193728497bafd2708afe746630/artifacts
+end_time: 1732542781523
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: c61d2e193728497bafd2708afe746630
+run_name: salty-sponge-11
+run_uuid: c61d2e193728497bafd2708afe746630
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732542779383
+status: 3
+tags: []
+user_id: marialaustsen

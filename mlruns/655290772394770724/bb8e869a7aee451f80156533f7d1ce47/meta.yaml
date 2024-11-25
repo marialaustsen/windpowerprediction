@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/bb8e869a7aee451f80156533f7d1ce47/artifacts
+end_time: 1732467147224
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: bb8e869a7aee451f80156533f7d1ce47
+run_name: sincere-dog-178
+run_uuid: bb8e869a7aee451f80156533f7d1ce47
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467145417
+status: 3
+tags: []
+user_id: marialaustsen

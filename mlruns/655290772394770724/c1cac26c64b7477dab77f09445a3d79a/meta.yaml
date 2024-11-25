@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/c1cac26c64b7477dab77f09445a3d79a/artifacts
+end_time: 1732542781523
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: c1cac26c64b7477dab77f09445a3d79a
+run_name: amusing-foal-187
+run_uuid: c1cac26c64b7477dab77f09445a3d79a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732542779383
+status: 3
+tags: []
+user_id: marialaustsen

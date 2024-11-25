@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/465fdf02a6c74470962dfc1cf7f96fec/artifacts
+end_time: 1732561018018
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 465fdf02a6c74470962dfc1cf7f96fec
+run_name: fortunate-carp-268
+run_uuid: 465fdf02a6c74470962dfc1cf7f96fec
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732560994357
+status: 3
+tags: []
+user_id: marialaustsen

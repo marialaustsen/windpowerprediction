@@ -324,27 +324,67 @@ def cross_validate_and_plot(best_model, X, y, n_splits=5):
     tscv = TimeSeriesSplit(n_splits=n_splits)
     metrics_list = []
 
-    for fold, (train_index, test_index) in enumerate(tscv.split(X), start=1):
-        # Clone the model to avoid overwriting
-        model_clone = clone(best_model)
-        X_train_fold, X_test_fold = X.iloc[train_index], X.iloc[test_index]
-        y_train_fold, y_test_fold = y.iloc[train_index], y.iloc[test_index]
+    mlflow.set_experiment("Cross_Validation_Evaluation")
+    with mlflow.start_run(run_name="Cross_Validate_and_Plot"):
+        for fold, (train_index, test_index) in enumerate(tscv.split(X), start=1):
+            # Clone the model to avoid overwriting
+            model_clone = clone(best_model)
+            X_train_fold, X_test_fold = X.iloc[train_index], X.iloc[test_index]
+            y_train_fold, y_test_fold = y.iloc[train_index], y.iloc[test_index]
 
-        model_clone.fit(X_train_fold, y_train_fold)
-        y_pred = model_clone.predict(X_test_fold)
-        y_train_pred = model_clone.predict(X_train_fold)
+            model_clone.fit(X_train_fold, y_train_fold)
+            y_pred = model_clone.predict(X_test_fold)
+            y_train_pred = model_clone.predict(X_train_fold)
 
-        metrics_list.append({
-            "Fold": fold,
-            "Train MAE": mean_absolute_error(y_train_fold, y_train_pred),
-            "Test MAE": mean_absolute_error(y_test_fold, y_pred),
-            "Train MSE": mean_squared_error(y_train_fold, y_train_pred),
-            "Test MSE": mean_squared_error(y_test_fold, y_pred),
-            "Train R2": r2_score(y_train_fold, y_train_pred),
-            "Test R2": r2_score(y_test_fold, y_pred)
-        })
+            # Calculate metrics
+            train_mae = mean_absolute_error(y_train_fold, y_train_pred)
+            test_mae = mean_absolute_error(y_test_fold, y_pred)
+            train_mse = mean_squared_error(y_train_fold, y_train_pred)
+            test_mse = mean_squared_error(y_test_fold, y_pred)
+            train_r2 = r2_score(y_train_fold, y_train_pred)
+            test_r2 = r2_score(y_test_fold, y_pred)
+
+            metrics_list.append({
+                "Fold": fold,
+                "Train MAE": train_mae,
+                "Test MAE": test_mae,
+                "Train MSE": train_mse,
+                "Test MSE": test_mse,
+                "Train R2": train_r2,
+                "Test R2": test_r2
+            })
+
+            # Plot actual vs. predicted values for the test set of the current fold
+            plt.figure(figsize=(12, 6))
+            plt.plot(y_test_fold.index, y_test_fold, label='Actual', color='blue', linewidth=2)
+            plt.plot(y_test_fold.index, y_pred, label='Predicted', color='red', linestyle='--', linewidth=2)
+            plt.legend()
+            plt.xlabel('Time')
+            plt.ylabel('Power Generation')
+            plt.title(f'Actual vs. Predicted Power Generation - Fold {fold}')
+            plt.tight_layout()
+
+            # Log the plot to MLflow
+            plot_name = f"actual_vs_predicted_fold_{fold}.png"
+            mlflow.log_figure(plt.gcf(), plot_name)
+
+            # Close the figure to free memory
+            plt.close()
+
+            # Log metrics for the current fold
+            mlflow.log_metrics({
+                f"Train MAE Fold {fold}": train_mae,
+                f"Test MAE Fold {fold}": test_mae,
+                f"Train MSE Fold {fold}": train_mse,
+                f"Test MSE Fold {fold}": test_mse,
+                f"Train R2 Fold {fold}": train_r2,
+                f"Test R2 Fold {fold}": test_r2
+            })
 
     return pd.DataFrame(metrics_list)
+
+
+
 
 # Cross-validate and plot the best model
 metrics_df = cross_validate_and_plot(best_model, X, y, n_splits=5)
@@ -418,113 +458,141 @@ necessary.
 """
 ###### Model Monitoring and Retraining: Evaluates the model on new train and test data, and if performance degrades, retrains the model and updates it in MLflow.#######
 
-# Define the time range for recent data retrieval
-recent_days = 7  # You can adjust this value as needed
-# Retrieve wind forecasts that correspond to the power data times
-new_wind_set = client.query(
-    f"SELECT * FROM MetForecasts WHERE time > now() - {recent_days}d AND Lead_hours = '1'"
-)
-# Retrieve recent power data (past)
-new_power_set = client.query(
-    f"SELECT * FROM Generation WHERE time > now() - {recent_days}d"
-)
+# Define function for model monitoring and retraining
 
-# Transform the result sets into dataframes
-new_wind_df = set_to_dataframe(new_wind_set)
-new_power_df = set_to_dataframe(new_power_set)
+def monitor_and_retrain_model(
+    model, best_model, X, y, X_test, y_test, tscv, performance_degradation_threshold=1.1
+):
+    # Define the time range for recent data retrieval
+    recent_days = 7  # You can adjust this value as needed
 
-# Step 2: Preprocess the New Data
-# Process wind data
-new_X_processed = data_preprocessor.transform(new_wind_df)
-
-# Process power data
-new_y_resample = new_power_df.resample('h').mean()["Total"]
-
-# Align the indices
-new_common_index = new_X_processed.index.intersection(new_y_resample.index)
-new_X_aligned = new_X_processed.reindex(new_common_index)
-new_y_aligned = new_y_resample.reindex(new_common_index)
-
-# Combine and clean the data
-new_combined_df = pd.concat([new_X_aligned, new_y_aligned], axis=1)
-new_combined_df.dropna(inplace=True)
-
-# Split into features and target
-new_X = new_combined_df[["Speed", "Direction_sin", "Direction_cos"]]
-new_y = new_combined_df["Total"]
-
-# Step 3: Make Predictions with the Saved Model
-# Assuming 'model' is your saved model loaded from MLflow
-new_predictions = model.predict(new_X)
-print("New predictions", new_predictions)
-# Step 4: Evaluate the Model
-mae_new = mean_absolute_error(new_y, new_predictions)
-mse_new = mean_squared_error(new_y, new_predictions)
-r2_new = r2_score(new_y, new_predictions)
-
-print(f"New Data MAE: {mae_new}, MSE: {mse_new}, R2: {r2_new}")
-
-# Calculate MAE on the original test set for comparison
-y_test_pred = best_model.predict(X_test)
-mae_test = mean_absolute_error(y_test, y_test_pred)
-print(f"Model MAE on test set: {mae_test}")
-
-# Log evaluation metrics on new data
-mlflow.set_experiment("Model_Evaluations")
-with mlflow.start_run(run_name="Evaluate_on_New_Data"):
-    mlflow.log_metric("New Data MAE", mae_new)
-    mlflow.log_metric("New Data MSE", mse_new)
-    mlflow.log_metric("New Data R2", r2_new)
-
-# Step 5: Compare performance and decide whether to update the model
-performance_degradation_threshold = 1.1  # Allowable degradation (e.g., 10%)
-
-if mae_new > mae_test * performance_degradation_threshold:
-    print("Model performance has degraded on new data. Retraining the model.")
-
-    # Combine old and new data
-    combined_X = pd.concat([X, new_X])
-    combined_y = pd.concat([y, new_y])
-
-    # Re-split the data
-    #tscv = TimeSeriesSplit(n_splits=5)
-    splits = list(tscv.split(combined_X))
-
-    # Use the last fold as the test set
-    train_indices = splits[-1][0]
-    test_indices = splits[-1][1]
-
-    X_train_new = combined_X.iloc[train_indices]
-    X_test_new = combined_X.iloc[test_indices]
-    y_train_new = combined_y.iloc[train_indices]
-    y_test_new = combined_y.iloc[test_indices]
-
-    # Retrain the model
-    results_df_new, best_model_new, best_score_new, best_model_name_new, best_model_params_new = model_experimentation(
-        models_with_params, X_train_new, y_train_new
+    # Retrieve wind forecasts that correspond to the power data times
+    new_wind_set = client.query(
+        f"SELECT * FROM MetForecasts WHERE time > now() - {recent_days}d AND Lead_hours = '1'"
+    )
+    # Retrieve recent power data (past)
+    new_power_set = client.query(
+        f"SELECT * FROM Generation WHERE time > now() - {recent_days}d"
     )
 
-    # Evaluate the retrained model
-    y_pred_new = best_model_new.predict(X_test_new)
-    mae_test_new = mean_absolute_error(y_test_new, y_pred_new)
-    print(f"Retrained Model Test MAE: {mae_test_new}")
+    # Transform the result sets into dataframes
+    new_wind_df = set_to_dataframe(new_wind_set)
+    new_power_df = set_to_dataframe(new_power_set)
 
-    # Decide whether to update the model based on the new test MAE
-    if mae_test_new < mae_test:
-        print("Retrained model performs better. Updating the model in MLflow.")
+    # Step 2: Preprocess the New Data
+    # Process wind data
+    new_X_processed = data_preprocessor.transform(new_wind_df)
 
-        # Log the retrained model to MLflow
-        mlflow.set_experiment("Best_Of_Model")
-        with mlflow.start_run(run_name="Retrained_Best_Model"):
-            mlflow.log_params(best_model_new.get_params())
-            mlflow.log_metric("Test MAE", mae_test_new)
-            mlflow.sklearn.log_model(
-                sk_model=best_model_new,
-                artifact_path="model",
-                registered_model_name="Best_Power_Prediction_Model"
-            )
-            print("Updated model saved to MLflow!")
+    # Process power data
+    new_y_resample = new_power_df.resample('h').mean()["Total"]
+
+    # Align the indices
+    new_common_index = new_X_processed.index.intersection(new_y_resample.index)
+    new_X_aligned = new_X_processed.reindex(new_common_index)
+    new_y_aligned = new_y_resample.reindex(new_common_index)
+
+    # Combine and clean the data
+    new_combined_df = pd.concat([new_X_aligned, new_y_aligned], axis=1)
+    new_combined_df.dropna(inplace=True)
+
+    # Split into features and target
+    new_X = new_combined_df[["Speed", "Direction_sin", "Direction_cos"]]
+    new_y = new_combined_df["Total"]
+
+    # Step 3: Make Predictions with the Saved Model
+    new_predictions = model.predict(new_X)
+
+    # Step 4: Evaluate the Model
+    mae_new = mean_absolute_error(new_y, new_predictions)
+    mse_new = mean_squared_error(new_y, new_predictions)
+    r2_new = r2_score(new_y, new_predictions)
+
+    print(f"New Data MAE: {mae_new}, MSE: {mse_new}, R2: {r2_new}")
+
+    # Calculate MAE on the original test set for comparison
+    y_test_pred = best_model.predict(X_test)
+    mae_test = mean_absolute_error(y_test, y_test_pred)
+    print(f"Model MAE on test set: {mae_test}")
+
+    # Log evaluation metrics on new data
+    mlflow.set_experiment("Model_Evaluations")
+    with mlflow.start_run(run_name="Evaluate_on_New_Data"):
+        mlflow.log_metric("New Data MAE", mae_new)
+        mlflow.log_metric("New Data MSE", mse_new)
+        mlflow.log_metric("New Data R2", r2_new)
+
+        # Plot actual vs. predicted values
+        plt.figure(figsize=(12, 6))
+        plt.plot(new_y.index, new_y, label='Actual', color='blue', linewidth=2)
+        plt.plot(new_y.index, new_predictions, label='Predicted', color='red', linestyle='--', linewidth=2)
+        plt.legend()
+        plt.xlabel('Time')
+        plt.ylabel('Power Generation')
+        plt.title('Actual vs. Predicted Power Generation on New Data')
+        plt.tight_layout()
+
+        # Log the plot to MLflow
+        mlflow.log_figure(plt.gcf(), "actual_vs_predicted.png")
+
+        # Close the figure to free memory
+        plt.close()
+
+    # Step 5: Compare performance and decide whether to update the model
+    if mae_new > mae_test * performance_degradation_threshold:
+        print("Model performance has degraded on new data. Retraining the model.")
+
+        # Ensure no data leakage by defining the cutoff point
+        cutoff_date = new_X.index.min()
+        combined_X_train = X[X.index < cutoff_date]
+        combined_y_train = y[y.index < cutoff_date]
+
+        # Combine old training data with new data before the cutoff
+        X_train_new = pd.concat([combined_X_train, new_X[new_X.index < cutoff_date]])
+        y_train_new = pd.concat([combined_y_train, new_y[new_y.index < cutoff_date]])
+
+        # Use data after the cutoff as the new test set
+        X_test_new = new_X[new_X.index >= cutoff_date]
+        y_test_new = new_y[new_y.index >= cutoff_date]
+
+        # Retrain the model
+        results_df_new, best_model_new, best_score_new, best_model_name_new, best_model_params_new = model_experimentation(
+            models_with_params, X_train_new, y_train_new
+        )
+
+        # Evaluate the retrained model
+        y_pred_new = best_model_new.predict(X_test_new)
+        mae_test_new = mean_absolute_error(y_test_new, y_pred_new)
+        print(f"Retrained Model Test MAE: {mae_test_new}")
+
+        # Decide whether to update the model based on the new test MAE
+        if mae_test_new < mae_test:
+            print("Retrained model performs better. Updating the model in MLflow.")
+
+            # Log the retrained model to MLflow
+            mlflow.set_experiment("Best_Of_Model")
+            with mlflow.start_run(run_name="Retrained_Best_Model"):
+                mlflow.log_params(best_model_new.get_params())
+                mlflow.log_metric("Test MAE", mae_test_new)
+                mlflow.sklearn.log_model(
+                    sk_model=best_model_new,
+                    artifact_path="model",
+                    registered_model_name="Best_Power_Prediction_Model"
+                    # Include versioning or staging if needed
+                )
+                print("Updated model saved to MLflow!")
+        else:
+            print("Retrained model did not improve performance. No update made.")
     else:
-        print("Retrained model did not improve performance. No update made.")
-else:
-    print("Current model performs well on new data. No retraining needed.")
+        print("Current model performs well on new data. No retraining needed.")
+
+# Call the function
+monitor_and_retrain_model(
+    model=model,
+    best_model=best_model,
+    X=X,
+    y=y,
+    X_test=X_test,
+    y_test=y_test,
+    tscv=tscv,
+    performance_degradation_threshold=1.1
+)

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/5fa76fe8178744be90eb26d75be8f54c/artifacts
+end_time: 1732561305324
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 5fa76fe8178744be90eb26d75be8f54c
+run_name: overjoyed-rat-566
+run_uuid: 5fa76fe8178744be90eb26d75be8f54c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561260042
+status: 3
+tags: []
+user_id: marialaustsen

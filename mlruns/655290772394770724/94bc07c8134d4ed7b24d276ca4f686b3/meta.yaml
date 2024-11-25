@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/94bc07c8134d4ed7b24d276ca4f686b3/artifacts
+end_time: 1732543813188
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 94bc07c8134d4ed7b24d276ca4f686b3
+run_name: tasteful-kite-311
+run_uuid: 94bc07c8134d4ed7b24d276ca4f686b3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543810875
+status: 3
+tags: []
+user_id: marialaustsen

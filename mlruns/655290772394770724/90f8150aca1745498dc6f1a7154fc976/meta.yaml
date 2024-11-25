@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/90f8150aca1745498dc6f1a7154fc976/artifacts
+end_time: 1732470605432
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 90f8150aca1745498dc6f1a7154fc976
+run_name: hilarious-hawk-754
+run_uuid: 90f8150aca1745498dc6f1a7154fc976
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470603527
+status: 3
+tags: []
+user_id: marialaustsen

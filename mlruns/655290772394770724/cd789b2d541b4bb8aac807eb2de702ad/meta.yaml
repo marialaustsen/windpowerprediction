@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/cd789b2d541b4bb8aac807eb2de702ad/artifacts
+end_time: 1732560990162
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: cd789b2d541b4bb8aac807eb2de702ad
+run_name: hilarious-duck-375
+run_uuid: cd789b2d541b4bb8aac807eb2de702ad
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732560988021
+status: 3
+tags: []
+user_id: marialaustsen

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/7469998d9d884fbf960a7f38cea56d0b/artifacts
+end_time: 1732550123110
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 7469998d9d884fbf960a7f38cea56d0b
+run_name: overjoyed-goat-925
+run_uuid: 7469998d9d884fbf960a7f38cea56d0b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732550121211
+status: 3
+tags: []
+user_id: marialaustsen

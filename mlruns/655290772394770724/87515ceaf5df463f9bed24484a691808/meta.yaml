@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/87515ceaf5df463f9bed24484a691808/artifacts
+end_time: 1732543813188
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 87515ceaf5df463f9bed24484a691808
+run_name: unleashed-moth-365
+run_uuid: 87515ceaf5df463f9bed24484a691808
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732543810875
+status: 3
+tags: []
+user_id: marialaustsen

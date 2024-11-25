@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/c916d11388504b0e85b6edb24ae4581b/artifacts
+end_time: 1732470552508
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: c916d11388504b0e85b6edb24ae4581b
+run_name: zealous-skink-147
+run_uuid: c916d11388504b0e85b6edb24ae4581b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470550163
+status: 3
+tags: []
+user_id: marialaustsen

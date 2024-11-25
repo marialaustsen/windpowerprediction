@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/cd81a8f475c54b8ea3afb55d35a30d60/artifacts
+end_time: 1732560990162
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: cd81a8f475c54b8ea3afb55d35a30d60
+run_name: melodic-midge-325
+run_uuid: cd81a8f475c54b8ea3afb55d35a30d60
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732560988021
+status: 3
+tags: []
+user_id: marialaustsen

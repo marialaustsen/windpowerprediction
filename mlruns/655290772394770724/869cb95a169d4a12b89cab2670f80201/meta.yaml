@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/869cb95a169d4a12b89cab2670f80201/artifacts
+end_time: 1732470552508
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 869cb95a169d4a12b89cab2670f80201
+run_name: adorable-shrimp-288
+run_uuid: 869cb95a169d4a12b89cab2670f80201
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732470550163
+status: 3
+tags: []
+user_id: marialaustsen

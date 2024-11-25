@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/91979367ee2d4f92ae6d535fdf737086/artifacts
+end_time: 1732550104940
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 91979367ee2d4f92ae6d535fdf737086
+run_name: thoughtful-fly-593
+run_uuid: 91979367ee2d4f92ae6d535fdf737086
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732550024012
+status: 3
+tags: []
+user_id: marialaustsen

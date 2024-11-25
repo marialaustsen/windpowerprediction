@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/da118e687dab4c95acd94ea40c2cdc3a/artifacts
+end_time: 1732467194169
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: da118e687dab4c95acd94ea40c2cdc3a
+run_name: orderly-mink-85
+run_uuid: da118e687dab4c95acd94ea40c2cdc3a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732467151366
+status: 3
+tags: []
+user_id: marialaustsen

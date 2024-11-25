@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/b5ed09ba63a14556bf36b4e0eb10ca80/artifacts
+end_time: 1732550214437
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: b5ed09ba63a14556bf36b4e0eb10ca80
+run_name: overjoyed-ray-710
+run_uuid: b5ed09ba63a14556bf36b4e0eb10ca80
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732550127810
+status: 3
+tags: []
+user_id: marialaustsen

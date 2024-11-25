@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/57decf85908a48f6b1b0c1bb61b3b163/artifacts
+end_time: 1732561018018
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 57decf85908a48f6b1b0c1bb61b3b163
+run_name: amazing-dog-133
+run_uuid: 57decf85908a48f6b1b0c1bb61b3b163
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732560994357
+status: 3
+tags: []
+user_id: marialaustsen

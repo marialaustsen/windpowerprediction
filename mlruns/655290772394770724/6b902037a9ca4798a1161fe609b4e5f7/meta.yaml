@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/6b902037a9ca4798a1161fe609b4e5f7/artifacts
+end_time: 1732548116705
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 6b902037a9ca4798a1161fe609b4e5f7
+run_name: tasteful-gnu-76
+run_uuid: 6b902037a9ca4798a1161fe609b4e5f7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732548089434
+status: 3
+tags: []
+user_id: marialaustsen

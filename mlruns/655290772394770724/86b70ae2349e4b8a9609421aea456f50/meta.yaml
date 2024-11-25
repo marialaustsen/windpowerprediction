@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/86b70ae2349e4b8a9609421aea456f50/artifacts
+end_time: 1732548116705
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 86b70ae2349e4b8a9609421aea456f50
+run_name: victorious-asp-627
+run_uuid: 86b70ae2349e4b8a9609421aea456f50
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732548089434
+status: 3
+tags: []
+user_id: marialaustsen

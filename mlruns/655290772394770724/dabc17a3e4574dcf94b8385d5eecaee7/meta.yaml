@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/dabc17a3e4574dcf94b8385d5eecaee7/artifacts
+end_time: 1732561244909
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: dabc17a3e4574dcf94b8385d5eecaee7
+run_name: gaudy-conch-100
+run_uuid: dabc17a3e4574dcf94b8385d5eecaee7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561204180
+status: 3
+tags: []
+user_id: marialaustsen

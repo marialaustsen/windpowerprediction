@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/8ebc6a1687ee4958a542590d747a38fb/artifacts
+end_time: 1732542781523
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 8ebc6a1687ee4958a542590d747a38fb
+run_name: caring-smelt-22
+run_uuid: 8ebc6a1687ee4958a542590d747a38fb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732542779383
+status: 3
+tags: []
+user_id: marialaustsen

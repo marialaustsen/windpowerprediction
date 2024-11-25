@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/680cba3c99234c1c87306794d4009c6c/artifacts
+end_time: 1732561203134
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: 680cba3c99234c1c87306794d4009c6c
+run_name: capricious-stork-287
+run_uuid: 680cba3c99234c1c87306794d4009c6c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561200816
+status: 3
+tags: []
+user_id: marialaustsen

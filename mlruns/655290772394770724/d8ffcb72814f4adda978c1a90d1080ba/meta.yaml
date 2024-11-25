@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/655290772394770724/d8ffcb72814f4adda978c1a90d1080ba/artifacts
+end_time: 1732561026299
+entry_point_name: ''
+experiment_id: '655290772394770724'
+lifecycle_stage: active
+run_id: d8ffcb72814f4adda978c1a90d1080ba
+run_name: powerful-worm-491
+run_uuid: d8ffcb72814f4adda978c1a90d1080ba
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1732561024468
+status: 3
+tags: []
+user_id: marialaustsen
